@@ -1,6 +1,6 @@
 // Tenhle soubor se vyrábí sám: python3 nastroje/sestav.py
 window.HRA = {
- "verze": "31. 12. 18:15:56",
+ "verze": "31. 12. 18:37:11",
  "postavy": {
   "J": {
    "jmeno": "Josef Berger",

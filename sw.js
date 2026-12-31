@@ -10,7 +10,7 @@ self.addEventListener('fetch', e => {
   const klic = u.origin + u.pathname;
   e.respondWith((async () => {
     const c = await caches.open(SKLAD), mam = await c.match(klic);
-    const sit = fetch(klic, {cache: 'no-cache'}).then(r => { if (r.ok) c.put(klic, r.clone()); return r; });
+    const sit = fetch(klic.endsWith('.json') ? e.request.url : klic, {cache: 'no-cache'}).then(r => { if (r.ok) c.put(klic, r.clone()); return r; });
     if (!mam) return sit;
     sit.catch(() => {});
     return Promise.race([sit, new Promise(ok => setTimeout(() => ok(mam.clone()), 2500))]).catch(() => mam);

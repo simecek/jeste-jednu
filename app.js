@@ -19,14 +19,18 @@ function cti(t) {
   if (m) { const d = new Date(); d.setHours(+m[1], +m[2], 0, 0); return d.getTime(); }
   const d = new Date(t).getTime(); return isNaN(d) ? null : d;
 }
-let webStart = null;
+let webStart = null, webKdy = 0;
+// Platí ten začátek, který byl zadaný naposled: na webu, nebo v telefonu.
+// Zkouška má přednost, ale dvě minuty před začátkem z webu sama skončí.
+const bezi = (t, x) => (Date.now() - t)/60000*(x || 1)/blokMin*5 < KONEC;
+const zkouskaPlati = z => bezi(z.t, z.x) && !(webStart && webStart > z.t && Date.now() > webStart - 120000 && bezi(webStart));
 function prepocti() {
-  const rucni = nacti('start');
+  const r = nacti('start');
   rychlost = 1; start = null; zdroj = '';
-  const bezi = (t, x) => (Date.now() - t)/60000*(x || 1)/blokMin*5 < KONEC;
-  if (rucni && rucni.stop) { if (rucni.stop === webStart || !webStart) return; }
-  else if (rucni && bezi(rucni.t, rucni.x)) { start = rucni.t; rychlost = rucni.x || 1; zdroj = rucni.x > 1 ? 'zkouška' : 'telefon'; }
-  if (start == null && webStart && bezi(webStart)) { start = webStart; zdroj = 'web'; }
+  if (r && r.zk && zkouskaPlati(r)) { start = r.t; rychlost = r.x || 1; zdroj = 'zkouška'; return; }
+  const web = webStart && bezi(webStart) && !(r && r.stop === webStart), tel = r && r.t && !r.zk && bezi(r.t);
+  if (web && !(tel && (r.kdy || 0) > webKdy)) { start = webStart; zdroj = 'web'; }
+  else if (tel) { start = r.t; zdroj = 'telefon'; }
 }
 // minuty hry od začátku, přepočtené na pětiminutové bloky; null = nehraje se
 const minuta = () => start == null ? null : (Date.now() - start)/60000*rychlost/blokMin*5;
@@ -51,8 +55,10 @@ async function nactiWeb() {
   if (nacti('start') && !nazivo() && start) { prepocti(); if (start) kresli(); }
   try {
     const j = await (await fetch('start.json?t='+Date.now(), {cache:'no-store'})).json();
-    const w = cti(j.start), b = +j.minutBlok || 5;
-    if (w !== webStart || b !== blokMin) { webStart = w; blokMin = b; prepocti(); kresli(); }
+    const w = cti(j.start), b = +j.minutBlok || 5, vim = nacti('web') || {};
+    if (vim.w !== w) uloz('web', {w, kdy: 'w' in vim ? Date.now() : 0});
+    const k = Math.max(new Date(j.zapsano || 0).getTime() || 0, (nacti('web') || {}).kdy || 0);
+    if (w !== webStart || b !== blokMin || k !== webKdy) { webStart = w; webKdy = k; blokMin = b; prepocti(); kresli(); }
   } catch {}
 }
 
@@ -144,6 +150,7 @@ const listaOrg = t => `<div class="lista"><div><button data-jdi="uvod" aria-labe
 
 /* ---------- každou chvíli ---------- */
 function tik() {
+  if (zdroj === 'zkouška') { const z = nacti('start'); if (z && z.zk && !zkouskaPlati(z)) { prepocti(); sleduj = true; delete $('#presun').dataset.zavreno; kresli(); return; } }
   const m = minuta(), st = $('#stav'), od = $('#odpocet');
   if (od) od.innerHTML = m != null && m < 0 ? odpocet(m) : '';
   if (st) st.innerHTML = m == null || m >= KONEC ? 'Nehraje se naostro. Vyber si postavu a v klidu si projdi svoje scény.'
@@ -192,15 +199,15 @@ async function nespi() { try { if (nazivo() && !document.hidden) zamek = await n
 function nastaveni() {
   const d = $('#nastaveni'), m = minuta(), n = new Date(Date.now()+10*60000);
   d.innerHTML = `<h2>Nastavení</h2>
-    <div class="stav">${m == null || m >= KONEC ? 'Nehraje se naostro, časovače stojí.' : `Začátek v <b>${hod(start)}</b>. ${zdroj === 'web' ? 'Je zapsaný na webu pro všechny.' : zdroj === 'zkouška' ? 'Běží zrychlená zkouška, jen v tomhle telefonu.' : 'Je nastavený v tomhle telefonu.'}`}</div>
+    <div class="stav">${m == null || m >= KONEC ? 'Nehraje se naostro, časovače stojí.' : `Začátek v <b>${hod(start)}</b>. ${zdroj === 'web' ? 'Je zapsaný na webu pro všechny.' : zdroj === 'zkouška' ? 'Běží zkouška, jen v tomhle telefonu.'+(webStart && webStart > Date.now() ? ' Dvě minuty před ostrým začátkem v '+hod(webStart)+' sama skončí.' : '') : 'Je nastavený v tomhle telefonu.'}`}</div>
     <h3>Velikost písma</h3><div class="rada"><button data-pismo="-1">A menší</button><button data-pismo="1">A větší</button></div>
-    <h3>Začátek hry</h3><p style="margin:0 0 6px">Platí jen pro tenhle telefon. Ostatním pošli odkaz.</p>
+    <h3>Začátek hry</h3><p style="margin:0 0 6px">Nastaví se jen v tomhle telefonu. Ostatním pošli odkaz.</p>
     <div class="rada"><input type="time" id="zac" aria-label="Čas začátku" value="${start && zdroj !== 'zkouška' ? new Date(start).toTimeString().slice(0,5) : n.toTimeString().slice(0,5)}"><button class="hl" data-start>Nastavit</button><button data-odkaz>Kopírovat odkaz pro ostatní</button></div><p id="odk" style="overflow-wrap:anywhere;margin:0"></p>
     <h3>Zkouška</h3><div class="rada"><button data-zkus="1">Začít za 10 vteřin</button><button data-zkus="10">Desetkrát rychleji</button><button data-stop>Zastavit časovače</button></div>
     <div class="rada" style="margin-top:20px"><button data-zavri>Zavřít</button></div>`;
   d.showModal();
 }
-const odkaz = () => location.origin+location.pathname+'?start='+$('#zac').value;
+const odkaz = () => location.origin+location.pathname+'?start='+$('#zac').value+'&k='+Date.now();
 function pismo(o) { const v = Math.min(1.5, Math.max(.85, (nacti('pismo') || 1) + o*.1)); uloz('pismo', v); document.documentElement.style.setProperty('--v', v); }
 function nastav(v) { uloz('start', v); prepocti(); sleduj = true; delete $('#presun').dataset.zavreno; $('#nastaveni').close(); kresli(); nespi(); }
 document.addEventListener('click', e => {
@@ -213,9 +220,9 @@ document.addEventListener('click', e => {
   else if ('nast' in D) nastaveni();
   else if ('zavri' in D) $('#nastaveni').close();
   else if ('pismo' in D) pismo(+D.pismo);
-  else if ('start' in D) { const t = cti($('#zac').value); if (t) nastav({t}); }
-  else if ('zkus' in D) nastav({t: Date.now() + 10000, x: +D.zkus});
-  else if ('stop' in D) { uloz('start', webStart ? {stop: webStart} : null); nastavStop(); }
+  else if ('start' in D) { const t = cti($('#zac').value); if (t) nastav({t, kdy: Date.now()}); }
+  else if ('zkus' in D) nastav({t: Date.now() + 10000, x: +D.zkus, zk: 1});
+  else if ('stop' in D) { uloz('start', webStart && zdroj === 'web' && minuta() >= 0 ? {stop: webStart} : null); nastavStop(); }
   else if ('odkaz' in D) { const o = odkaz(); $('#odk').textContent = o; navigator.clipboard?.writeText(o).then(() => $('#odk').textContent = 'Zkopírováno: '+o, () => {}); }
   else if ('mensi' in D) { const x = $('#presun'); if (b.textContent === 'Zavřít') { x.dataset.zavreno = tik.presun; x.hidden = true; } else if (x.classList.contains('maly')) { x.classList.remove('maly'); b.textContent = 'Zmenšit'; } else { x.classList.add('maly'); b.textContent = 'Ukázat plánek'; } }
 });
@@ -237,7 +244,7 @@ addEventListener('hashchange', podleAdresy);
     app.innerHTML = `<main>${kartaPostavy(k)}<section class="scena">${PRAVIDLA}<h3 style="margin-top:14px">Tvoje cesta</h3>${P[k].trasa.map(([id, a]) => `<p style="margin:3px 0"><b>${Number.isInteger(a) ? a : Math.floor(a)+':30'}. minuta</b> · ${KDE[S[id].misto]} · ${id}</p>`.replace(':30. minuta', ':30')).join('')}</section>${P[k].trasa.map((_, i) => scena(k, i, true)).join('')}</main>`;
     document.querySelectorAll('details').forEach(d => d.open = true);
   } else {
-    if (q.has('start')) { const t = cti(q.get('start')); if (t) uloz('start', {t}); history.replaceState(null, '', location.pathname+location.hash); }
+    if (q.has('start')) { const t = cti(q.get('start')); if (t) uloz('start', {t, kdy: +q.get('k') || 0}); history.replaceState(null, '', location.pathname+location.hash); }
     prepocti(); podleAdresy(); nactiWeb();
     if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
   }

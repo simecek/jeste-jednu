@@ -8,8 +8,10 @@ Imerzivní divadelní hra pro deset herců. Lomnice, prosinec 1936.
 
 Dvě cesty, stačí jedna:
 
-1. **Odkazem (rychlejší).** Pošli hercům `https://simecek.github.io/jeste-jednu/?start=14:00`. Kdo ho otevře, má začátek nastavený na dnešních 14:00.
-2. **Pro všechny najednou.** V souboru `start.json` přepiš `null` na čas, třeba `"start": "2027-01-02T14:00"`. Udělej to aspoň čtvrt hodiny předem, než se změna dostane do všech telefonů. Po hře tam vrať `null`.
+1. **Pro všechny najednou (nejlepší).** V souboru `start.json` přepiš `start`, třeba `"2026-12-31T19:10:00+01:00"`, a do `zapsano` dej čas, kdy to měníš. Do minuty či dvou se to dostane do všech otevřených telefonů, i když už hra běží.
+2. **Odkazem.** V aplikaci klepni na ⋯, nastav čas a dej „Kopírovat odkaz pro ostatní“. Platí ten začátek, který byl zadaný naposled.
+
+Zkouška (⋯, „Začít za 10 vteřin“) běží jen v jednom telefonu a dvě minuty před ostrým začátkem sama skončí.
 
 `minutBlok` je délka jednoho bloku v minutách. Když budou scény kratší, dej tam třeba 4.
 
