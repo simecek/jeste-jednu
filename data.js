@@ -85,7 +85,7 @@ window.HRA = {
    "sebou": "kousek bílé látky se třemi červenými stehy (třetí má na konci očko), bílé prostěradlo jako prapor a koště. Papírovou lampu dostaneš od Václava",
    "ticho": "Vy mě sledujete kvůli tetě? Tak dobře.",
    "kratce": "tkadlena",
-   "hraje": "",
+   "hraje": "Evička",
    "trasa": [
     [
      "1A",
@@ -213,7 +213,7 @@ window.HRA = {
    "sebou": "nic. Ústřižek se třemi červenými stehy dostaneš od Zdenky",
    "ticho": "A co vy, jedli jste vůbec něco?",
    "kratce": "továrníkova žena",
-   "hraje": "Marie",
+   "hraje": "",
    "trasa": [
     [
      "1A",
@@ -351,7 +351,7 @@ window.HRA = {
    "sebou": "složený obrázek ruky (najdeš ho tady v aplikaci), starý kapesník. Stav je obyčejný stůl",
    "ticho": "Já mám času dost. Povídejte vy.",
    "kratce": "duch",
-   "hraje": "Anna",
+   "hraje": "",
    "trasa": [
     [
      "1B",
@@ -415,7 +415,7 @@ window.HRA = {
    "sebou": "tužku, pár papírů, seznam se sloupci „Má hotovo“ a „Odešla“, malý ústřižek látky se třemi červenými stehy",
    "ticho": "Kde jste byli včera ve čtvrt na osm? Jen se ptám.",
    "kratce": "tajemnice",
-   "hraje": "Lenka K.",
+   "hraje": "Lenka Koh.",
    "trasa": [
     [
      "1A",
@@ -479,7 +479,7 @@ window.HRA = {
    "sebou": "sešit jako výplatní knihu. Dovnitř nakresli ke jménu Anna Koutná tři červené čárky, poslední s očkem",
    "ticho": "Tak si to ještě jednou spočítáme. Kolik vás tu je?",
    "kratce": "účetní",
-   "hraje": "",
+   "hraje": "Lenka K.",
    "trasa": [
     [
      "1A",
@@ -612,7 +612,7 @@ window.HRA = {
    "sebou": "sešit, žlutou tužku, druhou tužku do kapsy a knoflík, který umíš upustit",
    "ticho": "A co si o tom myslíte vy? Můžu to napsat?",
    "kratce": "novinář",
-   "hraje": "Jeník",
+   "hraje": "Filip",
    "trasa": [
     [
      "1A",
