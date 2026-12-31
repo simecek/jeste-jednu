@@ -1,0 +1,210 @@
+'use strict';
+const {postavy: P, sceny: S} = HRA, PORADI = 'RJVMHAZBEK'.split('');
+const $ = s => document.querySelector(s), app = $('#app');
+const esc = t => t.replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const bezHacku = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+const krestni = k => P[k].jmeno.split(' ')[0], slug = k => bezHacku(krestni(k));
+const uloz = (k, v) => { try { v == null ? localStorage.removeItem('rada.'+k) : localStorage.setItem('rada.'+k, JSON.stringify(v)); } catch {} };
+const nacti = k => { try { return JSON.parse(localStorage.getItem('rada.'+k)); } catch { return null; } };
+
+/* ---------- čas ---------- */
+let start = null, zdroj = '', blokMin = 5, rychlost = 1;
+// "14:00" = dnes ve 14:00, jinak datum "2027-01-02T14:00"
+function cti(t) {
+  if (!t) return null;
+  const m = String(t).trim().match(/^(\d{1,2})[:.](\d{2})$/);
+  if (m) { const d = new Date(); d.setHours(+m[1], +m[2], 0, 0); return d.getTime(); }
+  const d = new Date(t).getTime(); return isNaN(d) ? null : d;
+}
+let webStart = null;
+function prepocti() {
+  const rucni = nacti('start');
+  rychlost = 1; start = null; zdroj = '';
+  if (rucni && Date.now() - rucni.t < 3*3600e3) { start = rucni.t; rychlost = rucni.x || 1; zdroj = rucni.x > 1 ? 'zkouška' : 'telefon'; }
+  else if (webStart && Date.now() - webStart < 3*3600e3) { start = webStart; zdroj = 'web'; }
+}
+// minuty hry od začátku, přepočtené na pětiminutové bloky; null = nehraje se
+const minuta = () => start == null ? null : (Date.now() - start)/60000*rychlost/blokMin*5;
+const nazivo = () => { const m = minuta(); return m != null && m < 55; };
+const mmss = min => { const s = Math.max(0, Math.ceil(min*60*blokMin/5 - 1e-6)); return Math.floor(s/60)+':'+String(s%60).padStart(2,'0'); };
+const hod = t => new Date(t).toLocaleTimeString('cs', {hour:'numeric', minute:'2-digit'});
+async function nactiWeb() {
+  try {
+    const j = await (await fetch('start.json?t='+Date.now(), {cache:'no-store'})).json();
+    const w = cti(j.start), b = +j.minutBlok || 5;
+    if (w !== webStart || b !== blokMin) { webStart = w; blokMin = b; prepocti(); kresli(); }
+  } catch {}
+}
+
+/* ---------- co je na obrazovce ---------- */
+let kdo = null, krok = 0, sleduj = true, pohled = 'uvod';
+const krokTed = k => { const m = minuta(), t = P[k].trasa; const i = t.findIndex(([, a, b]) => m < b); return m < 0 ? 0 : i < 0 ? t.length-1 : i; };
+function radek(t) { return esc(t).replace(/\(([^)]*)\)/g, '<i>($1)</i>'); }
+
+function text(s, ja) {
+  let od = 0, konec = s.radky.length;
+  s.radky.forEach(([a, k], i) => { if (k === ja && a === '@in') od = i; if (k === ja && a === '@out') konec = i; });
+  const h = (r, i) => {
+    const [a, t] = r;
+    if (a === '*') return `<p class="pozn">${esc(t)}</p>`;
+    if (a === '@in') return t === ja ? `<div class="vstup">Teď přicházíš ty</div>` : `<p class="pozn">→ Přichází ${krestni(t)}.</p>`;
+    if (a === '@out') return t === ja ? '' : `<p class="pozn">← ${krestni(t)} odchází.</p>`;
+    return `<p class="r ${a === ja ? 'ja' : ''}"><b>${krestni(a)}</b>${radek(t)}</p>`;
+  };
+  const cast = (a, b) => s.radky.slice(a, b).map(h).join('');
+  if (!ja) return cast(0, s.radky.length);
+  return (od ? `<details class="predtim"><summary>Co se tu dělo, než přijdeš</summary>${cast(0, od)}</details>` : '') + cast(od, konec)
+    + (konec < s.radky.length ? `<div class="vstup">Teď odcházíš ty</div>` : '');
+}
+function scena(k, i, tisk) {
+  const t = P[k].trasa, [id, od, doo] = t[i], s = S[id], d = t[i+1], dal = d && S[d[0]];
+  const spolu = s.kdo.filter(x => x !== k).map(krestni).join(', ');
+  const posl = !d, stejne = dal && dal.misto === s.misto;
+  return `<section class="scena"><h2>${esc(s.nazev)}</h2><p class="s">${id} · ${KDE[s.misto]} · ${spolu ? 'spolu: '+spolu : 'jsi tu s dětmi'}</p>
+    ${mapa(s.misto)}
+    ${text(s, k)}
+    ${s.cas ? `<div class="box"><h3>Zbývá čas?</h3><p>${esc(s.cas)}</p></div>` : ''}
+    ${s.cestou[k] ? `<div class="box cesta"><h3>${stejne ? 'Pak řekni dětem' : 'Cestou řekni dětem'}</h3><p>${esc(s.cestou[k])}</p></div>` : ''}
+    <div class="dal"><h3>${posl ? 'Konec hry' : stejne ? 'Zůstaň tady' : 'Potom jdi '+NAZVY[dal.misto]}</h3>
+    <p>${posl ? 'Vystup z role a doveď děti na radnici, kde se sejdou týmy.' : (stejne ? '' : pres(s.misto, dal.misto).map(m => KDE[m]).join(' → ')+'<br>')+`Další scéna: „${esc(dal.nazev)}“. ${dal.kdo.length > 1 ? 'Hrají v ní '+dal.kdo.map(krestni).join(', ')+'.' : 'Budeš tu s dětmi.'}`}</p>
+    ${posl || tisk ? '' : `<button class="hl" data-krok="${i+1}">Další scéna</button>`}</div></section>`;
+}
+function kartaPostavy(k) {
+  const p = P[k], obr = k === 'A' ? 'ruka' : k === 'V' ? 'vrata' : '';
+  return `<h2>${esc(p.jmeno)}</h2><p style="color:var(--tise);margin:0 0 8px">${esc(p.role)}</p>${p.text.map(t => `<p>${esc(t)}</p>`).join('')}
+    <div class="box"><h3>Vezmi si s sebou</h3><p>${esc(p.sebou[0].toUpperCase()+p.sebou.slice(1))}.</p></div>
+    <div class="box"><h3>Když nevíš, co říct</h3><p>„${esc(p.ticho)}“</p></div>
+    ${obr ? `<figure><img src="obrazky/${obr}.png" alt="${obr === 'ruka' ? 'Utkaná ruka se žlutou tužkou, z rukávu visí knoflík' : 'Utkaná dívka v ohni za vraty, venku mladík, který se drží mříže'}"><figcaption>Tvůj obrázek. Můžeš ho ukazovat rovnou z telefonu, nebo si ho obkresli na papír.</figcaption></figure>` : ''}`;
+}
+const PRAVIDLA = `<h3>Jak se hraje</h3><ol style="padding-left:22px;margin:0">
+  <li>Růžově je tvůj text. Čti ho klidně z telefonu, nikdo se neučí nazpaměť.</li>
+  <li>Nemusí to být slovo od slova. Kurzíva a závorky se nečtou.</li>
+  <li>Když scéna skončí, prostě jdi. Děti si vyberou, za kým půjdou.</li>
+  <li>Další scéna začíná, až jste na místě oba a doběhne čas. Do té doby si povídej s dětmi.</li>
+  <li>Partner nepřišel? Chvíli počkej, řekni dětem větu na cestu a pokračuj na další místo.</li>
+  <li>Děti ti skočí do řeči? Odpověz jim a pokračuj.</li>
+  <li>Oheň, tma i zamčená vrata jsou jen jako. Nikdo neběhá a dveře zůstávají otevřené.</li></ol>`;
+
+function kresli() {
+  document.body.classList.remove('spech'); $('#presun').hidden = true; tik.presun = '';
+  if (pohled === 'uvod') {
+    app.innerHTML = `<div class="uvod"><div><div><h1>Ještě jednu řadu</h1><p>Lomnice, prosinec 1936</p></div><img src="obrazky/stehy.png" alt="Tři červené stehy"></div></div>
+      <main><div class="stav" id="stav"></div><h2>Kdo jsi?</h2><div class="vyber">${PORADI.map(k => `<button data-kdo="${k}"><b>${krestni(k)}</b><span>${esc(P[k].role)}</span></button>`).join('')}</div>
+      <h2>Pro organizátora</h2><div class="rada"><button data-jdi="hra">Celá hra</button><button data-jdi="rozpis">Kdo je kde</button><button data-jdi="obrazky">Obrázky</button><button data-nast>Začátek hry</button></div>
+      <p style="color:var(--tise)">Pozor, prozrazuje konec.</p></main>`;
+  } else if (pohled === 'hra') {
+    app.innerHTML = listaOrg('Celá hra') + `<main>${Object.values(S).map(s => `<section class="scena" id="s${s.id}"><h2>${esc(s.nazev)}</h2><p class="s">${s.id} · ${KDE[s.misto]} · ${s.kdo.map(krestni).join(', ')}</p>${text(s)}
+      ${s.cas ? `<div class="box"><h3>Zbývá čas?</h3><p>${esc(s.cas)}</p></div>` : ''}${Object.keys(s.cestou).length ? `<div class="box cesta"><h3>Cestou</h3>${Object.entries(s.cestou).map(([k, t]) => `<p><b>${krestni(k)}:</b> ${esc(t)}</p>`).join('')}</div>` : ''}</section>`).join('')}</main>`;
+  } else if (pohled === 'rozpis') {
+    const M = ['radnice','hospoda','náměstí','vrata','chodba','strojovna','ředitelna','tkalcovna'];
+    app.innerHTML = listaOrg('Kdo je kde') + `<main style="max-width:1100px"><div class="rozpis"><table><tr><th>Blok</th>${M.map(m => `<th>${KDE[m]}</th>`).join('')}</tr>${[...Array(10)].map((_, b) => `<tr><th>${b+1}.</th>${M.map(m => `<td>${Object.values(S).filter(s => s.blok === b+1 && s.misto === m).map(s => `<b>${s.id}</b> ${s.kdo.length > 8 ? 'všichni kromě Anny' : s.kdo.map(krestni).join(', ')}`).join('<br>')}</td>`).join('')}</tr>`).join('')}</table></div></main>`;
+  } else if (pohled === 'obrazky') {
+    app.innerHTML = listaOrg('Obrázky') + `<main><p>Klidně je ukazujte z telefonu, nebo si je obkreslete.</p>${[['ruka','Ruka s tužkou. Má ho Anna, předá ho Emanuelovi.'],['vrata','Vrata a oheň. Má ho Vilém v kabátě.'],['stehy','Tři červené stehy, poslední s očkem. Má je Růžena na látce, Zdenka na ústřižku a Albína v knize.']].map(([o, t]) => `<figure><img src="obrazky/${o}.png" alt=""><figcaption>${t}</figcaption></figure>`).join('')}</main>`;
+  } else {
+    if (nazivo() && sleduj) krok = krokTed(kdo);
+    const t = P[kdo].trasa, s = S[t[krok][0]];
+    app.innerHTML = `<div class="lista"><div><button data-jdi="uvod" aria-label="Zpět na výběr postav">‹</button><div class="kde">${krestni(kdo)}<b>${KDE[s.misto]}</b></div><div class="cas" id="cas"></div><button data-nast aria-label="Nastavení">⋯</button></div><div class="pruh"><i id="pruh"></i></div></div>
+      <main><div class="kroky">${t.map(([id], i) => `<button data-krok="${i}" class="${i === krok ? 'on' : ''}" aria-label="Scéna ${id}">${id}</button>`).join('')}</div>
+      ${krok === 0 ? `<details class="box" ${nazivo() && minuta() > 0 ? '' : 'open'}><summary style="cursor:pointer"><b>Kdo jsi a jak se hraje</b></summary>${kartaPostavy(kdo)}${PRAVIDLA}<p><a href="pdf/${slug(kdo)}.pdf">Stáhni si záložní PDF</a>, kdyby aplikace nefungovala.</p></details>` : ''}
+      ${scena(kdo, krok)}</main><button class="hl zpet" id="zpet" data-ted hidden>Zpět na scénu, která běží</button>`;
+    const on = $('.kroky .on'); if (on) on.parentNode.scrollLeft = on.offsetLeft - 120;
+  }
+  tik();
+}
+const listaOrg = t => `<div class="lista"><div><button data-jdi="uvod" aria-label="Zpět">‹</button><div class="kde"><b>${t}</b></div><span></span><button data-nast aria-label="Nastavení">⋯</button></div></div>`;
+
+/* ---------- každou chvíli ---------- */
+function tik() {
+  const m = minuta(), st = $('#stav');
+  if (st) st.innerHTML = m == null || m >= 55 ? 'Nehraje se naostro. Vyber si postavu a v klidu si projdi svoje scény.'
+    : m < 0 ? `Začínáme v <b>${hod(start)}</b>, za <b>${mmss(-m)}</b>. Vyber si postavu.` : `<b>Hraje se.</b> Běží ${Math.min(10, Math.floor(m/5)+1)}. blok. Vyber si postavu a aplikace tě pustí rovnou do scény.`;
+  if (pohled !== 'postava') return;
+  const cas = $('#cas'), pr = $('#pruh'), t = P[kdo].trasa, box = $('#presun');
+  if (!nazivo()) { cas.innerHTML = ''; pr.style.width = 0; box.hidden = true; $('#zpet').hidden = true; document.body.classList.remove('spech'); return; }
+  const ted = krokTed(kdo);
+  if (sleduj && ted !== krok) { krok = ted; kresli(); scrollTo(0, 0); return; }
+  if (krok === ted) sleduj = true;
+  $('#zpet').hidden = sleduj;
+  document.querySelectorAll('.kroky button').forEach((b, i) => b.classList.toggle('ted', i === ted));
+  const [id, a, b] = t[ted], dalsi = t[ted+1], zb = b - m, tady = S[id].misto, konec = m >= 50;
+  if (m < 0) { cas.innerHTML = `<small>začátek za</small>${mmss(-m)}`; pr.style.width = 0; }
+  else if (konec) { cas.innerHTML = '<small>konec</small>0:00'; pr.style.width = '100%'; }
+  else { cas.innerHTML = `<small>zbývá</small>${mmss(zb)}`; pr.style.width = Math.min(100, (m-a)/(b-a)*100)+'%'; }
+  const minHry = 5/blokMin, spech = m >= 0 && zb <= minHry;
+  document.body.classList.toggle('spech', spech);
+  let cil = null, nadpis = '', popis = '';
+  if (konec) { cil = 'radnice'; nadpis = 'Konec hry'; popis = 'Vystup z role a doveď děti na radnici.'; }
+  else if (spech && dalsi) {
+    cil = S[dalsi[0]].misto;
+    nadpis = cil === tady ? 'Zůstaň tady' : 'Jdi '+NAZVY[cil];
+    popis = cil === tady ? `Za chvíli tu začne „${S[dalsi[0]].nazev}“.` : pres(tady, cil).map(x => KDE[x]).join(' → ');
+  } else if (spech) { nadpis = 'Závěrečné věty'; popis = 'Řekni dětem svoje poslední věty.'; }
+  const klic = nadpis+ted;
+  if (nadpis && tik.presun !== klic) {
+    tik.presun = klic; box.className = !cil ? 'maly' : '';
+    box.innerHTML = `<div><h2><span>${nadpis}</span><button data-mensi>${cil ? 'Zmenšit' : 'Zavřít'}</button></h2><p>${esc(popis)}</p>${cil ? mapa(tady, cil) : ''}</div>`;
+    try { navigator.userActivation?.hasBeenActive && navigator.vibrate?.(120); } catch {}
+  }
+  if (!nadpis) tik.presun = '';
+  box.hidden = !nadpis || box.dataset.zavreno === klic;
+}
+setInterval(tik, 500);
+setInterval(nactiWeb, 30000);
+document.addEventListener('visibilitychange', () => { if (!document.hidden) { nactiWeb(); tik(); nespi(); } });
+
+/* ---------- ovládání ---------- */
+let zamek;
+async function nespi() { try { if (nazivo() && !document.hidden) zamek = await navigator.wakeLock.request('screen'); } catch {} }
+function nastaveni() {
+  const d = $('#nastaveni'), m = minuta(), n = new Date(Date.now()+10*60000);
+  d.innerHTML = `<h2>Nastavení</h2>
+    <div class="stav">${m == null || m >= 55 ? 'Nehraje se naostro, časovače stojí.' : `Začátek v <b>${hod(start)}</b>. ${zdroj === 'web' ? 'Je zapsaný na webu pro všechny.' : zdroj === 'zkouška' ? 'Běží zrychlená zkouška, jen v tomhle telefonu.' : 'Je nastavený v tomhle telefonu.'}`}</div>
+    <h3>Velikost písma</h3><div class="rada"><button data-pismo="-1">A menší</button><button data-pismo="1">A větší</button></div>
+    <h3>Začátek hry</h3><p style="margin:0 0 6px">Platí jen pro tenhle telefon. Ostatním pošli odkaz.</p>
+    <div class="rada"><input type="time" id="zac" aria-label="Čas začátku" value="${start && zdroj !== 'zkouška' ? new Date(start).toTimeString().slice(0,5) : n.toTimeString().slice(0,5)}"><button class="hl" data-start>Nastavit</button><button data-odkaz>Kopírovat odkaz pro ostatní</button></div><p id="odk" style="overflow-wrap:anywhere;margin:0"></p>
+    <h3>Zkouška</h3><div class="rada"><button data-zkus="1">Začít za 10 vteřin</button><button data-zkus="10">Desetkrát rychleji</button><button data-stop>Zastavit časovače</button></div>
+    <div class="rada" style="margin-top:20px"><button data-zavri>Zavřít</button></div>`;
+  d.showModal();
+}
+const odkaz = () => location.origin+location.pathname+'?start='+$('#zac').value;
+function pismo(o) { const v = Math.min(1.5, Math.max(.85, (nacti('pismo') || 1) + o*.1)); uloz('pismo', v); document.documentElement.style.setProperty('--v', v); }
+function nastav(v) { uloz('start', v); prepocti(); sleduj = true; delete $('#presun').dataset.zavreno; $('#nastaveni').close(); kresli(); nespi(); }
+document.addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return; const D = b.dataset;
+  nespi();
+  if ('kdo' in D) location.hash = slug(D.kdo);
+  else if ('jdi' in D) location.hash = D.jdi === 'uvod' ? '' : D.jdi;
+  else if ('krok' in D) { krok = +D.krok; sleduj = nazivo() && krok === krokTed(kdo); kresli(); scrollTo(0, 0); }
+  else if ('ted' in D) { sleduj = true; kresli(); scrollTo(0, 0); }
+  else if ('nast' in D) nastaveni();
+  else if ('zavri' in D) $('#nastaveni').close();
+  else if ('pismo' in D) pismo(+D.pismo);
+  else if ('start' in D) { const t = cti($('#zac').value); if (t) nastav({t}); }
+  else if ('zkus' in D) nastav({t: Date.now() + 10000, x: +D.zkus});
+  else if ('stop' in D) { uloz('start', null); if (webStart) { uloz('start', {t: Date.now()-2.9*3600e3}); } nastavStop(); }
+  else if ('odkaz' in D) { const o = odkaz(); $('#odk').textContent = o; navigator.clipboard?.writeText(o).then(() => $('#odk').textContent = 'Zkopírováno: '+o, () => {}); }
+  else if ('mensi' in D) { const x = $('#presun'); if (x.classList.contains('maly')) { if (x.querySelector('.mapa')) { x.classList.remove('maly'); b.textContent = 'Zmenšit'; } else { x.dataset.zavreno = tik.presun; x.hidden = true; } } else { x.classList.add('maly'); b.textContent = 'Ukázat plánek'; } }
+});
+function nastavStop() { prepocti(); $('#nastaveni').close(); kresli(); }
+function podleAdresy() {
+  const h = decodeURIComponent(location.hash.slice(1)), k = PORADI.find(k => slug(k) === h);
+  if (k) { if (kdo !== k) { krok = 0; sleduj = true; } kdo = k; pohled = 'postava'; } else pohled = ['hra','rozpis','obrazky'].includes(h) ? h : 'uvod';
+  kresli(); scrollTo(0, 0);
+}
+addEventListener('hashchange', podleAdresy);
+
+/* ---------- start ---------- */
+{
+  const q = new URLSearchParams(location.search);
+  pismo(0);
+  if (q.has('tisk')) {
+    const k = PORADI.find(k => slug(k) === q.get('tisk'));
+    document.body.classList.add('tisk'); document.title = P[k].jmeno;
+    app.innerHTML = `<main>${kartaPostavy(k)}<section class="scena">${PRAVIDLA}<h3 style="margin-top:14px">Tvoje cesta</h3>${P[k].trasa.map(([id, a]) => `<p style="margin:3px 0"><b>${Number.isInteger(a) ? a : Math.floor(a)+':30'}. minuta</b> · ${KDE[S[id].misto]} · ${id}</p>`.replace(':30. minuta', ':30')).join('')}</section>${P[k].trasa.map((_, i) => scena(k, i, true)).join('')}</main>`;
+    document.querySelectorAll('details').forEach(d => d.open = true);
+  } else {
+    if (q.has('start')) { const t = cti(q.get('start')); if (t) uloz('start', {t}); history.replaceState(null, '', location.pathname+location.hash); }
+    prepocti(); podleAdresy(); nactiWeb();
+    if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
+  }
+}
