@@ -1509,7 +1509,7 @@ H: Ježíšmarjá. A já jí tam nechal lampu.
 J: Růženo!
 * Karel ukáže směrem do továrny.
 K: Tam je světlo. Červené.
-* Všichni znehybní. Minutu před koncem se otočte k dětem a řekněte každý svoji větu.
+* Všichni znehybní. Minutu před koncem se otočte k dětem a řekněte každý svoji větu, jako když na to po letech vzpomínáte.
 Z: Celý den jsem hledala pachatele. A to jediné důležité jsem měla od začátku v seznamu.
 K: Já to věděl taky. A držel jsem slib.
 J: Pověsil jsem ceduli. A měl jsem jít nejdřív pro ni.
@@ -1539,11 +1539,11 @@ V: Tak co jí řeknu, až půjde kolem? Poraďte mi.
 * Nech děti radit. Zkus některou větu nahlas.
 V: Nikdo nejde. Je to za rohem. Dvacet kroků. Mohl bych tam dojít.
 * Vstaň. Udělej krok k rohu a zastav se.
-* Minutu před koncem se otoč k dětem:
+* Minutu před koncem se otoč k dětem. Teď už jen vyprávíš, jak to tenkrát dopadlo:
 V: Pak za rohem začalo hořet.
 V: Já nechal vypnout proud, aby nebyla jiskra. A tak tam byla tma.
 V: Bylo to dvacet kroků a já tam nedošel. Já se bál jí to říct a ona se bála mě.
-V: Pan Hruška pak porušil můj příkaz. V pátek jsem mu přidal.
+V: Pan Hruška pak porušil můj příkaz. Druhý den jsem mu přidal.
 
 ## 10F | hospoda | Šest knedlíků | M,B
 * Dvě prázdné židle stojí u stolu. Marie se dívá k oknu.
@@ -1566,10 +1566,10 @@ M: Co když nepřijdou?
 B: Paní ředitelová, slíbil to. Za šest knedlíků.
 M: Dneska něco slíbil každý.
 * Dívejte se k oknu. Děti nechte klepat potichu dál.
-* Minutu před koncem přestaňte klepat a otočte se k dětem:
+* Minutu před koncem přestaňte klepat a otočte se k dětem. Teď už jen vyprávíte, jak to tenkrát dopadlo:
 M: Kroky jsme neslyšely. Za oknem začalo svítit. Červeně.
 B: Já jí poradila dvě slova. „Mám hotovo.“
 M: Hasiči tam byli za čtyři minuty. Seděli zrovna na schůzi kvůli tomu praporu.
-B: Ráno šli oba přes náměstí. Nesli, co z něj zbylo.
+B: A druhý den ráno šli oba přes náměstí. Nesli, co z něj zbylo.
 M: Potkali tetu. Ta řekla, že na hasičský prapor konečně vypadá opravdově. A že se ti dva drží za ruku, prý vidí taky.
 

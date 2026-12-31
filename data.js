@@ -1,6 +1,6 @@
 // Tenhle soubor se vyrábí sám: python3 nastroje/sestav.py
 window.HRA = {
- "verze": "31. 12. 18:05:07",
+ "verze": "31. 12. 18:08:55",
  "postavy": {
   "J": {
    "jmeno": "Josef Berger",
@@ -6606,7 +6606,7 @@ window.HRA = {
     ],
     [
      "*",
-     "Všichni znehybní. Minutu před koncem se otočte k dětem a řekněte každý svoji větu."
+     "Všichni znehybní. Minutu před koncem se otočte k dětem a řekněte každý svoji větu, jako když na to po letech vzpomínáte."
     ],
     [
      "Z",
@@ -6733,7 +6733,7 @@ window.HRA = {
     ],
     [
      "*",
-     "Minutu před koncem se otoč k dětem:"
+     "Minutu před koncem se otoč k dětem. Teď už jen vyprávíš, jak to tenkrát dopadlo:"
     ],
     [
      "V",
@@ -6749,7 +6749,7 @@ window.HRA = {
     ],
     [
      "V",
-     "Pan Hruška pak porušil můj příkaz. V pátek jsem mu přidal."
+     "Pan Hruška pak porušil můj příkaz. Druhý den jsem mu přidal."
     ]
    ],
    "cas": "",
@@ -6847,7 +6847,7 @@ window.HRA = {
     ],
     [
      "*",
-     "Minutu před koncem přestaňte klepat a otočte se k dětem:"
+     "Minutu před koncem přestaňte klepat a otočte se k dětem. Teď už jen vyprávíte, jak to tenkrát dopadlo:"
     ],
     [
      "M",
@@ -6863,7 +6863,7 @@ window.HRA = {
     ],
     [
      "B",
-     "Ráno šli oba přes náměstí. Nesli, co z něj zbylo."
+     "A druhý den ráno šli oba přes náměstí. Nesli, co z něj zbylo."
     ],
     [
      "M",
