@@ -5,10 +5,10 @@ window.HRA = {
    "jmeno": "Josef Berger",
    "role": "strojník",
    "text": [
-    "Jsi Josef, strojník z Liberce. Doma mu říkáte Reichenberg. Česky umíš docela obstojně, jen ti sem tam ujede koncovka. Do tkalcovny v Lomnici tě pozvali, abys dal do pořádku stavy. Stavy už jsou v pořádku, ale ty jsi pořád tady. Líbí se ti Růžena, která na jednom z nich tká.",
-    "Když máš něco opravit, víš přesně, co dělat. Když máš Růženě říct něco hezkého, radši ještě jednou zkontroluješ řemen."
+    "Jsi Josef, strojník z Liberce. Doma mu říkáte Reichenberg. Česky umíš docela obstojně, jen ti sem tam ujede koncovka. Do tkalcovny v Lomnici tě pozvali, abys dal do pořádku stavy. Stavy už jsou v pořádku, ale ty jsi pořád tady.",
+    "Tkadlena Růžena totiž řekla, že potřebuje strojníka. Tak s ní po práci tajně tkáš prapor pro hasiče. Neumíš lhát a máš přísný obličej, takže si všichni myslí, že se zlobíš. Růžena se ti líbí. Neřekl jsi jí to, ale spravil jsi jí třikrát stav, který byl v pořádku."
    ],
-   "sebou": "cedule NEZAPÍNAT na papíře, Růženina rukavice schovaná v kapse, hodinky",
+   "sebou": "cedule NEZAPÍNAT na papíře",
    "ticho": "Já hledám kladivo. Neviděli jste ho?",
    "trasa": [
     [
@@ -77,10 +77,10 @@ window.HRA = {
    "jmeno": "Růžena Vítová",
    "role": "tkadlena",
    "text": [
-    "Jsi Růžena a tkáš plátno v místní továrně. V práci jsi rychlá, v řeči ještě rychlejší. Chodíš s Josefem, strojníkem z Liberce. Nikdo to neví, nebo si to aspoň myslíš.",
-    "Josef je Němec. Tvoje teta má na Němce svůj názor a říká ho nahlas i před krámem. Odvahu máš skoro na všechno. Jen vzít Josefa za ruku na náměstí, na to ještě ne."
+    "Jsi Růžena a tkáš plátno v místní továrně. V práci jsi rychlá, v řeči ještě rychlejší a nápady máš rychlejší než rozum. Zrovna teď po práci tajně tkáš prapor pro hasiče, na továrním stavu a z tovární nitě. Pomáhá ti Josef, strojník z Liberce.",
+    "Prapor musí být dneska večer u tvojí tety. Teta velí hasičskému plesu a bojí se jí i hasiči. Ty se bojíš jenom jí a pana ředitele. Když se tě někdo na něco zeptá, odpovíš dřív, než domyslíš co. Josef je fajn. Víc o tom nepřemýšlíš. Skoro."
    ],
-   "sebou": "kousek bílé látky se třemi červenými stehy (třetí má na konci očko), papírovou lampu dostaneš od Václava",
+   "sebou": "kousek bílé látky se třemi červenými stehy (třetí má na konci očko), bílé prostěradlo jako prapor a koště. Papírovou lampu dostaneš od Václava",
    "ticho": "Vy mě sledujete kvůli tetě? Tak dobře.",
    "trasa": [
     [
@@ -201,8 +201,8 @@ window.HRA = {
    "jmeno": "Marie Mastná",
    "role": "ředitelova žena",
    "text": [
-    "Jsi Marie. Znáš v Lomnici každého a každý zná tebe. Když má někdo trápení, sedne si k tobě ke stolu a za chvíli ti všechno poví. Mluvíš rychle, lidem skáčeš do řeči a myslíš to dobře.",
-    "Svého muže Viléma máš ráda. Zlobí tě jen to, když před tebou něco tají, a dnes určitě tají. Jako malá jsi sedávala u tkadleny Anny, která tě učila vyšívat. Anna už dávno nežije, ale často si na ni vzpomeneš."
+    "Jsi Marie, žena ředitele továrny. Tvůj muž má továrnu a ty máš na starosti všechno ostatní: Lomnici, večeři a jeho. Kdo má hlad, dostane polévku. Kdo něco tají, dostane polévku a pár otázek.",
+    "Dnes jsi zjistila, že tvůj muž poslal telegram, ve kterém stojí „Ženě nic neříkejte“. To neměl dělat. Pustíš se do pátrání, vyslechneš každého, koho potkáš, a u toho stihneš uvařit svíčkovou. Lidem skáčeš do řeči, protože už víš, co chtějí říct. Většinou máš pravdu."
    ],
    "sebou": "nic. Ústřižek se třemi červenými stehy dostaneš od Zdenky",
    "ticho": "A co vy, jedli jste vůbec něco?",
@@ -264,7 +264,7 @@ window.HRA = {
    "role": "noční hlídač",
    "text": [
     "Jsi Václav a továrnu zamykáš už tolik let, že bys trefil i poslepu. Vždycky vezmeš za kliku dvakrát. Co se v noci stane, zapíšeš do knihy i s přesným časem.",
-    "Rád si z lidí děláš legraci, nejvíc když se sám trochu bojíš. Kdysi sis měl vzít tkadlenu Annu, jenže umřela. Je to dvacet let. Moc o tom nemluvíš, ale na místo, kde sedávala, se radši nechodíš dívat."
+    "Dvakrát bereš za kliku kvůli Anně. To byla tkadlena a ty jsi ji tu jednou omylem zamkl na celou noc. Je to dvacet let, Anna už nežije, ale lidi ti to připomínají pořád. Rád si z lidí děláš legraci, nejvíc když se sám trochu bojíš. A že se bojíš, poznají všichni, protože se bojíš nahlas."
    ],
    "sebou": "sešit jako knihu obchůzek, tužku, lampu z papíru, klíč (stačí naznačit)",
    "ticho": "Počkejte. Slyšeli jste něco? Ne? Tak dobře.",
@@ -336,7 +336,7 @@ window.HRA = {
    "role": "tkadlena",
    "text": [
     "Jsi Anna a už dvacet let jsi mrtvá. V neděli jsi měla pohřeb a v pondělí jsi šla do práce jako obvykle. Od té doby sedíš v dílně u svého stavu a tkáš.",
-    "Nestrašíš a nenaříkáš. Mluvíš tiše a obyčejně, jako když si k tobě někdo přisedne o přestávce. Někdo tě vidí a někdo ne. Máš radost z každého, kdo si s tebou popovídá. Nejvíc by tě potěšil hlídač Václav, kterého sis měla vzít."
+    "Nestrašíš a nenaříkáš, na to nemáš povahu. Mluvíš klidně a k věci, i když ostatní omdlévají. Někdo tě vidí a někdo ne. Na hlídače Václava máš spadeno: jednou tě tu zamkl a dodnes ti dluží snídani. Vlastně se těšíš, až ho zase uvidíš."
    ],
    "sebou": "složený obrázek ruky (najdeš ho tady v aplikaci), starý kapesník. Stav je obyčejný stůl",
    "ticho": "Já mám času dost. Povídejte vy.",
@@ -909,72 +909,80 @@ window.HRA = {
      "Je to složitá stav."
     ],
     [
-     "R",
-     "Josefe, on je v pořádku!"
-    ],
-    [
-     "J",
-     "Já vím. Já ho spravil v pondělí."
+     "*",
+     "Rozhlédnou se, jestli je nikdo neposlouchá. Josef si k ní přisedne."
     ],
     [
      "R",
-     "Tak co jsi na něm dělal včera?"
+     "(šeptem) Je schovaný?"
     ],
     [
      "J",
-     "Díval jsem se."
+     "Pod stavem. V koši na prádlo."
     ],
     [
      "R",
-     "Na stav?"
+     "(dětem) To jste neslyšeli. …Slyšeli. No dobře. My po práci tajně tkáme prapor pro hasiče. Na továrním stavu."
     ],
     [
      "J",
-     "Taky."
+     "Z tovární nitě."
+    ],
+    [
+     "R",
+     "To jsi říkat nemusel!"
+    ],
+    [
+     "J",
+     "Z moc hezká tovární nitě."
+    ],
+    [
+     "R",
+     "V sobotu mají ples a prapor musí být dneska večer u mojí tety. Ona to má na starosti. A s tetou se nesmlouvá."
+    ],
+    [
+     "J",
+     "Ví tvoje teta, že prapor pro české hasiče dělá Němec?"
+    ],
+    [
+     "R",
+     "Teta ví, že ho dělá odborník."
+    ],
+    [
+     "J",
+     "Z Liberec."
+    ],
+    [
+     "R",
+     "To jsem jí zapomněla říct."
     ],
     [
      "*",
-     "Otočí se k sobě. Josef si k ní přisedne."
+     "Růžena zvážní."
     ],
     [
      "R",
-     "Hele, ale teď vážně. Hlídač říkal, že tam v noci někdo tkal. Víš, na kterém stavu? Na mém."
+     "Ale hlídač říkal, že v noci někdo tkal. To byl náš stav! Byls to ty?"
     ],
     [
      "J",
-     "Na tvém to nejde. Já jsem z něj večer sundal řemen."
+     "Ne. Já z něj večer sundal řemen a zamkl ho do skříňka. Bez řemene stav nejede. To je jako kolo bez řetězu."
     ],
     [
      "R",
-     "Tak ho někdo vrátil."
+     "Tak kdo udělal tohle? (ukáže látku) Tři červené stehy. My přece žádnou červenou nemáme!"
     ],
     [
      "J",
-     "Nevrátil. Je zamčený v moje skříňka. A bez řemene stav nejede. To je jako kolo bez řetězu."
+     "Nemáme. Proto je ten oheň na praporu modrý."
     ],
     [
      "R",
-     "A co když ho někdo točil rukou?"
+     "Takže tu má někdo červenou nit a nic nám neřekl."
     ],
     [
      "J",
-     "Celou řadu? To by ho ráno bolel ruka."
-    ],
-    [
-     "R",
-     "Tak kdo mi tam udělal tohle? (ukáže látku) Tři červené stehy. Večer tam nebyly."
-    ],
-    [
-     "J",
-     "To jsi nedělala ty?"
-    ],
-    [
-     "R",
-     "Ne. My ani červenou nit nemáme."
-    ],
-    [
-     "J",
-     "Já se půjdu podívat na ten řemen."
+     "Já se podívám na ten řemen."
     ],
     [
      "R",
@@ -995,8 +1003,8 @@ window.HRA = {
    ],
    "cas": "Růžena půjčí dětem látku. „Podívejte se na ten třetí steh. Má na konci očko. Vidíte?“",
    "cestou": {
-    "J": "Kdyby se někdo ptal, my jsme se vůbec nebavili.",
-    "R": "Nikomu to neříkejte. Hlavně ne mojí tetě."
+    "J": "Kdyby se někdo ptal, seděli jsme každý zvlášť.",
+    "R": "O tom praporu nikomu ani slovo. Hlavně ne panu řediteli."
    }
   },
   "2B": {
@@ -1091,7 +1099,23 @@ window.HRA = {
     ],
     [
      "B",
-     "Na „brzy“ nemám kolonku."
+     "Na „brzy“ nemám kolonku. A máme zase větší odpad. Čtyři cívky modré."
+    ],
+    [
+     "V",
+     "To se stává."
+    ],
+    [
+     "B",
+     "Čtyři cívky nejsou odpad. To je prapor."
+    ],
+    [
+     "V",
+     "O žádném praporu nevím. A vy taky ne. Až mi to budou chtít říct, tak za mnou přijdou."
+    ],
+    [
+     "*",
+     "Albína to zapíše jako odpad."
     ],
     [
      "V",
@@ -1152,19 +1176,27 @@ window.HRA = {
    "radky": [
     [
      "M",
-     "Slečno Zdenko. Kdo psal ten telegram?"
+     "Slečno Zdenko, kolik stojí v telegramu jedno slovo?"
     ],
     [
      "Z",
-     "To vám nesmím říct."
+     "Korunu."
     ],
     [
      "M",
-     "Takže můj muž."
+     "„Ženě nic neříkejte.“ To jsou tři koruny."
     ],
     [
      "Z",
-     "To jsem neřekla."
+     "Ano."
+    ],
+    [
+     "M",
+     "Takže můj muž zaplatil tři koruny, abych nic nevěděla. A teď to ví celá radnice."
+    ],
+    [
+     "Z",
+     "To vám nesmím potvrdit."
     ],
     [
      "M",
@@ -1262,7 +1294,7 @@ window.HRA = {
    "cas": "Marie si ověří u dětí: „Všimli jste si, že můj muž něco tají? Já taky. A jak se to na něm pozná?“",
    "cestou": {
     "Z": "Vy jste nic neslyšeli, ano? Já jsem nic neřekla.",
-    "M": "Podívám se do starých knih. Třeba si tu Annu jen pletu."
+    "M": "Tři koruny! Tak já se teď schválně dozvím úplně všechno. Začneme ve starých knihách."
    }
   },
   "2D": {
@@ -1579,11 +1611,19 @@ window.HRA = {
     ],
     [
      "R",
-     "Nemohl. To není vyšité. Je to utkané dovnitř, podívejte se zezadu. A červenou nit tu nikdo nemá. My celý týden tkáme bílá prostěradla."
+     "Nemohl. To není vyšité. Je to utkané dovnitř, podívejte se zezadu. A červenou nit tu nikdo nemá. My celý týden tkáme jenom bílá prostěradla."
     ],
     [
      "K",
-     "Můžu si to vzít do novin?"
+     "Jenom?"
+    ],
+    [
+     "R",
+     "Jenom. Proč? Co jiného bychom asi tkali?"
+    ],
+    [
+     "K",
+     "Já nevím. Já se jen ptám. A můžu si tu látku vzít do novin?"
     ],
     [
      "R",
@@ -1649,7 +1689,7 @@ window.HRA = {
    "cas": "Karel nakreslí ty tři stehy do sešitu a děti rozhodnou, jestli to má správně.",
    "cestou": {
     "K": "Ředitel něco vystřihl a mlčí o tom. To si zapíšu dvakrát.",
-    "R": "Ještě že se nezeptal na Josefa."
+    "R": "Ustřihne kus látky a vyhýbá se mi. On o tom praporu ví!"
    }
   },
   "3B": {
@@ -1982,7 +2022,15 @@ window.HRA = {
     ],
     [
      "M",
-     "Já vím. Dala jsem jí do rakve svůj kapesník. Naučila mě na něm vyšívat."
+     "Já vím. Půjčila jsem jí do rakve kapesník."
+    ],
+    [
+     "B",
+     "Půjčila?"
+    ],
+    [
+     "M",
+     "No, ještě mi ho nevrátila."
     ],
     [
      "*",
@@ -2002,21 +2050,29 @@ window.HRA = {
     ],
     [
      "M",
-     "Měli se brát."
+     "Zamkl ji tu."
     ],
     [
      "B",
-     "To jsem nevěděla."
+     "Cože?"
     ],
     [
      "M",
-     "On to nikomu neříká. Zajdu za ním."
+     "Na celou noc. Omylem. Od té doby bere za kliku dvakrát."
+    ],
+    [
+     "B",
+     "To přece nedává smysl."
+    ],
+    [
+     "M",
+     "To mu říkala taky."
     ]
    ],
    "cas": "Albína dá dětem knihu a ústřižek: „Podívejte se vy, máte lepší oči. Je to stejné?“",
    "cestou": {
     "B": "Tkadlena, která je dvacet let mrtvá. Kam já to mám zapsat?",
-    "M": "Nikdy na mě nekřičela. Ani když měla."
+    "M": "Jestli tu v noci tkala Anna, tak bych ráda věděla, kdo jí to platí. U nás totiž nikdo."
    }
   },
   "3E": {
@@ -2152,7 +2208,7 @@ window.HRA = {
    "id": "4A",
    "blok": 4,
    "misto": "náměstí",
-   "nazev": "Pět kroků",
+   "nazev": "To je žebřík",
    "kdo": [
     "R",
     "J"
@@ -2160,27 +2216,75 @@ window.HRA = {
    "radky": [
     [
      "*",
-     "Josef nabídne Růženě rámě."
+     "Růžena má koště. Když žádné není, nesou jen pomyslné."
     ],
     [
      "R",
-     "Tady? Na náměstí?"
+     "Drž to. Představ si, že je to ten prapor."
     ],
     [
      "J",
-     "Jen kousek. Támhle k rohu."
-    ],
-    [
-     "*",
-     "Růžena se rozhlédne."
+     "Je to koště."
     ],
     [
      "R",
-     "Tak jo. Ale jen kousek."
+     "Prapor má s žerdí dva metry. Musíme vymyslet, jak ho odneseme přes náměstí, aby si nikdo ničeho nevšiml."
+    ],
+    [
+     "J",
+     "Normálně. Na rameno."
     ],
     [
      "*",
-     "Jdou zavěšení a oba nahlas počítají kroky: jedna, dva, tři, čtyři, pět. Růžena se ho pustí a odskočí."
+     "Josef si dá koště na rameno, otočí se a málem s ním Růženu trefí."
+    ],
+    [
+     "R",
+     "Tak takhle ne."
+    ],
+    [
+     "J",
+     "A co když se někdo zeptá, co to je?"
+    ],
+    [
+     "R",
+     "Řekneme, že žebřík."
+    ],
+    [
+     "J",
+     "Zabalený v prostěradle?"
+    ],
+    [
+     "R",
+     "Aby mu nebyla zima."
+    ],
+    [
+     "*",
+     "Podívají se na sebe."
+    ],
+    [
+     "J",
+     "Já bych to řekl panu řediteli."
+    ],
+    [
+     "R",
+     "Ne! On ustřihl konec látky z mého stavu a celý den se mi vyhýbá. On to ví. A čeká, až se přiznáme."
+    ],
+    [
+     "J",
+     "Tak se přiznáme."
+    ],
+    [
+     "R",
+     "A víš, co udělá? Zavolá si tetu."
+    ],
+    [
+     "J",
+     "Dobře. Žebřík."
+    ],
+    [
+     "*",
+     "Jdou za sebou, koště nesou na ramenou a oba nahlas počítají kroky: jedna, dva, tři, čtyři, pět. Růžena uskočí a nechá v tom Josefa samotného."
     ],
     [
      "J",
@@ -2196,73 +2300,29 @@ window.HRA = {
     ],
     [
      "R",
-     "Promiň."
+     "Ale koukal se úplně jako ona."
     ],
     [
      "J",
-     "Pět kroků. Včera to bylo sedm."
+     "Já teď mám jít do strojovny. S koštětem?"
     ],
     [
      "R",
-     "Ona mě zastavila před krámem. Přede všemi. „To v celé Lomnici není jeden Čech, že musíš chodit s Němcem?“"
+     "Nech ho tady. A tvař se, že jsi nic nenesl."
     ],
     [
      "J",
-     "A co jsi řekla?"
+     "Já nic nenesl."
     ],
     [
      "R",
-     "Nic."
-    ],
-    [
-     "J",
-     "Vůbec nic?"
-    ],
-    [
-     "R",
-     "Že jsi mi přišel spravit stav."
-    ],
-    [
-     "J",
-     "To jsi jí řekla i v úterý."
-    ],
-    [
-     "R",
-     "Nic lepšího mě nenapadlo."
-    ],
-    [
-     "*",
-     "Ticho."
-    ],
-    [
-     "J",
-     "Já o tobě napsal mamince. Chce ti uplést rukavice. Ptá se, jak velkou máš ruku."
-    ],
-    [
-     "*",
-     "Natáhne ruku. Růžena mu skoro podá svoji, pak se rozhlédne a schová ji za záda."
-    ],
-    [
-     "J",
-     "Dobře. Tak jí napíšu, že nevím."
-    ],
-    [
-     "R",
-     "Josefe, počkej."
-    ],
-    [
-     "J",
-     "Já musím do strojovny."
-    ],
-    [
-     "*",
-     "Odejde. Růžena zůstane stát."
+     "Vidíš, jak ti to jde."
     ]
    ],
-   "cas": "Růžena se dětí zeptá: „Styděli jste se někdy za něco, co vůbec nebylo špatně?“",
+   "cas": "Děti radí, za co by se ještě dal vydávat dvoumetrový balík v prostěradle. Růžena si vybere nejlepší nápad.",
    "cestou": {
-    "J": "Ten řemen v té skříňce byl. To jsem jí ani neřekl.",
-    "R": "Stačilo mu podat ruku. Nic víc."
+    "J": "Ten řemen v té skříňce byl. To jsem jí v tom zmatku ani neřekl.",
+    "R": "Pět kroků. K tetě je jich asi dvě stě."
    }
   },
   "4B": {
@@ -2507,7 +2567,7 @@ window.HRA = {
    "id": "4D",
    "blok": 4,
    "misto": "chodba",
-   "nazev": "Horká brambora",
+   "nazev": "Dlužíš mi snídani",
    "kdo": [
     "H",
     "M"
@@ -2535,47 +2595,55 @@ window.HRA = {
     ],
     [
      "M",
-     "Učila mě to Anna. Vy jste ji znal, viďte?"
+     "Mě to naučila Anna. Ta, co jste ji tu zamkl."
     ],
     [
      "H",
-     "Trochu."
+     "To bylo jednou!"
     ],
     [
      "M",
-     "Nosil jste jí každý večer horkou bramboru."
+     "Na celou noc."
     ],
     [
      "H",
-     "Trochu jsem ji znal a měla hlad."
+     "Já přece zavolal do dílny, jestli tu někdo není. A nikdo se neozval."
     ],
     [
      "M",
-     "V kapse. Aby nevystydla."
+     "Ozvala se. Řekla: „Ještě jednu řadu.“"
     ],
     [
      "H",
-     "Jednou jsem dal i vám."
+     "Ale potichu!"
     ],
     [
      "M",
-     "Já vím. Pak jsem za vámi chodila každý den."
+     "A co ráno?"
     ],
     [
      "H",
-     "Musel jsem nosit dvě. Na jaře jsme se měli brát."
+     "Ráno seděla tam, kde večer. A řekla: „Dlužíš mi snídani.“ Tak jsem jí přinesl horkou bramboru."
+    ],
+    [
+     "M",
+     "A?"
+    ],
+    [
+     "H",
+     "Že je přesolená. A že se to teda nepočítá."
     ],
     [
      "*",
-     "Chvíli nic."
+     "Marie ukáže ústřižek."
     ],
     [
      "M",
-     "(ukáže ústřižek) Tohle bylo dneska ráno na stavu."
+     "Tohle bylo dneska ráno na stavu."
     ],
     [
      "H",
-     "To je její. To jsou její stehy."
+     "To jsou její stehy."
     ],
     [
      "M",
@@ -2583,7 +2651,7 @@ window.HRA = {
     ],
     [
      "H",
-     "Já jsem na ni zavolal: „Anno, nech toho.“ Jen tak. Ze zvyku."
+     "Já na ni zavolal: „Anno, nech toho.“ Jen tak. Ze zvyku."
     ],
     [
      "M",
@@ -2611,17 +2679,17 @@ window.HRA = {
     ],
     [
      "M",
-     "Že tam bude?"
+     "Že vás bude strašit?"
     ],
     [
      "H",
-     "Že tam nebude."
+     "Že bude chtít tu snídani."
     ]
    ],
    "cas": "Naučte děti rytmus. Půlka dělá „ťuk, ťuk“, druhá „šššš“.",
    "cestou": {
     "H": "Půjdete se mnou až dozadu, že jo? Já tam sám nechodím.",
-    "M": "Byl to Růženin stav. S tou musím mluvit."
+    "M": "Duch, hlídač a brambora. A můj muž tvrdí, že se nic neděje."
    }
   },
   "4E": {
@@ -2749,7 +2817,7 @@ window.HRA = {
    "id": "5A",
    "blok": 5,
    "misto": "hospoda",
-   "nazev": "Dobrý den, slečno",
+   "nazev": "Já vím všechno",
    "kdo": [
     "R",
     "M"
@@ -2757,87 +2825,83 @@ window.HRA = {
    "radky": [
     [
      "M",
-     "Růženo! Hledám tě. To byl tvůj stav, co v noci jel, viď? Počkej, ty brečíš?"
+     "Růženo, sedni si. Já vím všechno."
     ],
     [
      "R",
-     "Ne."
+     "(vyděšeně) Všechno?"
     ],
     [
      "M",
-     "Tak proč ti teče nos?"
+     "V noci jel tvůj stav."
     ],
     [
      "R",
-     "Je tu zima."
+     "V noci? V noci ne! Jenom po práci!"
     ],
     [
      "M",
-     "A jak se ta zima jmenuje?"
+     "Co po práci?"
+    ],
+    [
+     "R",
+     "Nic. A co víte vy?"
+    ],
+    [
+     "M",
+     "Teď se ptám já. Ta nit…"
+    ],
+    [
+     "R",
+     "Já ji zaplatím!"
+    ],
+    [
+     "M",
+     "Jakou nit zaplatíš?"
+    ],
+    [
+     "R",
+     "A jakou nit myslíte vy?"
+    ],
+    [
+     "M",
+     "Červenou."
+    ],
+    [
+     "R",
+     "(oddechne si) Jo, červenou! Tu nemám. Kdybych ji měla, vypadá to úplně jinak."
+    ],
+    [
+     "M",
+     "Co vypadá jinak?"
+    ],
+    [
+     "R",
+     "Nic."
     ],
     [
      "*",
-     "Růžena se zasměje a utře si nos."
-    ],
-    [
-     "R",
-     "On mi na náměstí nabídl ruku a já se lekla, že nás uvidí teta. Tak jsem se pustila."
+     "Marie se na ni dlouho dívá."
     ],
     [
      "M",
-     "A co on?"
+     "Ty něco tajíš."
     ],
     [
      "R",
-     "Šel pryč. Myslí si, že se za něj stydím."
+     "Já ne."
     ],
     [
      "M",
-     "A stydíš?"
-    ],
-    [
-     "R",
-     "Za sebe."
-    ],
-    [
-     "M",
-     "Tak mu to řekni. Zkus to na mně, já budu on. (hlubokým hlasem) Dobrý den, slečno."
-    ],
-    [
-     "R",
-     "Takhle nemluví!"
-    ],
-    [
-     "M",
-     "A jak mluví?"
-    ],
-    [
-     "R",
-     "Hezky."
-    ],
-    [
-     "M",
-     "(ještě hlouběji) Hezký den, slečno."
+     "Můj muž taky tvrdí, že ne. A tváří se u toho úplně stejně."
     ],
     [
      "*",
-     "Růžena se směje. Pak se nadechne."
-    ],
-    [
-     "R",
-     "Promiň. Já se nestyděla za tebe. Styděla jsem se za sebe."
+     "Marie ukáže ústřižek."
     ],
     [
      "M",
-     "Odpouštím ti. No vidíš, a máš to."
-    ],
-    [
-     "*",
-     "Růžena vstane."
-    ],
-    [
-     "M",
-     "Ještě něco. (ukáže ústřižek) Tohle bylo ráno na tvém stavu."
+     "Tohle bylo ráno na tvém stavu."
     ],
     [
      "R",
@@ -2845,25 +2909,45 @@ window.HRA = {
     ],
     [
      "M",
-     "Jedna tkadlena. Anna. Je dvacet let mrtvá."
+     "Anna. Jedna tkadlena."
     ],
     [
      "R",
-     "Mrtvá? A co dělala na mém stavu?"
+     "A ta má červenou nit?"
     ],
     [
      "M",
-     "Nevím. Ale nebuď dneska v dílně sama. Slib mi to."
+     "Ta je dvacet let mrtvá."
+    ],
+    [
+     "*",
+     "Chvíli nic."
     ],
     [
      "R",
-     "Dobře. Nebudu tam sama."
+     "A nevíte, kam ji dala?"
+    ],
+    [
+     "M",
+     "Růženo!"
+    ],
+    [
+     "R",
+     "Já se jen ptám."
+    ],
+    [
+     "M",
+     "Já nevím, co se tu děje, ale nebuď dneska v dílně sama. Slib mi to."
+    ],
+    [
+     "R",
+     "Slibuju. Sama tam nebudu."
     ]
    ],
-   "cas": "Marie nabídne dětem, že si na ní taky můžou zkusit omluvu. „Komu? Dobrý den, já jsem váš bratr.“",
+   "cas": "Marie vyslýchá děti: „A co tajíte vy? Já to vidím na nose.“",
    "cestou": {
-    "R": "Nebudu tam sama. To je vlastně výborný nápad.",
-    "M": "A teď na mého muže. Má v kabátě obrázek a já ho chci vidět."
+    "R": "Sama tam nebudu. Bude tam Josef. A koš na prádlo.",
+    "M": "Tahle holka něco tají. Ale všechno popořadě. Napřed manžel."
    }
   },
   "5B": {
@@ -2894,7 +2978,31 @@ window.HRA = {
     ],
     [
      "Z",
-     "Pan ředitel. Ještě vám to řekne sám. Je to těžké?"
+     "Pan ředitel. Ještě vám to řekne sám."
+    ],
+    [
+     "J",
+     "On chce se mnou mluvit? O čem?"
+    ],
+    [
+     "Z",
+     "O proudu."
+    ],
+    [
+     "J",
+     "Jenom o proudu?"
+    ],
+    [
+     "Z",
+     "A o čem ještě?"
+    ],
+    [
+     "J",
+     "O ničem. Proud mi úplně stačí."
+    ],
+    [
+     "Z",
+     "A je to těžké?"
     ],
     [
      "J",
@@ -2958,7 +3066,7 @@ window.HRA = {
     ],
     [
      "Z",
-     "Vy jste dneska smutný."
+     "Vy jste dneska nějaký nervózní."
     ],
     [
      "J",
@@ -2970,13 +3078,13 @@ window.HRA = {
     ],
     [
      "J",
-     "Dneska je ta písnička pryč."
+     "Včera se mnou pan ředitel nechtěl mluvit."
     ]
    ],
    "cas": "Josef ukáže dětem, kde je páka, a nechá je naznačit, jak se vypíná. „Ještě ne doopravdy. Až v pět.“",
    "cestou": {
     "J": "Páka, cedule a zpátky pro kladivo.",
-    "Z": "On není smutný kvůli proudu. To poznám."
+    "Z": "Kvůli proudu nervózní není. To poznám."
    }
   },
   "5C": {
@@ -3225,7 +3333,7 @@ window.HRA = {
     ],
     [
      "A",
-     "O dvacet let. A bez brambory."
+     "O dvacet let. A bez snídaně."
     ],
     [
      "H",
@@ -3233,11 +3341,19 @@ window.HRA = {
     ],
     [
      "A",
-     "Kde bych byla?"
+     "Kde bych byla? Zamkl jsi."
+    ],
+    [
+     "H",
+     "To bylo jednou!"
+    ],
+    [
+     "A",
+     "Stačilo."
     ],
     [
      "*",
-     "Václav přijde blíž a sedne si."
+     "Václav přijde blíž a opatrně si sedne."
     ],
     [
      "H",
@@ -3257,51 +3373,51 @@ window.HRA = {
     ],
     [
      "H",
-     "Kde jsi celou dobu byla?"
+     "Anno, tys umřela kvůli tomu, že jsem tě tu zamkl?"
     ],
     [
      "A",
-     "Tady. Ty chodíš jenom ke dveřím."
+     "Ale ne. Umřela jsem až v zimě. Na chřipku."
     ],
     [
      "H",
-     "Já myslel, že tu nikdo není."
+     "A já si to dvacet let vyčítám!"
     ],
     [
      "A",
-     "Já vím. Vždycky jsi to řekl nahlas. „Nikdo tu není.“"
+     "Tu chřipku?"
+    ],
+    [
+     "H",
+     "Ne. Tu noc."
+    ],
+    [
+     "A",
+     "To je v pořádku. Tu noc si vyčítej."
     ],
     [
      "*",
-     "Usmějí se."
+     "Václav přikývne. Zaslouží si to."
     ],
     [
      "H",
-     "Víš, co jsi mi řekla naposled? Stál jsem ve dveřích a říkal: „Pojď, už zamykám.“"
+     "Já ale tenkrát zavolal, jestli tu někdo není."
     ],
     [
      "A",
-     "„Ještě jednu řadu.“"
+     "Ode dveří. A já řekla: „Ještě jednu řadu.“"
     ],
     [
      "H",
-     "Tak jsem šel napřed. A ráno už jsi nepřišla. Měl jsem počkat."
+     "To jsem neslyšel."
     ],
     [
      "A",
-     "Měl jsi hlad. Tak jsi šel domů."
-    ],
-    [
-     "*",
-     "Chvíli nic."
-    ],
-    [
-     "A",
-     "Slib mi něco. Až budeš dneska zamykat, dojdi až sem dozadu. Ne jen ke dveřím. Když tu někdo sedí potichu, ode dveří ho nevidíš."
+     "Tak mi něco slib. Až budeš dneska zamykat, dojdi až sem dozadu. Když tu někdo sedí potichu, ode dveří ho nevidíš."
     ],
     [
      "H",
-     "Dojdu. Slibuju. A zítra ti přinesu bramboru."
+     "Dojdu. Slibuju. A zítra ti přinesu tu snídani."
     ],
     [
      "A",
@@ -3319,102 +3435,90 @@ window.HRA = {
    "cas": "Václav se dětí zeptá, jestli nemá někdo v kapse bramboru. Vezme cokoli k jídlu, Anna to pochválí a vrátí.",
    "cestou": {
     "H": "Vy jste ji taky viděli, že jo? Řekněte, že jo.",
-    "A": "On si pořád myslí, že za to může."
+    "A": "Dvacet let si vyčítá chřipku. To je celý on."
    }
   },
   "6A": {
    "id": "6A",
    "blok": 6,
    "misto": "náměstí",
-   "nazev": "Porucha",
+   "nazev": "Generálka",
    "kdo": [
     "R",
     "J"
    ],
    "radky": [
     [
-     "*",
-     "Josef jde kolem a dělá, že Růženu nevidí."
-    ],
-    [
      "R",
-     "Pane mistr, já mám poruchu."
+     "Tak ještě jednou. Já nesu prapor a ty jsi hlídač."
     ],
     [
      "J",
-     "Na stavu?"
+     "Proč já jsem hlídač?"
     ],
     [
      "R",
-     "Na puse. Když mám něco říct před lidmi, zasekne se."
+     "Protože máš přísný obličej."
     ],
     [
      "J",
-     "To já spravit neumím."
-    ],
-    [
-     "R",
-     "Tak to zkusím sama. Promiň. Já se nestyděla za tebe. Styděla jsem se za sebe."
+     "To je můj normální obličej."
     ],
     [
      "*",
-     "Josef chvíli nic neříká."
+     "Růžena nese pomyslný dvoumetrový balík. Josef se jí postaví do cesty."
     ],
     [
      "J",
-     "Já jsem se zlobil."
+     "Stát! Co to nesete?"
     ],
     [
      "R",
-     "Já vím. Moc?"
+     "Žebřík."
     ],
     [
      "J",
-     "Dvacet minut."
+     "Tak pojďte dál."
     ],
     [
      "R",
-     "To je na tebe hodně."
+     "Josefe! Máš se zeptat, proč je v prostěradle!"
     ],
     [
      "J",
-     "Já se chtěl zlobit hodinu. Ale nevydržel jsem to."
+     "Já ti to věřil."
     ],
     [
      "R",
-     "A teď?"
+     "Ty jsi hrozný hlídač."
     ],
     [
      "J",
-     "Už jen trochu. (podívá se na hodinky) Tak minutu."
+     "Ty jsi hrozný zloděj."
     ],
     [
      "*",
-     "Oba čekají a dívají se na hodinky."
-    ],
-    [
-     "J",
-     "Dobrý."
+     "Oba si toho váží."
     ],
     [
      "R",
-     "Přijď před pátou do dílny. K mému stavu. Všichni půjdou domů a budeme mít chvíli jen pro sebe."
+     "Dobře. Kdy to uděláme?"
     ],
     [
      "J",
-     "V pět mám vypnout proud a pověsit ceduli na vrata."
+     "V pět mám vypnout proud a pověsit ceduli na vrata. Všichni půjdou domů."
     ],
     [
      "R",
-     "Tak přijď předtím. Pak vypneš ten proud, vrátíš se pro mě a půjdeme spolu."
+     "Tak to je ono! Teď ho nepronesu, Zdenka stojí u vrat a všechno si píše. Počkám v dílně, až budou pryč."
     ],
     [
      "J",
-     "Ty tam na mě počkáš? Potmě?"
+     "Potmě?"
     ],
     [
      "R",
-     "Počkám."
+     "Pět minut. Vypneš proud, pověsíš ceduli a vrátíš se pro mě. Já to sama neunesu."
     ],
     [
      "J",
@@ -3422,25 +3526,41 @@ window.HRA = {
     ],
     [
      "R",
-     "Řeknu, že jsem dodělávala. A stejně tam nemám být sama. Slíbila jsem to paní ředitelové."
+     "Řeknu, že jsem dodělávala. A sama tam nebudu, to jsem slíbila paní ředitelové."
     ],
     [
      "J",
-     "Tak to já musím přijít."
+     "Ale pět minut tam sama budeš."
     ],
     [
      "R",
-     "To musíš."
+     "Pět minut se nepočítá."
+    ],
+    [
+     "J",
+     "A co za to dostanu?"
+    ],
+    [
+     "R",
+     "Lístek na hasičský ples."
+    ],
+    [
+     "J",
+     "Já neumím tancovat."
+    ],
+    [
+     "R",
+     "Hasiči taky ne."
     ],
     [
      "*",
-     "Rychle mu podá ruku a hned ji pustí."
+     "Podají si na to ruce jako dva zloději. A oba se zapomenou pustit. Pak si toho všimnou."
     ]
    ],
-   "cas": "Růžena postaví děti na hlídku: „Kdybyste viděli paní s kabelkou, zakašlete.“",
+   "cas": "Hlídače hrají děti. Ptají se Růženy, co to nese, a nesmějí se nechat odbýt.",
    "cestou": {
     "R": "Pět minut. Potřebuju tam zůstat jen o pět minut déle.",
-    "J": "Vypnout, ceduli ven, zpátky pro Růženu. To si zapamatuju."
+    "J": "Vypnout, ceduli ven, zpátky pro Růženu a prapor. To si zapamatuju."
    }
   },
   "6B": {
@@ -3455,15 +3575,15 @@ window.HRA = {
    "radky": [
     [
      "M",
-     "Tak ukaž."
+     "Tři koruny, Viléme."
     ],
     [
      "V",
-     "Co?"
+     "Jaké tři koruny?"
     ],
     [
      "M",
-     "Ten obrázek."
+     "„Ženě nic neříkejte.“ Za to jsme mohli mít dort. Ukaž mi ten obrázek."
     ],
     [
      "V",
@@ -3971,7 +4091,7 @@ window.HRA = {
     ],
     [
      "B",
-     "A přijde ten stav sám, nebo ho mám pozvat?"
+     "To jsem si všimla. Od pondělí spotřeboval čtyři cívky modré. Na bílá prostěradla."
     ],
     [
      "*",
@@ -3983,15 +4103,35 @@ window.HRA = {
     ],
     [
      "B",
-     "Já jen počítám. Pondělí, úterý, středa. Tolik oprav žádný stav nepotřebuje."
+     "Já jen počítám. Píšu to do odpadu."
     ],
     [
      "R",
-     "Neřeknete to nikomu?"
+     "A pan ředitel?"
     ],
     [
      "B",
-     "Poradím vám. Kdyby se vás někdo ptal, řekněte, že máte hotovo. To je pravda a nikdo se nebude ptát dál."
+     "Pan ředitel mi zakázal o tom mluvit."
+    ],
+    [
+     "R",
+     "Takže se zlobí!"
+    ],
+    [
+     "B",
+     "To jsem neřekla. A víc vám říct nemůžu, protože mi to zakázal."
+    ],
+    [
+     "R",
+     "Takže se zlobí hodně!"
+    ],
+    [
+     "*",
+     "Albína si povzdechne."
+    ],
+    [
+     "B",
+     "Poradím vám aspoň něco. Kdyby se vás někdo ptal, řekněte, že máte hotovo. To je pravda a nikdo se nebude ptát dál."
     ],
     [
      "R",
@@ -4019,23 +4159,11 @@ window.HRA = {
     ],
     [
      "R",
-     "Děkuju!"
+     "Děkuju! Přijďte v sobotu na ples. Pro vás zadarmo."
     ],
     [
      "B",
-     "Růženo, a nebojíte se tam? Kvůli té Anně?"
-    ],
-    [
-     "R",
-     "Vy o ní taky víte?"
-    ],
-    [
-     "B",
-     "Tkala na vašem stavu. Tatínek říkal, že byla ze všech nejhodnější."
-    ],
-    [
-     "R",
-     "Tak se bát nebudu."
+     "Zadarmo? To nemám kam zapsat."
     ]
    ],
    "cas": "Růžena s dětmi zkouší říkat „mám hotovo“ tak, aby jim to Albína věřila.",
@@ -4048,7 +4176,7 @@ window.HRA = {
    "id": "7B",
    "blok": 7,
    "misto": "chodba",
-   "nazev": "Kladivo má hezké oči",
+   "nazev": "Dvoumetrové kladivo",
    "kdo": [
     "J",
     "K"
@@ -4084,15 +4212,7 @@ window.HRA = {
     ],
     [
      "K",
-     "Šéf mi řekne, že jsem pil."
-    ],
-    [
-     "J",
-     "A pil jste?"
-    ],
-    [
-     "K",
-     "Kafe. Co to nesete?"
+     "A co to nesete?"
     ],
     [
      "J",
@@ -4116,7 +4236,7 @@ window.HRA = {
     ],
     [
      "K",
-     "A to kladivo má hezké oči?"
+     "A to kladivo má náhodou dva metry?"
     ],
     [
      "*",
@@ -4128,39 +4248,55 @@ window.HRA = {
     ],
     [
      "K",
-     "Kvůli kladivu si nikdo nepíská."
+     "Půl města vidělo, jak na náměstí trénujete s koštětem."
     ],
     [
      "J",
-     "Čeká na mě v dílna. Nikdo to nesmí vědět. Kvůli tetě."
+     "(šeptem) Je to prapor pro hasiče. Děláme ho tajně. Růžena ho hlídá v dílna."
     ],
     [
      "K",
-     "Vaší?"
+     "Proč tajně?"
     ],
     [
      "J",
-     "Její."
+     "Protože je z nitě pana ředitele. A protože její teta neví, že ho dělá Němec."
     ],
     [
      "K",
-     "A co proti vám má?"
+     "(píše) „Hasičský skandál v Lomnici!“ Konečně pořádná zpráva!"
     ],
     [
      "J",
-     "Že jsem z Liberec a Němec."
+     "Prosím vás, ne."
+    ],
+    [
+     "*",
+     "Karel se na něj podívá."
     ],
     [
      "K",
-     "A té slečně to vadí?"
+     "A co z toho máte vy?"
     ],
     [
      "J",
-     "Té vadí jenom to kladivo."
+     "Nic. Růžena řekla, že potřebuje strojníka."
     ],
     [
      "K",
-     "A budete tam dlouho?"
+     "A to stačilo?"
+    ],
+    [
+     "J",
+     "Ano."
+    ],
+    [
+     "*",
+     "Karel to celé škrtne."
+    ],
+    [
+     "K",
+     "Tak já to nikomu neřeknu. Slibuju. Dneska už druhý slib, já se tady úplně zkazím. A budete tam dlouho?"
     ],
     [
      "J",
@@ -4168,21 +4304,13 @@ window.HRA = {
     ],
     [
      "K",
-     "Tak to se nic stát nemůže. (zavře sešit) Já jsem novinář. (chvíli přemýšlí) Nikomu to neřeknu. Slibuju."
-    ],
-    [
-     "J",
-     "Opravdu?"
-    ],
-    [
-     "K",
-     "Dneska už druhý slib. Já se tady úplně zkazím."
+     "Tak to se nic stát nemůže."
     ]
    ],
-   "cas": "Karel nechá slíbit i děti: „Zvedněte ruku. Nikomu ani slovo o kladivu.“",
+   "cas": "Karel nechá slíbit i děti: „Zvedněte ruku. O praporu nikomu ani slovo.“",
    "cestou": {
-    "J": "Vypnout, ceduli ven, zpátky pro ni.",
-    "K": "Konečně hezká zpráva, a nesmím ji napsat."
+    "J": "Vypnout, ceduli ven, zpátky pro prapor. A pro Růženu.",
+    "K": "Konečně veselá zpráva, a nesmím ji napsat."
    }
   },
   "7C": {
@@ -4451,11 +4579,19 @@ window.HRA = {
     ],
     [
      "M",
-     "Ten jsem ti dala…"
+     "Ten jsem ti půjčila!"
     ],
     [
      "A",
-     "Mám ho pořád. Ty stehy máš křivé."
+     "Do rakve."
+    ],
+    [
+     "M",
+     "No a? Půjčila."
+    ],
+    [
+     "A",
+     "Ty stehy na něm máš křivé."
     ],
     [
      "M",
@@ -4515,11 +4651,11 @@ window.HRA = {
     ],
     [
      "A",
-     "Ne. Vzpomeň si na jeho ruce. Chce k ní."
+     "Ne. Vzpomeň si na jeho ruce. Chce dovnitř."
     ],
     [
      "M",
-     "A dostane se k ní?"
+     "A dostane se tam?"
     ],
     [
      "A",
@@ -4531,7 +4667,15 @@ window.HRA = {
     ],
     [
      "A",
-     "Mařenko? Nekřič na něj. Je hodný."
+     "Mařenko? Nekřič na něj."
+    ],
+    [
+     "M",
+     "(nahlas) Já nekřičím!"
+    ],
+    [
+     "A",
+     "Ne. Vůbec."
     ]
    ],
    "cas": "Anna naučí Marii a děti ten třetí steh s očkem. Stačí prstem na dlani.",
@@ -4552,15 +4696,7 @@ window.HRA = {
    "radky": [
     [
      "R",
-     "Slečno Zdenko, můžu se na něco zeptat?"
-    ],
-    [
-     "Z",
-     "Jestli proč končíme v pět, tak to nevím."
-    ],
-    [
-     "R",
-     "Ne. Mám čárku na tom seznamu?"
+     "Slečno Zdenko, mám čárku na tom seznamu?"
     ],
     [
      "Z",
@@ -4600,35 +4736,39 @@ window.HRA = {
     ],
     [
      "R",
-     "O chvilku."
+     "O chvilku. Já budu totiž něco nést."
     ],
     [
      "Z",
-     "Růženo, v pět musí být každý venku. Pan ředitel si to moc přeje."
+     "Co?"
     ],
     [
      "R",
-     "Já vím. Já jen na někoho čekám."
+     "Žebřík."
     ],
     [
      "Z",
-     "Na koho?"
+     "Jaký žebřík?"
     ],
     [
      "R",
-     "Na Josefa."
+     "V prostěradle."
+    ],
+    [
+     "*",
+     "Zdenka odloží tužku."
     ],
     [
      "Z",
-     "Na toho smutného strojníka?"
+     "Růženo. Mně dneska celý den nikdo nic neřekne. Aspoň vy mi nelžete."
     ],
     [
      "R",
-     "On už není smutný."
+     "(šeptem) Je to prapor pro hasiče. Pan ředitel o tom nesmí vědět. Počkám na Josefa a odneseme ho spolu."
     ],
     [
      "Z",
-     "A kde na něj čekáte?"
+     "A kde na něj počkáte?"
     ],
     [
      "R",
@@ -4636,15 +4776,11 @@ window.HRA = {
     ],
     [
      "Z",
-     "Tam? Pan ředitel se bojí, že by tam mohlo chytnout od jiskry. (chvíli přemýšlí) Ale v pět nepůjde proud. Tak to snad nevadí."
+     "Tam? Pan ředitel se bojí, že by tam mohlo chytnout od jiskry. (chvíli přemýšlí) Ale v pět nepůjde proud. A je to pro hasiče. Tak to snad nevadí."
     ],
     [
      "R",
      "Jen pět minut."
-    ],
-    [
-     "*",
-     "Zdenka se usměje. Pak se podívá do seznamu."
     ],
     [
      "Z",
@@ -4660,21 +4796,13 @@ window.HRA = {
     ],
     [
      "R",
-     "A kdybyste ho viděla, řekněte mu, že už tam jsem."
-    ],
-    [
-     "Z",
-     "Komu? Toho jména jsem si nevšimla."
-    ],
-    [
-     "R",
      "Děkuju!"
     ]
    ],
    "cas": "Zdenka ukáže dětem seznam: „Najdete mi někoho, kdo má hotovo, ale ještě neodešel?“",
    "cestou": {
     "R": "Ví to účetní a ví to Zdenka. Do večera to ví i teta.",
-    "Z": "Na mě teda nikdy nikdo nikde nečekal. No nic."
+    "Z": "Žebřík v prostěradle. A já měla strach, že něco důležitého přehlédnu."
    }
   },
   "8B": {
@@ -4705,7 +4833,15 @@ window.HRA = {
     ],
     [
      "M",
-     "To nevadí. Teď se tady chyťte. Oběma rukama. Jako mříže."
+     "Od modrého?"
+    ],
+    [
+     "J",
+     "V Liberec máme modrý."
+    ],
+    [
+     "M",
+     "Mně je to jedno. Teď se tady chyťte. Oběma rukama. Jako mříže."
     ],
     [
      "*",
@@ -4717,7 +4853,7 @@ window.HRA = {
     ],
     [
      "J",
-     "Proč?"
+     "Já se tak tvářím celý den."
     ],
     [
      "M",
@@ -4729,39 +4865,15 @@ window.HRA = {
     ],
     [
      "M",
-     "Znáte Růženu Vítovou?"
+     "Kluk z obrázku."
     ],
     [
      "J",
-     "(opatrně) Z dílny. Trochu."
+     "Já nic neudělal!"
     ],
     [
      "M",
-     "Jak trochu?"
-    ],
-    [
-     "J",
-     "Vím, kde sedí."
-    ],
-    [
-     "M",
-     "Josefe. Já to vím."
-    ],
-    [
-     "J",
-     "Aha."
-    ],
-    [
-     "M",
-     "Máte ji rád?"
-    ],
-    [
-     "J",
-     "Mám."
-    ],
-    [
-     "M",
-     "A kdyby ona byla uvnitř a vy venku za vraty. Co uděláte?"
+     "Zatím. Řekněte mi jedno. Kdyby byla Růžena uvnitř a vy venku za vraty, co uděláte?"
     ],
     [
      "J",
@@ -4773,41 +4885,53 @@ window.HRA = {
     ],
     [
      "J",
-     "Zavolám hlídače. Proč se ptáte?"
+     "Zavolám hlídače. Paní ředitelová, vy víte něco o prapor?"
     ],
     [
      "M",
-     "Viděla jsem takový ošklivý obrázek. Nechci vás strašit. Jen mi slibte, že ji dneska odvedete domů."
+     "O jakém praporu?"
     ],
     [
      "J",
-     "To vám slíbím rád. Vypnu proud, pověsím ceduli a jdu pro ni."
+     "O žádném."
     ],
     [
      "M",
-     "A pak přijďte oba do hospody. Čekám vás s večeří."
+     "Tohle je den! Každý, koho potkám, mi řekne, že nic."
+    ],
+    [
+     "*",
+     "Marie si dá ruce v bok."
+    ],
+    [
+     "M",
+     "Viděla jsem jeden ošklivý obrázek. Nebudu vás strašit. Jen mi slibte, že dneska Růženu odvedete domů."
     ],
     [
      "J",
-     "Oba? Před lidmi?"
+     "To slíbím. Vypnu proud, pověsím ceduli a jdu pro ni."
     ],
     [
      "M",
-     "Před polévkou."
+     "A pak přijdete oba do hospody. Je svíčková."
     ],
     [
      "J",
-     "A co když potkáme její tetu?"
+     "Kolik knedlíků?"
     ],
     [
      "M",
-     "Tetu nechte na mně. S tetou jsem chodila do školy."
+     "Šest."
+    ],
+    [
+     "J",
+     "Tak to slibuju dvakrát."
     ]
    ],
    "cas": "Marie nechá děti, ať se taky chytí mříže a tváří se nešťastně. Josef vybere, komu to šlo nejlíp.",
    "cestou": {
-    "J": "Tak jsem to slíbil. Teď už ji musím odvést.",
-    "M": "Odvede ji. No vidíte. Tak je to vyřešené."
+    "J": "Šest knedlíků. Teď už ji odtamtud odvést musím.",
+    "M": "Vidíte? Tak se to dělá. Žádný telegram, šest knedlíků."
    }
   },
   "8C": {
@@ -5193,7 +5317,7 @@ window.HRA = {
    "id": "9A",
    "blok": 9,
    "misto": "tkalcovna",
-   "nazev": "Šest",
+   "nazev": "Svatý Florián",
    "kdo": [
     "R",
     "J"
@@ -5201,103 +5325,115 @@ window.HRA = {
    "radky": [
     [
      "*",
-     "Růžena čeká u stavu. Josef přijde a schovává něco za zády."
-    ],
-    [
-     "R",
-     "Už jsi tady."
+     "Růžena má na klíně bílé prostěradlo. To je prapor. Josef nakoukne do dílny."
     ],
     [
      "J",
-     "Já přišel dřív."
+     "Heslo?"
     ],
     [
      "R",
-     "Já taky."
+     "Jaké heslo? Josefe, vždyť jsem tu sama."
+    ],
+    [
+     "J",
+     "Já jen zkoušel, jestli dáváš pozor."
+    ],
+    [
+     "R",
+     "Pomoz mi ho složit. A nezmačkej svatého Floriána."
     ],
     [
      "*",
-     "Chvíli neví, co říct."
+     "Skládají spolu prapor."
     ],
     [
      "J",
-     "Já ti něco nesu. (podá jí rukavici)"
+     "On vypadá jako pan ředitel."
     ],
     [
      "R",
-     "To je moje rukavice! Tu hledám od neděle!"
+     "Já jiného pána kreslit neumím."
     ],
     [
      "J",
-     "Nechala jsi ji v kostele. Chtěl jsem podle ní mamince říct velikost."
+     "A ten oheň je modrý."
     ],
     [
      "R",
-     "A proč jsi mi ji nevrátil?"
+     "Protože nemáme červenou!"
     ],
     [
      "J",
-     "Vracel. V pondělí. V úterý. Včera. Ale vždycky tam byla paní Jandová."
+     "Hasiči řeknou, že svatý Florián hasí potok."
     ],
     [
      "R",
-     "Tak proto tolik oprav!"
-    ],
-    [
-     "J",
-     "Ten stav je opravdu v pořádku."
-    ],
-    [
-     "R",
-     "Paní Jandová si myslí, že jsi hrozný strojník."
-    ],
-    [
-     "J",
-     "Já vím. V úterý mi radila."
+     "Řekneme jim, že je to moderní."
     ],
     [
      "*",
-     "Zasmějí se."
-    ],
-    [
-     "R",
-     "Josefe, zítra půjdeme přes náměstí. Prostředkem. A až potkáme tetu, tak jí řeknu: „To je Josef. Mám ho ráda.“"
+     "Růžena uhladí poslední sklad."
     ],
     [
      "J",
-     "Řekni to ještě jednou."
+     "Já bych to panu řediteli přece jen řekl."
     ],
     [
      "R",
-     "„To je Josef. Mám ho ráda.“"
+     "Slečna Burešová o tom nesmí ani mluvit. Tak moc se zlobí."
     ],
     [
      "J",
-     "Já jen kontroloval, jestli se ti nezasekla pusa."
+     "Tak po plese."
     ],
     [
      "R",
-     "Běž vypnout ten proud, ať můžeme jít."
+     "Po plese. Půjdeme za ním spolu a mluvit budeš ty."
     ],
     [
      "J",
-     "Jen pověsím ceduli a jsem zpátky."
+     "Proč já?"
     ],
     [
      "R",
-     "Kousek tě vyprovodím."
+     "Protože tobě bude hůř rozumět."
+    ],
+    [
+     "J",
+     "To je dobrý plán."
+    ],
+    [
+     "R",
+     "Tak běž vypnout ten proud, ať jsme v šest u tety."
+    ],
+    [
+     "J",
+     "Vypnout, cedule, zpátky. Paní ředitelová nám pak dá svíčkovou. Šest knedlíků."
+    ],
+    [
+     "R",
+     "Tak na co čekáš?"
     ],
     [
      "*",
-     "Vezme ho za ruku. Jdou a oba nahlas počítají kroky: jedna, dva, tři, čtyři, pět, šest."
+     "Podají si na to ruce. Zase se zapomenou pustit."
     ],
     [
      "J",
-     "Šest!"
+     "Já teď ale musím jít s oběma."
     ],
     [
      "R",
-     "Tak už běž. Já tu počkám."
+     "S čím?"
+    ],
+    [
+     "J",
+     "S rukama."
+    ],
+    [
+     "*",
+     "Růžena ho pustí. Oba dělají, že nic."
     ],
     [
      "@out",
@@ -5305,10 +5441,10 @@ window.HRA = {
     ],
     [
      "*",
-     "Josef odejde za roh k ředitelně. Růžena si zkouší rukavici a tiše si opakuje „To je Josef. Mám ho ráda.“"
+     "Josef odejde za roh k ředitelně. Růžena zůstane sedět u stavu."
     ]
    ],
-   "cas": "Až Josef odejde, Růžena se dětí zeptá: „Jak to mám té tetě říct? Zkuste to za mě.“",
+   "cas": "Až Josef odejde, Růžena se dětí zeptá: „Poznali byste, že je to svatý Florián? Buďte upřímní. Ale ne moc.“",
    "cestou": {}
   },
   "9B": {
@@ -5356,11 +5492,27 @@ window.HRA = {
     ],
     [
      "Z",
-     "Ona má hotovo! Jen v dílně čeká na pana Bergera. Oni se mají rádi. Já to neměla říkat."
+     "Ona má hotovo! Jen v dílně čeká na pana Bergera. Něco spolu odnášejí. Já to neměla říkat."
     ],
     [
      "V",
-     "Na strojníka? (vytáhne obrázek) To je on! Ten kluk za vraty. To je Berger!"
+     "Ten prapor pro hasiče?"
+    ],
+    [
+     "Z",
+     "Vy o něm víte?"
+    ],
+    [
+     "V",
+     "Od pondělí. Čekal jsem, až mi to řeknou sami."
+    ],
+    [
+     "Z",
+     "Oni se vás bojí."
+    ],
+    [
+     "V",
+     "Mě? (chvíli nic) Počkejte. Na strojníka? (vytáhne obrázek) To je on! Ten kluk za vraty. To je Berger!"
     ],
     [
      "Z",
@@ -5372,7 +5524,7 @@ window.HRA = {
     ],
     [
      "Z",
-     "U ní. Slyším je, jak se smějí."
+     "U ní. Slyším je, jak se hádají."
     ],
     [
      "V",
@@ -5569,7 +5721,7 @@ window.HRA = {
    "id": "9D",
    "blok": 9,
    "misto": "hospoda",
-   "nazev": "Pro pět",
+   "nazev": "Dva knedlíky za trest",
    "kdo": [
     "M",
     "B"
@@ -5581,31 +5733,39 @@ window.HRA = {
     ],
     [
      "M",
-     "Prostřeme pro pět. Já, vy, můj muž, Růžena a Josef."
+     "Šest knedlíků pro strojníka. Čtyři pro Růženu. Můj muž dostane dva. Za trest."
     ],
     [
      "B",
-     "Růžena a Josef. Takže tak se jmenuje ten stav."
+     "Strojník a Růžena přijdou na večeři?"
     ],
     [
      "M",
-     "Jaký stav?"
+     "Slíbil mi to. Vypne proud, pověsí ceduli a jde pro ni."
     ],
     [
      "B",
-     "Ptala se mě, jestli tam může po práci chvíli zůstat."
+     "Do dílny?"
     ],
     [
      "M",
-     "Kde?"
+     "Proč do dílny?"
     ],
     [
      "B",
-     "V dílně."
+     "To vám nesmím říct. Zakázal to pan ředitel."
+    ],
+    [
+     "M",
+     "Slečno Burešová, vy jste dneska čtvrtá."
     ],
     [
      "*",
-     "Marie přestane prostírat."
+     "Albína se rozhlédne a ztiší hlas."
+    ],
+    [
+     "B",
+     "Dodělali tajně prapor pro hasiče. Ptala se mě, jestli tam může po práci pět minut zůstat."
     ],
     [
      "M",
@@ -5616,8 +5776,12 @@ window.HRA = {
      "Že ji to nic nestojí."
     ],
     [
+     "*",
+     "Marie přestane prostírat."
+    ],
+    [
      "M",
-     "Slečno Burešová, víte, proč dneska zavíráme?"
+     "Víte, proč dneska zavíráme v pět?"
     ],
     [
      "B",
@@ -5653,19 +5817,19 @@ window.HRA = {
     ],
     [
      "M",
-     "Já jí zas řekla, ať tam není sama. Tak si pozvala jeho."
+     "Já jí zas řekla, ať tam není sama."
     ],
     [
      "B",
-     "My jsme jí to teda poradily."
+     "Tak to jsme jí poradily pěkně."
     ],
     [
      "M",
-     "Josef mi slíbil, že ji odvede. Vypne proud, pověsí ceduli a jde pro ni."
+     "Josef pro ni jde. Slíbil to dvakrát."
     ],
     [
      "B",
-     "To je tak osm minut."
+     "Vypnout, pověsit, vrátit se. To je tak osm minut."
     ],
     [
      "M",
@@ -5685,10 +5849,10 @@ window.HRA = {
     ],
     [
      "*",
-     "Přisunou dvě židle těsně k sobě."
+     "Přisunou ke stolu dvě prázdné židle."
     ]
    ],
-   "cas": "Děti pomůžou prostřít a rozhodnou, kdo bude sedět vedle koho.",
+   "cas": "Děti pomůžou prostřít a rozhodnou, kdo si dneska zaslouží kolik knedlíků.",
    "cestou": {
     "M": "Počkáme tady. Odtud uvidíme, až půjdou.",
     "B": "Osm minut. Já to budu počítat."
@@ -5758,15 +5922,15 @@ window.HRA = {
     ],
     [
      "A",
-     "Zítra mi přinese bramboru. On ji vždycky přesolí."
+     "Zítra mi přinese snídani. On ji vždycky přesolí."
     ],
     [
      "E",
-     "A nechcete mu třeba napsat, že ho máte ráda?"
+     "A něco dojemnějšího by nebylo?"
     ],
     [
      "A",
-     "To pozná. Z té soli."
+     "Já jsem mrtvá. To snad stačí."
     ],
     [
      "*",
@@ -5824,19 +5988,23 @@ window.HRA = {
    "radky": [
     [
      "*",
-     "Růžena sedí u stavu. Anna si sedne vedle ní, ale Růžena ji ještě nevidí."
+     "Růžena sedí u stavu a na klíně má složený prapor. Anna si sedne vedle ní, ale Růžena ji ještě nevidí."
     ],
     [
      "R",
-     "„Teto, to je Josef.“ Ne. „Teto, tohle je Josef.“ To je lepší."
+     "(zkouší si řeč) „Teto, tady je ten prapor. Dělal ho Němec.“ Ne."
     ],
     [
      "A",
-     "To je lepší."
+     "Ne."
     ],
     [
      "R",
-     "„Tohle je Josef a my jdeme prostředkem.“"
+     "„Teto, hlavně se nelekni toho ohně.“"
+    ],
+    [
+     "A",
+     "To už je lepší."
     ],
     [
      "*",
@@ -5912,51 +6080,75 @@ window.HRA = {
     ],
     [
      "R",
-     "Ta Anna? Která tkala na mém stavu?"
+     "Ta Anna? Vy máte tu červenou nit!"
     ],
     [
      "A",
-     "Na našem."
-    ],
-    [
-     "R",
-     "Ty tři stehy jsou od vás?"
-    ],
-    [
-     "A",
-     "Ano. To je můj podpis."
-    ],
-    [
-     "R",
-     "A co tu děláte tak pozdě?"
-    ],
-    [
-     "A",
-     "Taky jsem jednou na někoho čekala. A říkala jsem si: ještě jednu řadu."
-    ],
-    [
-     "R",
-     "A přišel?"
-    ],
-    [
-     "A",
-     "Šel napřed. Nevěděl, že čekám."
-    ],
-    [
-     "R",
-     "Josef přijde."
-    ],
-    [
-     "A",
-     "Já vím. Viděla jsem, jak moc k tobě chce."
+     "Už ne. Včera mi došla. Hodně jsem jí spotřebovala."
     ],
     [
      "*",
-     "Hrajte pomalu, máte čas. Když ho zbývá moc, ukazuje Anna Růženě steh s očkem."
+     "Anna si prohlíží prapor."
+    ],
+    [
+     "A",
+     "Florián má na levé ruce šest prstů."
+    ],
+    [
+     "R",
+     "To víme jen my dvě."
+    ],
+    [
+     "A",
+     "A oheň je modrý."
+    ],
+    [
+     "R",
+     "Já vím!"
+    ],
+    [
+     "A",
+     "Mně to nevadí. Já utkala červený a taky z toho nikdo neměl radost."
+    ],
+    [
+     "R",
+     "Co tu děláte tak pozdě?"
+    ],
+    [
+     "A",
+     "Zvyk. Jednou mě tu Vašek zamkl. Zavolal ode dveří a já řekla: „Ještě jednu řadu.“ Moc potichu."
+    ],
+    [
+     "R",
+     "Dneska došel až sem."
+    ],
+    [
+     "A",
+     "Došel. A zeptal se, jestli máš hotovo."
+    ],
+    [
+     "R",
+     "A já řekla, že jo."
     ],
     [
      "*",
-     "Minutu před koncem si Růžena přitáhne látku pod bradu. Anna se lekne."
+     "Obě chvíli mlčí."
+    ],
+    [
+     "R",
+     "Josef přijde. Slíbil to."
+    ],
+    [
+     "A",
+     "Já vím. Viděla jsem, jak se snaží."
+    ],
+    [
+     "*",
+     "Hrajte pomalu, máte čas. Když ho zbývá moc, počítají spolu Floriánovi prsty i na druhé ruce."
+    ],
+    [
+     "*",
+     "Minutu před koncem si Růžena přitáhne prapor pod bradu, protože je jí zima. Anna se lekne."
     ],
     [
      "A",
@@ -5976,11 +6168,11 @@ window.HRA = {
     ],
     [
      "*",
-     "Růžena sebou trhne a papírová lampa spadne na látku. Chvíli ticho. Obě se otočí k dětem."
+     "Růžena sebou trhne a papírová lampa spadne na prapor. Chvíli ticho. Obě se otočí k dětem."
     ],
     [
      "R",
-     "Lekla jsem se. Shodila jsem loktem lampu. A od ní chytlo plátno."
+     "Lekla jsem se. Shodila jsem loktem lampu. Rovnou na prapor pro hasiče."
     ],
     [
      "A",
@@ -6384,7 +6576,15 @@ window.HRA = {
     ],
     [
      "V",
-     "Slyšeli jste. Už se balí. Tak co jí řeknu, až půjde kolem? Poraďte mi."
+     "Slyšeli jste. Už se balí. Celý den se mi vyhýbá kvůli tomu praporu. A já jí kvůli obrázku. Přitom jsem ji za něj chtěl pochválit."
+    ],
+    [
+     "*",
+     "Nech děti chvíli mluvit."
+    ],
+    [
+     "V",
+     "Tak co jí řeknu, až půjde kolem? Poraďte mi."
     ],
     [
      "*",
@@ -6412,7 +6612,7 @@ window.HRA = {
     ],
     [
      "V",
-     "Bylo to dvacet kroků a já tam nedošel. Nevěděl jsem, co jí mám říct."
+     "Bylo to dvacet kroků a já tam nedošel. Já se bál jí to říct a ona se bála mě."
     ],
     [
      "V",
@@ -6426,7 +6626,7 @@ window.HRA = {
    "id": "10F",
    "blok": 10,
    "misto": "hospoda",
-   "nazev": "Dva a tři",
+   "nazev": "Šest knedlíků",
    "kdo": [
     "M",
     "B"
@@ -6434,7 +6634,7 @@ window.HRA = {
    "radky": [
     [
      "*",
-     "Dvě prázdné židle stojí těsně vedle sebe. Marie se dívá k oknu."
+     "Dvě prázdné židle stojí u stolu. Marie se dívá k oknu."
     ],
     [
      "M",
@@ -6454,23 +6654,27 @@ window.HRA = {
     ],
     [
      "M",
-     "Jak poznáme, že jdou oba?"
+     "Knedlíky vydrží pod utěrkou deset minut. Pak se sesednou."
     ],
     [
      "B",
-     "Podle kroků. On dělá dlouhé. (klepe pomalu) Ona krátké. (klepe rychle)"
+     "To máme rezervu čtyři minuty."
     ],
     [
      "M",
-     "Na jeho dva kroky ona tři."
+     "Jak poznáme, že už jdou?"
     ],
     [
      "B",
+     "Podle kroků. Ponesou prapor, tak půjdou za sebou a do rytmu."
+    ],
+    [
+     "M",
      "Zkusíme to. Vy jste Josef a vy jste Růžena."
     ],
     [
      "*",
-     "Rozdělte děti na dvě půlky. Jedna klepe pomalu, druhá rychle. Pak obě najednou."
+     "Rozdělte děti na dvě půlky. Jedna klepe „raz“, druhá „dva“. Raz, dva, raz, dva, jako když dva nesou žebřík."
     ],
     [
      "M",
@@ -6498,11 +6702,11 @@ window.HRA = {
     ],
     [
      "B",
-     "Paní ředitelová, on vám to slíbil."
+     "Paní ředitelová, slíbil to. Za šest knedlíků."
     ],
     [
      "M",
-     "Všichni si dneska něco slíbili."
+     "Dneska něco slíbil každý."
     ],
     [
      "*",
@@ -6522,19 +6726,15 @@ window.HRA = {
     ],
     [
      "M",
-     "Seděla jsem tu celou noc. A ráno…"
-    ],
-    [
-     "*",
-     "Marie klepe tři rychlé kroky, Albína dva pomalé. Společně."
+     "Hasiči tam byli za čtyři minuty. Seděli zrovna na schůzi kvůli tomu praporu."
     ],
     [
      "B",
-     "Šli oba. Prostředkem náměstí."
+     "Ráno šli oba přes náměstí. Nesli, co z něj zbylo."
     ],
     [
      "M",
-     "Potkali tetu. A Růžena řekla: „To je Josef. Mám ho ráda.“"
+     "Potkali tetu. Ta řekla, že na hasičský prapor konečně vypadá opravdově. A že se ti dva drží za ruku, prý vidí taky."
     ]
    ],
    "cas": "",

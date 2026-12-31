@@ -4,15 +4,15 @@
 # Po úpravě spusť: python3 nastroje/sestav.py
 
 [J] Josef Berger, strojník
-Jsi Josef, strojník z Liberce. Doma mu říkáte Reichenberg. Česky umíš docela obstojně, jen ti sem tam ujede koncovka. Do tkalcovny v Lomnici tě pozvali, abys dal do pořádku stavy. Stavy už jsou v pořádku, ale ty jsi pořád tady. Líbí se ti Růžena, která na jednom z nich tká.
-Když máš něco opravit, víš přesně, co dělat. Když máš Růženě říct něco hezkého, radši ještě jednou zkontroluješ řemen.
-s sebou: cedule NEZAPÍNAT na papíře, Růženina rukavice schovaná v kapse, hodinky
+Jsi Josef, strojník z Liberce. Doma mu říkáte Reichenberg. Česky umíš docela obstojně, jen ti sem tam ujede koncovka. Do tkalcovny v Lomnici tě pozvali, abys dal do pořádku stavy. Stavy už jsou v pořádku, ale ty jsi pořád tady.
+Tkadlena Růžena totiž řekla, že potřebuje strojníka. Tak s ní po práci tajně tkáš prapor pro hasiče. Neumíš lhát a máš přísný obličej, takže si všichni myslí, že se zlobíš. Růžena se ti líbí. Neřekl jsi jí to, ale spravil jsi jí třikrát stav, který byl v pořádku.
+s sebou: cedule NEZAPÍNAT na papíře
 ticho: Já hledám kladivo. Neviděli jste ho?
 
 [R] Růžena Vítová, tkadlena
-Jsi Růžena a tkáš plátno v místní továrně. V práci jsi rychlá, v řeči ještě rychlejší. Chodíš s Josefem, strojníkem z Liberce. Nikdo to neví, nebo si to aspoň myslíš.
-Josef je Němec. Tvoje teta má na Němce svůj názor a říká ho nahlas i před krámem. Odvahu máš skoro na všechno. Jen vzít Josefa za ruku na náměstí, na to ještě ne.
-s sebou: kousek bílé látky se třemi červenými stehy (třetí má na konci očko), papírovou lampu dostaneš od Václava
+Jsi Růžena a tkáš plátno v místní továrně. V práci jsi rychlá, v řeči ještě rychlejší a nápady máš rychlejší než rozum. Zrovna teď po práci tajně tkáš prapor pro hasiče, na továrním stavu a z tovární nitě. Pomáhá ti Josef, strojník z Liberce.
+Prapor musí být dneska večer u tvojí tety. Teta velí hasičskému plesu a bojí se jí i hasiči. Ty se bojíš jenom jí a pana ředitele. Když se tě někdo na něco zeptá, odpovíš dřív, než domyslíš co. Josef je fajn. Víc o tom nepřemýšlíš. Skoro.
+s sebou: kousek bílé látky se třemi červenými stehy (třetí má na konci očko), bílé prostěradlo jako prapor a koště. Papírovou lampu dostaneš od Václava
 ticho: Vy mě sledujete kvůli tetě? Tak dobře.
 
 [V] Vilém Mastný, ředitel továrny
@@ -22,20 +22,20 @@ s sebou: projev složený na čtvrtky, obrázek vrat (najdeš ho tady v aplikaci
 ticho: Dneska je všechno v pořádku. Opravdu všechno.
 
 [M] Marie Mastná, ředitelova žena
-Jsi Marie. Znáš v Lomnici každého a každý zná tebe. Když má někdo trápení, sedne si k tobě ke stolu a za chvíli ti všechno poví. Mluvíš rychle, lidem skáčeš do řeči a myslíš to dobře.
-Svého muže Viléma máš ráda. Zlobí tě jen to, když před tebou něco tají, a dnes určitě tají. Jako malá jsi sedávala u tkadleny Anny, která tě učila vyšívat. Anna už dávno nežije, ale často si na ni vzpomeneš.
+Jsi Marie, žena ředitele továrny. Tvůj muž má továrnu a ty máš na starosti všechno ostatní: Lomnici, večeři a jeho. Kdo má hlad, dostane polévku. Kdo něco tají, dostane polévku a pár otázek.
+Dnes jsi zjistila, že tvůj muž poslal telegram, ve kterém stojí „Ženě nic neříkejte“. To neměl dělat. Pustíš se do pátrání, vyslechneš každého, koho potkáš, a u toho stihneš uvařit svíčkovou. Lidem skáčeš do řeči, protože už víš, co chtějí říct. Většinou máš pravdu.
 s sebou: nic. Ústřižek se třemi červenými stehy dostaneš od Zdenky
 ticho: A co vy, jedli jste vůbec něco?
 
 [H] Václav Hruška, noční hlídač
 Jsi Václav a továrnu zamykáš už tolik let, že bys trefil i poslepu. Vždycky vezmeš za kliku dvakrát. Co se v noci stane, zapíšeš do knihy i s přesným časem.
-Rád si z lidí děláš legraci, nejvíc když se sám trochu bojíš. Kdysi sis měl vzít tkadlenu Annu, jenže umřela. Je to dvacet let. Moc o tom nemluvíš, ale na místo, kde sedávala, se radši nechodíš dívat.
+Dvakrát bereš za kliku kvůli Anně. To byla tkadlena a ty jsi ji tu jednou omylem zamkl na celou noc. Je to dvacet let, Anna už nežije, ale lidi ti to připomínají pořád. Rád si z lidí děláš legraci, nejvíc když se sám trochu bojíš. A že se bojíš, poznají všichni, protože se bojíš nahlas.
 s sebou: sešit jako knihu obchůzek, tužku, lampu z papíru, klíč (stačí naznačit)
 ticho: Počkejte. Slyšeli jste něco? Ne? Tak dobře.
 
 [A] Anna Koutná, tkadlena
 Jsi Anna a už dvacet let jsi mrtvá. V neděli jsi měla pohřeb a v pondělí jsi šla do práce jako obvykle. Od té doby sedíš v dílně u svého stavu a tkáš.
-Nestrašíš a nenaříkáš. Mluvíš tiše a obyčejně, jako když si k tobě někdo přisedne o přestávce. Někdo tě vidí a někdo ne. Máš radost z každého, kdo si s tebou popovídá. Nejvíc by tě potěšil hlídač Václav, kterého sis měla vzít.
+Nestrašíš a nenaříkáš, na to nemáš povahu. Mluvíš klidně a k věci, i když ostatní omdlévají. Někdo tě vidí a někdo ne. Na hlídače Václava máš spadeno: jednou tě tu zamkl a dodnes ti dluží snídani. Vlastně se těšíš, až ho zase uvidíš.
 s sebou: složený obrázek ruky (najdeš ho tady v aplikaci), starý kapesník. Stav je obyčejný stůl
 ticho: Já mám času dost. Povídejte vy.
 
