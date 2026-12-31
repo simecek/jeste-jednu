@@ -6,6 +6,7 @@
 #   * poznámka, nečte se
 #   ? co dělat, když zbývá čas
 #   > R: věta pro děti cestou na další místo
+#   @konec           odtud do konce scény herci vyprávějí, jak to dopadlo (poslední minuta)
 #   @in J / @out H    kdo v tuhle chvíli přichází / odchází (za | může být pokyn, kdy přijít)
 # Po úpravě spusť: python3 nastroje/sestav.py
 
@@ -1255,7 +1256,7 @@ R: S čím?
 J: S rukama.
 * Růžena ho pustí. Oba dělají, že nic.
 @out J
-* Josef odejde za roh k ředitelně. Růžena zůstane sedět u stavu.
+* Josef odejde za roh k ředitelně, nejpozději když má na hodinách 2:00. I když není dořečeno. Růžena zůstane sedět u stavu.
 ? Až Josef odejde, Růžena se dětí zeptá: „Poznali byste, že je to svatý Florián? Buďte upřímní. Ale ne moc.“
 
 ## 9B | ředitelna | Slyšel to? | V,Z,J
@@ -1279,9 +1280,9 @@ Z: U ní. Slyším je, jak se hádají.
 V: Tak jsou spolu. To je dobře. To je dobře, že ano? Půjdou spolu ven.
 Z: Mám pro ně dojít?
 V: Nechte je. On musí jít tudy. Řeknu mu to.
-* Čekejte. Až se za rohem objeví Josef, Vilém pokračuje. Josef čeká, dokud neuslyší svoje jméno.
+* Čekejte na Josefa. Když ho uvidíte, Vilém pokračuje. Když máte na hodinách 1:15 a Josef nikde, Vilém na něj zavolá za roh.
 V: Josefe!
-@in J
+@in J | Počkej za rohem, až Vilém zavolá: „Josefe!“
 V: Do strojovny! Vypněte proud! A ceduli ven!
 J: Proud a ceduli ven.
 * Josef kývne a rychle jde ke strojovně. Neotáčí se.
@@ -1393,24 +1394,25 @@ E: (dětem) Po tmě si lidi rozsvítí. Čím?
 > E: Počkáme tady na strojníka.
 
 ## 10A | tkalcovna | Ještě jednu řadu | R,A,H
-* Růžena sedí u stavu a na klíně má složený prapor. Anna si sedne vedle ní, ale Růžena ji ještě nevidí.
+* Růžena sedí u stavu a na klíně má složený prapor. Anna si sedne vedle ní, ale Růžena ji ještě nevidí. Václav čeká s lampou za rohem.
 R: (zkouší si řeč) „Teto, tady je ten prapor. Dělal ho Němec.“ Ne.
 A: Ne.
 R: „Teto, hlavně se nelekni toho ohně.“
 A: To už je lepší.
-* Asi po minutě Růžena zvedne hlavu, jako když zhasne světlo.
-R: Jé. Tma. (šátrá před sebou) Josefe? Jsi to ty?
+* Až budete mít na hodinách 4:00, zhaslo se. Růžena zvedne hlavu a šátrá před sebou.
+R: Jé. Tma. Josefe? Jsi to ty?
 @in H
 * Václav přijde s lampou. Když ještě nejde, Růžena zavolá znovu.
 H: To jsem já. Nelekejte se.
 R: Pane Hruško! Já nic nevidím.
 H: Tak si vezměte lampu. Nikdo nemá zůstat potmě. Jen ji nestavte k látce.
 R: Děkuju.
+* Růžena si postaví lampu vedle sebe na stůl.
 H: Máte hotovo?
 R: (zaváhá) Ano. Mám hotovo.
 H: Tak pěkný večer. Lampu mi vraťte ráno.
 @out H
-* Václav odejde. Růžena počká, až zmizí za rohem.
+* Růžena počká, až Václav zmizí za rohem.
 R: Jen ještě počkám na Josefa.
 A: Já počkám s tebou.
 * Růžena se otočí a poprvé Annu uvidí.
@@ -1429,18 +1431,19 @@ A: Zvyk. Jednou mě tu Vašek zamkl. Zavolal ode dveří a já řekla: „Ješt�
 R: Dneska došel až sem.
 A: Došel. A zeptal se, jestli máš hotovo.
 R: A já řekla, že jo.
-* Obě chvíli mlčí.
-R: Josef přijde. Slíbil to.
-A: Já vím. Viděla jsem, jak se snaží.
-* Hrajte pomalu, máte čas. Když ho zbývá moc, počítají spolu Floriánovi prsty i na druhé ruce.
-* Minutu před koncem si Růžena přitáhne prapor pod bradu, protože je jí zima. Anna se lekne.
-A: Takhle. Přesně takhle stojíš na tom obrázku.
+* Chvíli mlčte. Zbývá-li čas, počítejte s dětmi Floriánovi prsty i na druhé ruce.
+* Až budete mít na hodinách 1:30, přitáhne si Růžena prapor pod bradu, protože je jí zima.
+A: Počkej. Takhle přesně vypadáš na tom obrázku.
 R: Na jakém obrázku?
-* Anna strachy začne ťukat. Ťuk, ťuk, šššš.
-R: To je stav! Ale vždyť nejde proud!
-* Růžena sebou trhne a převrhne lampu na prapor. Chvíli ticho. Obě se otočí k dětem.
-R: Lekla jsem se. Shodila jsem loktem lampu. Rovnou na prapor pro hasiče.
-A: Já ji vzala za ruku. Tentokrát mě cítila.
+A: Hoří na něm. Růženo, kde máš tu lampu?
+R: Tady přece.
+* Růžena se po lampě otočí, strčí do ní loktem a lampa se převrhne na prapor.
+@konec
+R: Lampa se převrhla rovnou na prapor. A prapor chytl.
+A: Vzala jsem Růženu za ruku. Tentokrát mě cítila.
+R: A od vrat jsem slyšela Josefa. Volal na mě.
+A: Pojďte se mnou na radnici. Růžena přijde hned za námi.
+* Anna odvede děti. Růžena vezme prapor a jde jako poslední.
 
 ## 10B | strojovna | Páka | J,E
 J: Pane Kříži, podržíte mi ceduli?
@@ -1455,24 +1458,27 @@ J: Ceduli, prosím. Pověsím ji a jdu pro Růženu.
 E: Ona je ještě uvnitř?
 J: Jen pár minut. Čeká na mě.
 @out J
-* Josef odejde k vratům. Emanuel se za ním dívá.
-E: Čeká na něj… Počkejte. Ukažte mi, jak držel tu ceduli. Oběma rukama. Vždyť to je ten kluk z obrázku! Pane Bergere! …Už je pryč.
+* Josef odejde s cedulí k vratům, nejpozději když má na hodinách 3:00. Emanuel se za ním dívá.
+E: Viděli jste, jak držel tu ceduli? Oběma rukama. Vždyť to je ten kluk z obrázku! Pane Bergere! …Už je pryč.
 
 ## 10C | strojovna | Co víme | E
 * Zůstaň tu s dětmi. Mluv pomalu a nech je odpovídat.
-E: Pojďte sem ke mně. Musíme si to srovnat. Co dneska víme?
-E: Zaprvé. Slečna Anna utkala knoflík a knoflík upadl. Viděl to někdo z vás?
-E: Zadruhé. Pan ředitel má druhý obrázek. Růžena, za ní oheň a za vraty kluk.
-E: Pan ředitel se bojí jiskry, a tak nechal vypnout proud. Jiskra tedy nebude. Od čeho by tam mohlo začít hořet?
+E: Pojďte sem ke mně. Musíme si to srovnat.
+E: Slečna Anna utkala dva obrázky. Na prvním byl knoflík. A ten knoflík opravdu upadl.
+E: Na druhém je Růžena a kolem ní hoří. Takže to se asi stane taky.
+E: Pan ředitel se bojí jiskry, a tak nechal vypnout proud. Jiskra nebude. Od čeho by tam mohlo začít hořet?
 * Nech děti hádat. Když řeknou lampu, odpověz: „Lampu? Tu jsem dneska viděl u pana Hrušky.“
-E: Slečna Anna mi řekla: „Po tmě si lidi rozsvítí.“
-E: A pan Hruška mi řekl: „Nikdo nemá zůstat potmě.“
-* Chvíli mlč. Pak ti to dojde.
+E: Slečna Anna mi řekla: „Po tmě si lidi rozsvítí.“ Čím si rozsvítí, když nejde proud?
+* Zase je nech hádat.
+E: Pan Hruška má petrolejku. A půjčí ji každému, kdo zůstane potmě. To mi říkal sám.
+E: A kdo je teď v dílně potmě?
+* Počkej, až řeknou Růženu.
 E: Ach jo.
-* Zbývá-li čas, vytáhni vzkaz: „Mám tu ještě tohle. Málo soli. Kdybych pana Hrušku nepotkal, vyřídíte mu to?“
-* Minutu před koncem:
-E: V tu chvíli jsme to ucítili. Kouř.
-E: Já u toho stál, když zhasli. A panu řediteli jsem řekl, že to zní rozumně. Ono to znělo rozumně.
+@konec
+E: Růžena si tu lampu opravdu půjčila. Lampa se převrhla a začalo hořet.
+E: Já viděl ten obrázek. A panu Hruškovi jsem řekl jen to, že je na něm všechno červené.
+E: Pojďte se mnou na radnici. Tam se dozvíme, jak to s Růženou dopadlo.
+* Odveď děti na radnici.
 
 ## 10D | vrata | Z obou stran vrat | K,Z,J,H
 * Karel a Zdenka stojí venku, na straně náměstí. Dveře nechte otevřené, průchod musí zůstat volný.
@@ -1489,19 +1495,19 @@ K: Tak to víme oba.
 Z: A ví to pan Hruška?
 K: Ten? Ten to neví.
 * Čekejte na Josefa. Ptejte se dětí, koho dneska viděly odcházet.
-@in J | Jdi s cedulí rovnou ven na náměstí. Zdenka na tebe zavolá.
+@in J | Jdi s cedulí z továrny rovnou ven na náměstí. Zdenka na tebe zavolá.
 * Josef projde zevnitř ven s cedulí.
 Z: Pane Bergere! Máte vzít Růženu s sebou! Pan ředitel to na vás ještě volal!
 J: To jsem neslyšel. Já pro ni stejně jdu. Jen pověsím tu cedule.
-* Josef věší ceduli na vrata, zvenku. Dělá to pomalu, dokud neuvidí Václava. Může si říct dětem o provázek.
-@in H | Počkej uvnitř u vrat, až Josef začne věšet ceduli. Pak se postav do dveří.
+* Josef věší ceduli na vrata, zvenku. Dělá to pomalu, dokud neuvidí Václava. Může si říct dětem o provázek. Když máte na hodinách 1:45 a Václav nikde, zavolejte na něj dovnitř.
+@in H | Cestou kolem ředitelny řekni Vilémovi: „Růžena má hotovo, už se balí.“ A jdi dál, nezastavuj se. Počkej uvnitř u vrat, až bude cedule viset. Pak se postav do dveří.
 * Václav přijde zevnitř a postaví se do dveří.
 J: Tak. Visí.
 H: Projít. Cedule. Zamknout. (otočí pomyslným klíčem a dvakrát vezme za kliku)
 J: Pane Hruško, pusťte mě zpátky. Jdu pro Růženu.
 H: Nemůžu. Nikoho dovnitř. Pan ředitel to zakázal.
 J: Ale ona tam je!
-H: Není. Má hotovo. Musela mě předejít, když jsem zkoušel ty dveře.
+H: Není. Řekla mi, že má hotovo.
 Z: Pane Hruško! Hotovo není pryč!
 * Ticho.
 H: Ježíšmarjá. A já jí tam nechal lampu.
@@ -1509,67 +1515,86 @@ H: Ježíšmarjá. A já jí tam nechal lampu.
 J: Růženo!
 * Karel ukáže směrem do továrny.
 K: Tam je světlo. Červené.
-* Všichni znehybní. Minutu před koncem se otočte k dětem a řekněte každý svoji větu, jako když na to po letech vzpomínáte.
-Z: Celý den jsem hledala pachatele. A to jediné důležité jsem měla od začátku v seznamu.
-K: Já to věděl taky. A držel jsem slib.
-J: Pověsil jsem ceduli. A měl jsem jít nejdřív pro ni.
-H: Měl jsem zakázáno otevřít. Tak jsem otevřel.
+@konec
+Z: V dílně začalo hořet. A já měla celou dobu v seznamu, že Růžena neodešla.
+K: Já to věděl taky. A mlčel jsem, protože jsem to slíbil.
+H: Já měl zakázáno otevřít. Tak jsem otevřel.
+J: A já běžel pro Růženu.
+K: Pojďte s námi na radnici. Tam se dozvíte, jak to dopadlo.
+* Karel, Zdenka a Václav odvedou děti. Josef zůstane u vrat a počká na Růženu.
 
-## 10E | ředitelna | Za rohem | V,H
-* Vilém je tu s dětmi sám. Uprostřed scény projde kolem Václav.
+## 10E | ředitelna | Za rohem | V
+* Jsi tu s dětmi sám. Máš dost času, mluv pomalu.
 V: Sedněte si. Teď už jen počkáme. Josef přivede Růženu a půjdou tudy. Jinudy to nejde.
 V: Já vám ukážu, čeho se celý den bojím. (rozloží obrázek) Poznáváte to?
 * Nech děti mluvit.
 V: Tohle je Růžena. A tohle je Josef. To vím teprve chvíli.
 V: Znám ji od malička. Nosila nám mléko. Jednou mi ho nalila do klobouku. Já se smál a ona brečela.
-@in H | Jdi kolem ředitelny směrem k vratům. Vilém tě zastaví.
-* Jde kolem Václav, z dílny k vratům. Vilém ho zastaví. Když Václav nejde, tuhle část vynech.
-V: Pane Hruško! Je tam ještě někdo?
-H: Jen Růžena. Ale má hotovo, už se balí.
-V: A Josef?
-H: Ten šel pověsit ceduli.
+* Půjde kolem Václav a v chůzi ti řekne: „Růžena má hotovo, už se balí.“ Když nepřijde, další dvě věty vynech.
 V: Zaplaťpánbůh.
-H: Projít, cedule, zamknout. Už jdu.
-* Václav: cestou k vratům zkoušej u dveří na chodbě kliky, u každé dvakrát. Dětem řekni: „Růžena už nás určitě předešla.“ Když budou tvrdit, že ne: „Ale jo. Jen jste koukali jinam.“
-@out H
-* Václav odejde k vratům.
-V: Slyšeli jste. Už se balí. Celý den se mi vyhýbá kvůli tomu praporu. A já jí kvůli obrázku. Přitom jsem ji za něj chtěl pochválit.
-* Nech děti chvíli mluvit.
+V: Slyšeli jste. Už se balí.
+V: Ona se mi celý den vyhýbá kvůli tomu praporu. A já jí kvůli obrázku. Přitom jsem ji za ten prapor chtěl pochválit.
 V: Tak co jí řeknu, až půjde kolem? Poraďte mi.
 * Nech děti radit. Zkus některou větu nahlas.
+* Až budeš mít na hodinách 1:30, vstaň a podívej se k rohu.
 V: Nikdo nejde. Je to za rohem. Dvacet kroků. Mohl bych tam dojít.
-* Vstaň. Udělej krok k rohu a zastav se.
-* Minutu před koncem se otoč k dětem. Teď už jen vyprávíš, jak to tenkrát dopadlo:
-V: Pak za rohem začalo hořet.
-V: Já nechal vypnout proud, aby nebyla jiskra. A tak tam byla tma.
-V: Bylo to dvacet kroků a já tam nedošel. Já se bál jí to říct a ona se bála mě.
-V: Pan Hruška pak porušil můj příkaz. Druhý den jsem mu přidal.
+* Udělej krok k rohu a zastav se.
+@konec
+V: Nedošel jsem tam. A za rohem začalo hořet.
+V: Nechal jsem vypnout proud, aby nebyla jiskra. Jenže pak byla tma a Růžena si půjčila lampu.
+V: Stačilo jí to ráno říct. Já se bál jí a ona se bála mě.
+V: Pojďte se mnou na radnici. Tam se dozvíte, jak to s Růženou dopadlo.
+* Odveď děti na radnici. Tam začínáš ty.
 
 ## 10F | hospoda | Šest knedlíků | M,B
 * Dvě prázdné židle stojí u stolu. Marie se dívá k oknu.
-M: Kolik zbývá?
-B: Šest minut.
+M: Za jak dlouho tu budou?
+B: Za pět minut.
 M: Teď zhasli. Vidíte? V celé továrně je tma.
 B: Páka. To sedí. Teď ponese ceduli.
 M: Knedlíky vydrží pod utěrkou deset minut. Pak se sesednou.
-B: To máme rezervu čtyři minuty.
+B: To máme rezervu pět minut.
 M: Jak poznáme, že už jdou?
 B: Podle kroků. Ponesou prapor, tak půjdou za sebou a do rytmu.
 M: Zkusíme to. Vy jste Josef a vy jste Růžena.
 * Rozdělte děti na dvě půlky. Jedna klepe „raz“, druhá „dva“. Raz, dva, raz, dva, jako když dva nesou žebřík.
 M: Takhle. Takhle to chci slyšet pod oknem.
-* Ticho. Poslouchejte.
-B: Ještě tři minuty.
+* Ticho. Poslouchejte. Pokračujte, až budete mít na hodinách 2:00.
+B: Ještě dvě minuty.
 M: Slyšíte něco?
 B: Ne.
 M: Co když nepřijdou?
 B: Paní ředitelová, slíbil to. Za šest knedlíků.
 M: Dneska něco slíbil každý.
 * Dívejte se k oknu. Děti nechte klepat potichu dál.
-* Minutu před koncem přestaňte klepat a otočte se k dětem. Teď už jen vyprávíte, jak to tenkrát dopadlo:
+@konec
 M: Kroky jsme neslyšely. Za oknem začalo svítit. Červeně.
-B: Já jí poradila dvě slova. „Mám hotovo.“
-M: Hasiči tam byli za čtyři minuty. Seděli zrovna na schůzi kvůli tomu praporu.
-B: A druhý den ráno šli oba přes náměstí. Nesli, co z něj zbylo.
-M: Potkali tetu. Ta řekla, že na hasičský prapor konečně vypadá opravdově. A že se ti dva drží za ruku, prý vidí taky.
+B: V dílně hořelo. A já Růženě poradila, ať řekne, že má hotovo.
+M: Já jí řekla, ať tam není sama. Ale neřekla jsem jí proč.
+B: Hasiči vyběhli hned. Seděli zrovna na schůzi kvůli tomu praporu.
+M: Pojďte s námi na radnici. Tam se dozvíte, jak to s Růženou dopadlo.
+* Odveďte děti na radnici.
 
+## 11A | radnice | A druhý den ráno | V,Z,H,K,B,E,M,R,J,A
+* Vilém začne, až jsou tu všechny děti. Postavte se vedle sebe dopředu. Čtěte postupně, jak jdou věty za sebou.
+V: Tak jsme tu skoro všichni. A teď vám řekneme, jak to dopadlo.
+Z: V dílně hořelo a Růžena byla uvnitř.
+H: Já měl zakázáno otevřít. Tak jsem otevřel.
+K: Josef pro ni běžel.
+B: A hasiči tam byli za čtyři minuty.
+E: Nikomu se nic nestalo.
+M: A druhý den ráno přišli oba sem.
+@in R | Počkej, až Anna odvede děti, vezmi prapor a jdi jako poslední. U vrat čeká Josef. Před radnicí se vezměte za ruce a poslouchejte. Vejděte, až Marie řekne: „A druhý den ráno přišli oba sem.“
+@in J | Zůstaň u vrat, dokud nepřijde Růžena s praporem. Před radnicí se vezměte za ruce a poslouchejte. Vejděte, až Marie řekne: „A druhý den ráno přišli oba sem.“
+* Růžena a Josef vejdou ruku v ruce a nesou prapor.
+V: Co to nesete?
+R: Žebřík.
+J: Prapor.
+R: Josefe!
+V: Já vím, že prapor. Od pondělí.
+J: On trochu ohořel.
+R: Teta říká, že na hasičský prapor konečně vypadá opravdově.
+M: A teď všichni ke stolu. Je svíčková.
+E: Pane Hruško, ještě mám pro vás vzkaz. Od slečny Anny. „Málo soli.“
+A: Tak já jdu. Ještě jednu řadu.
+* Všichni se chytí za ruce a pokloní se. Potom Vilém ukáže týmům kvíz.

@@ -11,7 +11,7 @@ const KVIZ = [
   {q: 'Růžena v dílně čekala na Josefa. Co ale řekla hlídači, když se jí ptal?', o: ['„Mám hotovo.“', '„Mám hlad.“', '„Mám strach.“', '„Mám čas.“'], dobre: 0},
   {q: 'Proč hlídač nechtěl pustit Josefa zpátky dovnitř?', o: ['Nepoznal ho', 'Ztratil klíče', 'Ředitel mu to zakázal', 'Josef neměl kladivo'], dobre: 2},
   {q: 'Od čeho v dílně nakonec začalo hořet?', o: ['Od jiskry ze stavu', 'Od petrolejové lampy', 'Od svíčkové', 'Od novinářovy cigarety'], dobre: 1},
-  {q: 'A co Růžena? Jak to s ní dopadlo?', o: ['Zůstala v dílně a tká tam s Annou', 'Utekla oknem do Liberce', 'To se nikdo nikdy nedozvěděl', 'Druhý den ráno šla s Josefem přes náměstí a nesli, co zbylo z praporu'], dobre: 3},
+  {q: 'Co Růžena nakonec odpověděla panu řediteli, když se zeptal, co to s Josefem nesou?', o: ['„Prapor.“', '„Nic.“', '„Koště.“', '„Žebřík.“'], dobre: 3},
   // Těžší: je potřeba spojit dvě různé scény.
   {q: 'Kolik korun stál celý telegram pro spiritistu?', o: ['Dvě', 'Tři', 'Pět', 'Deset'], dobre: 2, tezka: true, proc: 'Jedno slovo stojí korunu. „Přijeďte ihned. Ženě nic neříkejte.“ je pět slov.', spor: [
     ['Marie přece říkala tři koruny.', 'Ano, ale jen za „Ženě nic neříkejte“. Před tím ještě stálo „Přijeďte ihned“ a to jsou další dvě.'],
@@ -31,7 +31,7 @@ const KVIZ = [
     ['Kde to padlo?', 'O ohni v tkalcovně (6E). O Růženě na chodbě (7B). Že to ví, přizná Karel u vrat (10D).']]},
 ];
 // Rozstřel při shodě bodů, čte ho organizátor. Vyhrává nejbližší tip.
-const TIP = {q: 'Kolik slov má text všech deseti postav dohromady?', dobre: 7199};
+const TIP = {q: 'Kolik slov má text všech deseti postav dohromady?', dobre: 7312};
 // Poslední otázka nemá správnou odpověď.
 const KDO = [
   ['Vilém', 'Celý den věděl, že na obrázku je Růžena. Neřekl jí to, aby se nebála.'],

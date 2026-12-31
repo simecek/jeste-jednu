@@ -1,6 +1,6 @@
 // Tenhle soubor se vyrábí sám: python3 nastroje/sestav.py
 window.HRA = {
- "verze": "31. 12. 18:08:55",
+ "verze": "31. 12. 18:15:56",
  "postavy": {
   "J": {
    "jmeno": "Josef Berger",
@@ -73,6 +73,11 @@ window.HRA = {
      "10D",
      47,
      50
+    ],
+    [
+     "11A",
+     50,
+     60
     ]
    ]
   },
@@ -137,6 +142,11 @@ window.HRA = {
      "10A",
      45,
      50
+    ],
+    [
+     "11A",
+     50,
+     60
     ]
    ]
   },
@@ -201,6 +211,11 @@ window.HRA = {
      "10E",
      45,
      50
+    ],
+    [
+     "11A",
+     50,
+     60
     ]
    ]
   },
@@ -265,6 +280,11 @@ window.HRA = {
      "10F",
      45,
      50
+    ],
+    [
+     "11A",
+     50,
+     60
     ]
    ]
   },
@@ -331,14 +351,14 @@ window.HRA = {
      47
     ],
     [
-     "10E",
+     "10D",
      47,
-     48
+     50
     ],
     [
-     "10D",
-     48,
-     50
+     "11A",
+     50,
+     60
     ]
    ]
   },
@@ -403,6 +423,11 @@ window.HRA = {
      "10A",
      45,
      50
+    ],
+    [
+     "11A",
+     50,
+     60
     ]
    ]
   },
@@ -467,6 +492,11 @@ window.HRA = {
      "10D",
      45,
      50
+    ],
+    [
+     "11A",
+     50,
+     60
     ]
    ]
   },
@@ -531,6 +561,11 @@ window.HRA = {
      "10F",
      45,
      50
+    ],
+    [
+     "11A",
+     50,
+     60
     ]
    ]
   },
@@ -600,6 +635,11 @@ window.HRA = {
      "10C",
      47,
      50
+    ],
+    [
+     "11A",
+     50,
+     60
     ]
    ]
   },
@@ -664,6 +704,11 @@ window.HRA = {
      "10D",
      45,
      50
+    ],
+    [
+     "11A",
+     50,
+     60
     ]
    ]
   }
@@ -5574,7 +5619,7 @@ window.HRA = {
     ],
     [
      "*",
-     "Josef odejde za roh k ředitelně. Růžena zůstane sedět u stavu."
+     "Josef odejde za roh k ředitelně, nejpozději když má na hodinách 2:00. I když není dořečeno. Růžena zůstane sedět u stavu."
     ]
    ],
    "cas": "Až Josef odejde, Růžena se dětí zeptá: „Poznali byste, že je to svatý Florián? Buďte upřímní. Ale ne moc.“",
@@ -5673,7 +5718,7 @@ window.HRA = {
     ],
     [
      "*",
-     "Čekejte. Až se za rohem objeví Josef, Vilém pokračuje. Josef čeká, dokud neuslyší svoje jméno."
+     "Čekejte na Josefa. Když ho uvidíte, Vilém pokračuje. Když máte na hodinách 1:15 a Josef nikde, Vilém na něj zavolá za roh."
     ],
     [
      "V",
@@ -5681,7 +5726,8 @@ window.HRA = {
     ],
     [
      "@in",
-     "J"
+     "J",
+     "Počkej za rohem, až Vilém zavolá: „Josefe!“"
     ],
     [
      "V",
@@ -6121,7 +6167,7 @@ window.HRA = {
    "radky": [
     [
      "*",
-     "Růžena sedí u stavu a na klíně má složený prapor. Anna si sedne vedle ní, ale Růžena ji ještě nevidí."
+     "Růžena sedí u stavu a na klíně má složený prapor. Anna si sedne vedle ní, ale Růžena ji ještě nevidí. Václav čeká s lampou za rohem."
     ],
     [
      "R",
@@ -6141,11 +6187,11 @@ window.HRA = {
     ],
     [
      "*",
-     "Asi po minutě Růžena zvedne hlavu, jako když zhasne světlo."
+     "Až budete mít na hodinách 4:00, zhaslo se. Růžena zvedne hlavu a šátrá před sebou."
     ],
     [
      "R",
-     "Jé. Tma. (šátrá před sebou) Josefe? Jsi to ty?"
+     "Jé. Tma. Josefe? Jsi to ty?"
     ],
     [
      "@in",
@@ -6172,6 +6218,10 @@ window.HRA = {
      "Děkuju."
     ],
     [
+     "*",
+     "Růžena si postaví lampu vedle sebe na stůl."
+    ],
+    [
      "H",
      "Máte hotovo?"
     ],
@@ -6189,7 +6239,7 @@ window.HRA = {
     ],
     [
      "*",
-     "Václav odejde. Růžena počká, až zmizí za rohem."
+     "Růžena počká, až Václav zmizí za rohem."
     ],
     [
      "R",
@@ -6265,51 +6315,55 @@ window.HRA = {
     ],
     [
      "*",
-     "Obě chvíli mlčí."
-    ],
-    [
-     "R",
-     "Josef přijde. Slíbil to."
-    ],
-    [
-     "A",
-     "Já vím. Viděla jsem, jak se snaží."
+     "Chvíli mlčte. Zbývá-li čas, počítejte s dětmi Floriánovi prsty i na druhé ruce."
     ],
     [
      "*",
-     "Hrajte pomalu, máte čas. Když ho zbývá moc, počítají spolu Floriánovi prsty i na druhé ruce."
-    ],
-    [
-     "*",
-     "Minutu před koncem si Růžena přitáhne prapor pod bradu, protože je jí zima. Anna se lekne."
+     "Až budete mít na hodinách 1:30, přitáhne si Růžena prapor pod bradu, protože je jí zima."
     ],
     [
      "A",
-     "Takhle. Přesně takhle stojíš na tom obrázku."
+     "Počkej. Takhle přesně vypadáš na tom obrázku."
     ],
     [
      "R",
      "Na jakém obrázku?"
     ],
     [
-     "*",
-     "Anna strachy začne ťukat. Ťuk, ťuk, šššš."
+     "A",
+     "Hoří na něm. Růženo, kde máš tu lampu?"
     ],
     [
      "R",
-     "To je stav! Ale vždyť nejde proud!"
+     "Tady přece."
     ],
     [
      "*",
-     "Růžena sebou trhne a převrhne lampu na prapor. Chvíli ticho. Obě se otočí k dětem."
+     "Růžena se po lampě otočí, strčí do ní loktem a lampa se převrhne na prapor."
+    ],
+    [
+     "@konec",
+     ""
     ],
     [
      "R",
-     "Lekla jsem se. Shodila jsem loktem lampu. Rovnou na prapor pro hasiče."
+     "Lampa se převrhla rovnou na prapor. A prapor chytl."
     ],
     [
      "A",
-     "Já ji vzala za ruku. Tentokrát mě cítila."
+     "Vzala jsem Růženu za ruku. Tentokrát mě cítila."
+    ],
+    [
+     "R",
+     "A od vrat jsem slyšela Josefa. Volal na mě."
+    ],
+    [
+     "A",
+     "Pojďte se mnou na radnici. Růžena přijde hned za námi."
+    ],
+    [
+     "*",
+     "Anna odvede děti. Růžena vezme prapor a jde jako poslední."
     ]
    ],
    "cas": "",
@@ -6375,11 +6429,11 @@ window.HRA = {
     ],
     [
      "*",
-     "Josef odejde k vratům. Emanuel se za ním dívá."
+     "Josef odejde s cedulí k vratům, nejpozději když má na hodinách 3:00. Emanuel se za ním dívá."
     ],
     [
      "E",
-     "Čeká na něj… Počkejte. Ukažte mi, jak držel tu ceduli. Oběma rukama. Vždyť to je ten kluk z obrázku! Pane Bergere! …Už je pryč."
+     "Viděli jste, jak držel tu ceduli? Oběma rukama. Vždyť to je ten kluk z obrázku! Pane Bergere! …Už je pryč."
     ]
    ],
    "cas": "",
@@ -6400,19 +6454,19 @@ window.HRA = {
     ],
     [
      "E",
-     "Pojďte sem ke mně. Musíme si to srovnat. Co dneska víme?"
+     "Pojďte sem ke mně. Musíme si to srovnat."
     ],
     [
      "E",
-     "Zaprvé. Slečna Anna utkala knoflík a knoflík upadl. Viděl to někdo z vás?"
+     "Slečna Anna utkala dva obrázky. Na prvním byl knoflík. A ten knoflík opravdu upadl."
     ],
     [
      "E",
-     "Zadruhé. Pan ředitel má druhý obrázek. Růžena, za ní oheň a za vraty kluk."
+     "Na druhém je Růžena a kolem ní hoří. Takže to se asi stane taky."
     ],
     [
      "E",
-     "Pan ředitel se bojí jiskry, a tak nechal vypnout proud. Jiskra tedy nebude. Od čeho by tam mohlo začít hořet?"
+     "Pan ředitel se bojí jiskry, a tak nechal vypnout proud. Jiskra nebude. Od čeho by tam mohlo začít hořet?"
     ],
     [
      "*",
@@ -6420,35 +6474,47 @@ window.HRA = {
     ],
     [
      "E",
-     "Slečna Anna mi řekla: „Po tmě si lidi rozsvítí.“"
-    ],
-    [
-     "E",
-     "A pan Hruška mi řekl: „Nikdo nemá zůstat potmě.“"
+     "Slečna Anna mi řekla: „Po tmě si lidi rozsvítí.“ Čím si rozsvítí, když nejde proud?"
     ],
     [
      "*",
-     "Chvíli mlč. Pak ti to dojde."
+     "Zase je nech hádat."
+    ],
+    [
+     "E",
+     "Pan Hruška má petrolejku. A půjčí ji každému, kdo zůstane potmě. To mi říkal sám."
+    ],
+    [
+     "E",
+     "A kdo je teď v dílně potmě?"
+    ],
+    [
+     "*",
+     "Počkej, až řeknou Růženu."
     ],
     [
      "E",
      "Ach jo."
     ],
     [
-     "*",
-     "Zbývá-li čas, vytáhni vzkaz: „Mám tu ještě tohle. Málo soli. Kdybych pana Hrušku nepotkal, vyřídíte mu to?“"
-    ],
-    [
-     "*",
-     "Minutu před koncem:"
+     "@konec",
+     ""
     ],
     [
      "E",
-     "V tu chvíli jsme to ucítili. Kouř."
+     "Růžena si tu lampu opravdu půjčila. Lampa se převrhla a začalo hořet."
     ],
     [
      "E",
-     "Já u toho stál, když zhasli. A panu řediteli jsem řekl, že to zní rozumně. Ono to znělo rozumně."
+     "Já viděl ten obrázek. A panu Hruškovi jsem řekl jen to, že je na něm všechno červené."
+    ],
+    [
+     "E",
+     "Pojďte se mnou na radnici. Tam se dozvíme, jak to s Růženou dopadlo."
+    ],
+    [
+     "*",
+     "Odveď děti na radnici."
     ]
    ],
    "cas": "",
@@ -6525,7 +6591,7 @@ window.HRA = {
     [
      "@in",
      "J",
-     "Jdi s cedulí rovnou ven na náměstí. Zdenka na tebe zavolá."
+     "Jdi s cedulí z továrny rovnou ven na náměstí. Zdenka na tebe zavolá."
     ],
     [
      "*",
@@ -6541,12 +6607,12 @@ window.HRA = {
     ],
     [
      "*",
-     "Josef věší ceduli na vrata, zvenku. Dělá to pomalu, dokud neuvidí Václava. Může si říct dětem o provázek."
+     "Josef věší ceduli na vrata, zvenku. Dělá to pomalu, dokud neuvidí Václava. Může si říct dětem o provázek. Když máte na hodinách 1:45 a Václav nikde, zavolejte na něj dovnitř."
     ],
     [
      "@in",
      "H",
-     "Počkej uvnitř u vrat, až Josef začne věšet ceduli. Pak se postav do dveří."
+     "Cestou kolem ředitelny řekni Vilémovi: „Růžena má hotovo, už se balí.“ A jdi dál, nezastavuj se. Počkej uvnitř u vrat, až bude cedule viset. Pak se postav do dveří."
     ],
     [
      "*",
@@ -6574,7 +6640,7 @@ window.HRA = {
     ],
     [
      "H",
-     "Není. Má hotovo. Musela mě předejít, když jsem zkoušel ty dveře."
+     "Není. Řekla mi, že má hotovo."
     ],
     [
      "Z",
@@ -6605,24 +6671,32 @@ window.HRA = {
      "Tam je světlo. Červené."
     ],
     [
-     "*",
-     "Všichni znehybní. Minutu před koncem se otočte k dětem a řekněte každý svoji větu, jako když na to po letech vzpomínáte."
+     "@konec",
+     ""
     ],
     [
      "Z",
-     "Celý den jsem hledala pachatele. A to jediné důležité jsem měla od začátku v seznamu."
+     "V dílně začalo hořet. A já měla celou dobu v seznamu, že Růžena neodešla."
     ],
     [
      "K",
-     "Já to věděl taky. A držel jsem slib."
-    ],
-    [
-     "J",
-     "Pověsil jsem ceduli. A měl jsem jít nejdřív pro ni."
+     "Já to věděl taky. A mlčel jsem, protože jsem to slíbil."
     ],
     [
      "H",
-     "Měl jsem zakázáno otevřít. Tak jsem otevřel."
+     "Já měl zakázáno otevřít. Tak jsem otevřel."
+    ],
+    [
+     "J",
+     "A já běžel pro Růženu."
+    ],
+    [
+     "K",
+     "Pojďte s námi na radnici. Tam se dozvíte, jak to dopadlo."
+    ],
+    [
+     "*",
+     "Karel, Zdenka a Václav odvedou děti. Josef zůstane u vrat a počká na Růženu."
     ]
    ],
    "cas": "",
@@ -6634,13 +6708,12 @@ window.HRA = {
    "misto": "ředitelna",
    "nazev": "Za rohem",
    "kdo": [
-    "V",
-    "H"
+    "V"
    ],
    "radky": [
     [
      "*",
-     "Vilém je tu s dětmi sám. Uprostřed scény projde kolem Václav."
+     "Jsi tu s dětmi sám. Máš dost času, mluv pomalu."
     ],
     [
      "V",
@@ -6663,57 +6736,20 @@ window.HRA = {
      "Znám ji od malička. Nosila nám mléko. Jednou mi ho nalila do klobouku. Já se smál a ona brečela."
     ],
     [
-     "@in",
-     "H",
-     "Jdi kolem ředitelny směrem k vratům. Vilém tě zastaví."
-    ],
-    [
      "*",
-     "Jde kolem Václav, z dílny k vratům. Vilém ho zastaví. Když Václav nejde, tuhle část vynech."
-    ],
-    [
-     "V",
-     "Pane Hruško! Je tam ještě někdo?"
-    ],
-    [
-     "H",
-     "Jen Růžena. Ale má hotovo, už se balí."
-    ],
-    [
-     "V",
-     "A Josef?"
-    ],
-    [
-     "H",
-     "Ten šel pověsit ceduli."
+     "Půjde kolem Václav a v chůzi ti řekne: „Růžena má hotovo, už se balí.“ Když nepřijde, další dvě věty vynech."
     ],
     [
      "V",
      "Zaplaťpánbůh."
     ],
     [
-     "H",
-     "Projít, cedule, zamknout. Už jdu."
-    ],
-    [
-     "*",
-     "Václav: cestou k vratům zkoušej u dveří na chodbě kliky, u každé dvakrát. Dětem řekni: „Růžena už nás určitě předešla.“ Když budou tvrdit, že ne: „Ale jo. Jen jste koukali jinam.“"
-    ],
-    [
-     "@out",
-     "H"
-    ],
-    [
-     "*",
-     "Václav odejde k vratům."
+     "V",
+     "Slyšeli jste. Už se balí."
     ],
     [
      "V",
-     "Slyšeli jste. Už se balí. Celý den se mi vyhýbá kvůli tomu praporu. A já jí kvůli obrázku. Přitom jsem ji za něj chtěl pochválit."
-    ],
-    [
-     "*",
-     "Nech děti chvíli mluvit."
+     "Ona se mi celý den vyhýbá kvůli tomu praporu. A já jí kvůli obrázku. Přitom jsem ji za ten prapor chtěl pochválit."
     ],
     [
      "V",
@@ -6724,32 +6760,40 @@ window.HRA = {
      "Nech děti radit. Zkus některou větu nahlas."
     ],
     [
+     "*",
+     "Až budeš mít na hodinách 1:30, vstaň a podívej se k rohu."
+    ],
+    [
      "V",
      "Nikdo nejde. Je to za rohem. Dvacet kroků. Mohl bych tam dojít."
     ],
     [
      "*",
-     "Vstaň. Udělej krok k rohu a zastav se."
+     "Udělej krok k rohu a zastav se."
+    ],
+    [
+     "@konec",
+     ""
+    ],
+    [
+     "V",
+     "Nedošel jsem tam. A za rohem začalo hořet."
+    ],
+    [
+     "V",
+     "Nechal jsem vypnout proud, aby nebyla jiskra. Jenže pak byla tma a Růžena si půjčila lampu."
+    ],
+    [
+     "V",
+     "Stačilo jí to ráno říct. Já se bál jí a ona se bála mě."
+    ],
+    [
+     "V",
+     "Pojďte se mnou na radnici. Tam se dozvíte, jak to s Růženou dopadlo."
     ],
     [
      "*",
-     "Minutu před koncem se otoč k dětem. Teď už jen vyprávíš, jak to tenkrát dopadlo:"
-    ],
-    [
-     "V",
-     "Pak za rohem začalo hořet."
-    ],
-    [
-     "V",
-     "Já nechal vypnout proud, aby nebyla jiskra. A tak tam byla tma."
-    ],
-    [
-     "V",
-     "Bylo to dvacet kroků a já tam nedošel. Já se bál jí to říct a ona se bála mě."
-    ],
-    [
-     "V",
-     "Pan Hruška pak porušil můj příkaz. Druhý den jsem mu přidal."
+     "Odveď děti na radnici. Tam začínáš ty."
     ]
    ],
    "cas": "",
@@ -6771,11 +6815,11 @@ window.HRA = {
     ],
     [
      "M",
-     "Kolik zbývá?"
+     "Za jak dlouho tu budou?"
     ],
     [
      "B",
-     "Šest minut."
+     "Za pět minut."
     ],
     [
      "M",
@@ -6791,7 +6835,7 @@ window.HRA = {
     ],
     [
      "B",
-     "To máme rezervu čtyři minuty."
+     "To máme rezervu pět minut."
     ],
     [
      "M",
@@ -6815,11 +6859,11 @@ window.HRA = {
     ],
     [
      "*",
-     "Ticho. Poslouchejte."
+     "Ticho. Poslouchejte. Pokračujte, až budete mít na hodinách 2:00."
     ],
     [
      "B",
-     "Ještě tři minuty."
+     "Ještě dvě minuty."
     ],
     [
      "M",
@@ -6846,8 +6890,8 @@ window.HRA = {
      "Dívejte se k oknu. Děti nechte klepat potichu dál."
     ],
     [
-     "*",
-     "Minutu před koncem přestaňte klepat a otočte se k dětem. Teď už jen vyprávíte, jak to tenkrát dopadlo:"
+     "@konec",
+     ""
     ],
     [
      "M",
@@ -6855,19 +6899,135 @@ window.HRA = {
     ],
     [
      "B",
-     "Já jí poradila dvě slova. „Mám hotovo.“"
+     "V dílně hořelo. A já Růženě poradila, ať řekne, že má hotovo."
     ],
     [
      "M",
-     "Hasiči tam byli za čtyři minuty. Seděli zrovna na schůzi kvůli tomu praporu."
+     "Já jí řekla, ať tam není sama. Ale neřekla jsem jí proč."
     ],
     [
      "B",
-     "A druhý den ráno šli oba přes náměstí. Nesli, co z něj zbylo."
+     "Hasiči vyběhli hned. Seděli zrovna na schůzi kvůli tomu praporu."
     ],
     [
      "M",
-     "Potkali tetu. Ta řekla, že na hasičský prapor konečně vypadá opravdově. A že se ti dva drží za ruku, prý vidí taky."
+     "Pojďte s námi na radnici. Tam se dozvíte, jak to s Růženou dopadlo."
+    ],
+    [
+     "*",
+     "Odveďte děti na radnici."
+    ]
+   ],
+   "cas": "",
+   "cestou": {}
+  },
+  "11A": {
+   "id": "11A",
+   "blok": 11,
+   "misto": "radnice",
+   "nazev": "A druhý den ráno",
+   "kdo": [
+    "V",
+    "Z",
+    "H",
+    "K",
+    "B",
+    "E",
+    "M",
+    "R",
+    "J",
+    "A"
+   ],
+   "radky": [
+    [
+     "*",
+     "Vilém začne, až jsou tu všechny děti. Postavte se vedle sebe dopředu. Čtěte postupně, jak jdou věty za sebou."
+    ],
+    [
+     "V",
+     "Tak jsme tu skoro všichni. A teď vám řekneme, jak to dopadlo."
+    ],
+    [
+     "Z",
+     "V dílně hořelo a Růžena byla uvnitř."
+    ],
+    [
+     "H",
+     "Já měl zakázáno otevřít. Tak jsem otevřel."
+    ],
+    [
+     "K",
+     "Josef pro ni běžel."
+    ],
+    [
+     "B",
+     "A hasiči tam byli za čtyři minuty."
+    ],
+    [
+     "E",
+     "Nikomu se nic nestalo."
+    ],
+    [
+     "M",
+     "A druhý den ráno přišli oba sem."
+    ],
+    [
+     "@in",
+     "R",
+     "Počkej, až Anna odvede děti, vezmi prapor a jdi jako poslední. U vrat čeká Josef. Před radnicí se vezměte za ruce a poslouchejte. Vejděte, až Marie řekne: „A druhý den ráno přišli oba sem.“"
+    ],
+    [
+     "@in",
+     "J",
+     "Zůstaň u vrat, dokud nepřijde Růžena s praporem. Před radnicí se vezměte za ruce a poslouchejte. Vejděte, až Marie řekne: „A druhý den ráno přišli oba sem.“"
+    ],
+    [
+     "*",
+     "Růžena a Josef vejdou ruku v ruce a nesou prapor."
+    ],
+    [
+     "V",
+     "Co to nesete?"
+    ],
+    [
+     "R",
+     "Žebřík."
+    ],
+    [
+     "J",
+     "Prapor."
+    ],
+    [
+     "R",
+     "Josefe!"
+    ],
+    [
+     "V",
+     "Já vím, že prapor. Od pondělí."
+    ],
+    [
+     "J",
+     "On trochu ohořel."
+    ],
+    [
+     "R",
+     "Teta říká, že na hasičský prapor konečně vypadá opravdově."
+    ],
+    [
+     "M",
+     "A teď všichni ke stolu. Je svíčková."
+    ],
+    [
+     "E",
+     "Pane Hruško, ještě mám pro vás vzkaz. Od slečny Anny. „Málo soli.“"
+    ],
+    [
+     "A",
+     "Tak já jdu. Ještě jednu řadu."
+    ],
+    [
+     "*",
+     "Všichni se chytí za ruce a pokloní se. Potom Vilém ukáže týmům kvíz."
     ]
    ],
    "cas": "",

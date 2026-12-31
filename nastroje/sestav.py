@@ -7,7 +7,7 @@ KODY = 'VMRJHAZBEK'
 # Kdo v bloku mění scénu uprostřed: postava -> [(scéna, od, do)] v minutách od začátku
 VYJIMKY = {
   'J': {9: [('9A',40,43.5),('9B',43.5,45)], 10: [('10B',45,47),('10D',47,50)]},
-  'H': {10: [('10A',45,47),('10E',47,48),('10D',48,50)]},
+  'H': {10: [('10A',45,47),('10D',47,50)]},
   'E': {10: [('10B',45,47),('10C',47,50)]},
 }
 chyby = []
@@ -42,6 +42,7 @@ for c, r in enumerate((KOREN/'scenar/hra.txt').read_text('utf-8').splitlines(), 
     elif r.startswith('? '): s['cas'] = r[2:]
     elif r.startswith('> '):
         k, t = r[2:].split(': ', 1); s['cestou'][k] = t
+    elif r == '@konec': s['radky'].append(['@konec', ''])
     elif r.startswith('@'):
         a, _, pokyn = r[1:].partition('|'); a, k = a.split()
         s['radky'].append(['@'+a, k] + ([pokyn.strip()] if pokyn else []))
@@ -59,6 +60,11 @@ for k, p in postavy.items():
         for i, od, do in kroky:
             if k not in sceny[i]['kdo']: chyby.append(f'{p["jmeno"]} není ve scéně {i}')
             p['trasa'].append([i, od, do])
+for k, p in postavy.items():
+    p['trasa'].append(['11A', 50, 60])
+    if k not in sceny['11A']['kdo']: chyby.append(f'{p["jmeno"]} chybí v závěru')
+for x in sceny.values():
+    if x['blok'] == 10 and x['id'] != '10B' and ['@konec', ''] not in x['radky']: chyby.append(f'{x["id"]}: chybí @konec')
 for b in range(1, 10):
     m = [x['misto'] for x in sceny.values() if x['blok'] == b]
     if len(m) != len(set(m)): chyby.append(f'blok {b}: dvě scény na jednom místě')
