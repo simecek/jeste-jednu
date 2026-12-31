@@ -12,7 +12,7 @@ def tkej(im, jmeno, c=16):
             if (x+y)%2: d.rounded_rectangle([X+1,Y+2,X+c-1,Y+c-3],4,fill=t(1)); d.line([X+3,Y+5,X+c-4,Y+5],fill=t(1.1),width=2); d.line([X+3,Y+c-5,X+c-4,Y+c-5],fill=t(.86),width=2)
             else: d.rounded_rectangle([X+2,Y+1,X+c-3,Y+c-1],4,fill=t(.95)); d.line([X+5,Y+3,X+5,Y+c-4],fill=t(1.06),width=2); d.line([X+c-5,Y+3,X+c-5,Y+c-4],fill=t(.82),width=2)
     o.save(OUT/jmeno, optimize=True)
-# --- ruka se žlutou tužkou, z rukávu visí knoflík
+# --- ruka s pavím perem, z rukávu visí knoflík
 im=Image.new('RGB',(64,48),PL); d=ImageDraw.Draw(im)
 KAB=(44,62,92); SVE=(66,88,124); KUZ=(224,170,132); STI=(196,136,100); ZL=(240,186,30); CER=(178,32,42); BI=(250,248,240)
 d.polygon([(0,14),(20,16),(20,37),(0,40)],fill=KAB); d.line([(0,17),(19,19)],fill=SVE)
@@ -20,8 +20,11 @@ d.rectangle([20,17,25,36],fill=BI); d.line([(20,17),(20,36)],fill=(190,190,190))
 d.polygon([(26,19),(36,17),(43,20),(44,30),(38,35),(26,34)],fill=KUZ)              # hřbet
 for i,(x,y) in enumerate([(50,22),(49,26),(47,30)]): d.line([(40,20+i*4),(x,y)],fill=KUZ,width=3)
 for y in (24,28): d.line([(40,y),(47,y+1)],fill=STI)
-d.line([(58,10),(43,33)],fill=ZL,width=3); d.line([(59,10),(44,33)],fill=(206,150,16))
-d.line([(42,34),(41,36)],fill=(226,196,150),width=3); d.line([(40,37),(40,38)],fill=(40,40,40),width=1); d.line([(58,8),(60,9)],fill=CER,width=3)
+# paví pero: zlatá násadka, brk a oko
+for x,y in [(45,4),(49,1),(54,0),(59,1),(63,5),(63,10),(62,15),(43,9),(44,14)]: d.line([(52,18),(x,y)],fill=(62,124,58),width=2)
+d.ellipse([46,2,61,16],fill=(120,160,60)); d.ellipse([48,4,59,15],fill=(170,108,66)); d.ellipse([50,6,57,14],fill=(30,150,140)); d.ellipse([51,8,56,13],fill=(36,40,130))
+d.line([(52,16),(48,25)],fill=(150,96,52),width=2)
+d.line([(48,25),(41,37)],fill=(224,178,60),width=2); d.line([(49,25),(42,37)],fill=(178,132,30)); d.point([(40,38),(40,39)],fill=(40,40,40))
 d.line([(33,18),(45,17)],fill=KUZ,width=4); d.line([(34,20),(45,19)],fill=STI)         # palec
 d.line([(23,37),(23,41)],fill=(60,60,60)); d.ellipse([20,41,26,46],fill=BI,outline=(90,90,90)); d.point([(22,43),(24,43)],fill=(60,60,60))
 for x in range(64):

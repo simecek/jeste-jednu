@@ -94,7 +94,7 @@ function kartaPostavy(k) {
   return `<h2>${esc(p.jmeno)}</h2><p style="color:var(--tise);margin:0 0 8px">${esc(p.role)}${p.hraje ? ', hraje '+esc(p.hraje) : ''}</p>${p.text.map(t => `<p>${esc(t)}</p>`).join('')}
     <div class="box"><h3>Vezmi si s sebou</h3><p>${esc(p.sebou[0].toUpperCase()+p.sebou.slice(1))}.</p></div>
     <div class="box"><h3>Když nevíš, co říct</h3><p>„${esc(p.ticho)}“</p></div>
-    ${obr ? `<figure><img src="obrazky/${obr}.png" alt="${obr === 'ruka' ? 'Utkaná ruka se žlutou tužkou, z rukávu visí knoflík' : 'Utkaná dívka v ohni za vraty, venku mladík, který se drží mříže'}"><figcaption>Tvůj obrázek. Můžeš ho ukazovat rovnou z telefonu, nebo si ho obkresli na papír.</figcaption></figure>` : ''}`;
+    ${obr ? `<figure><img src="obrazky/${obr}.png" alt="${obr === 'ruka' ? 'Utkaná ruka s pavím perem, z rukávu visí knoflík' : 'Utkaná dívka v ohni za vraty, venku mladík, který se drží mříže'}"><figcaption>Tvůj obrázek. Můžeš ho ukazovat rovnou z telefonu, nebo si ho obkresli na papír.</figcaption></figure>` : ''}`;
 }
 const PRAVIDLA = `<h3>Jak se hraje</h3><ol style="padding-left:22px;margin:0">
   <li>Růžově je tvůj text. Čti ho klidně z telefonu, nikdo se neučí nazpaměť.</li>
@@ -119,7 +119,7 @@ function kresli() {
     const M = ['radnice','hospoda','náměstí','vrata','chodba','strojovna','ředitelna','tkalcovna'];
     app.innerHTML = listaOrg('Kdo je kde') + `<main style="max-width:1100px"><div class="rozpis"><table><tr><th>Blok</th>${M.map(m => `<th>${KDE[m]}</th>`).join('')}</tr>${[...Array(10)].map((_, b) => `<tr><th>${b+1}.</th>${M.map(m => `<td>${Object.values(S).filter(s => s.blok === b+1 && s.misto === m).map(s => `<b>${s.id}</b> ${s.kdo.length > 8 ? 'všichni kromě Anny' : s.kdo.map(krestni).join(', ')}`).join('<br>')}</td>`).join('')}</tr>`).join('')}</table></div></main>`;
   } else if (pohled === 'obrazky') {
-    app.innerHTML = listaOrg('Obrázky') + `<main><p>Klidně je ukazujte z telefonu, nebo si je obkreslete.</p>${[['ruka','Ruka s tužkou. Má ho Anna, předá ho Emanuelovi.'],['vrata','Vrata a oheň. Má ho Vilém v kabátě.'],['stehy','Tři červené stehy, poslední s očkem. Má je Růžena na látce, Zdenka na ústřižku a Albína v knize.']].map(([o, t]) => `<figure><img src="obrazky/${o}.png" alt=""><figcaption>${t}</figcaption></figure>`).join('')}</main>`;
+    app.innerHTML = listaOrg('Obrázky') + `<main><p>Klidně je ukazujte z telefonu, nebo si je obkreslete.</p>${[['ruka','Ruka s pavím perem. Má ho Anna, předá ho Emanuelovi.'],['vrata','Vrata a oheň. Má ho Vilém v kabátě.'],['stehy','Tři červené stehy, poslední s očkem. Má je Růžena na látce, Zdenka na ústřižku a Albína v knize.']].map(([o, t]) => `<figure><img src="obrazky/${o}.png" alt=""><figcaption>${t}</figcaption></figure>`).join('')}</main>`;
   } else {
     if (nazivo() && sleduj) krok = krokTed(kdo);
     const t = P[kdo].trasa, s = S[t[krok][0]];

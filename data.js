@@ -1,6 +1,6 @@
 // Tenhle soubor se vyrábí sám: python3 nastroje/sestav.py
 window.HRA = {
- "verze": "31. 12. 16:26:12",
+ "verze": "31. 12. 16:35:55",
  "postavy": {
   "J": {
    "jmeno": "Josef Berger",
@@ -83,7 +83,7 @@ window.HRA = {
     "Jsi Růžena a tkáš plátno v místní továrně. V práci jsi rychlá, v řeči ještě rychlejší a nápady máš rychlejší než rozum. Zrovna teď po práci tajně tkáš prapor pro hasiče, na továrním stavu a z tovární nitě. Pomáhá ti Josef, strojník z Liberce.",
     "Prapor musí být dneska večer u tvojí tety. Teta velí hasičskému plesu a bojí se jí i hasiči. Ty se bojíš jenom jí a pana ředitele. Když se tě někdo na něco zeptá, odpovíš dřív, než domyslíš co. Josef je fajn. Víc o tom nepřemýšlíš. Skoro."
    ],
-   "sebou": "kousek bílé látky se třemi červenými stehy (třetí má na konci očko), bílé prostěradlo jako prapor a koště. Papírovou lampu dostaneš od Václava",
+   "sebou": "kousek bílé látky se třemi červenými stehy (třetí má na konci očko), bílé prostěradlo jako prapor (stačí ubrus nebo osuška). Koště nech před začátkem na náměstí. Lampu dostaneš od Václava",
    "ticho": "Vy mě sledujete kvůli tetě? Tak dobře.",
    "kratce": "tkadlena",
    "hraje": "Evička",
@@ -275,7 +275,7 @@ window.HRA = {
     "Jsi Václav a továrnu zamykáš už tolik let, že bys trefil i poslepu. Vždycky vezmeš za kliku dvakrát. Co se v noci stane, zapíšeš do knihy i s přesným časem.",
     "Dvakrát bereš za kliku kvůli Anně. To byla tkadlena a ty jsi ji tu jednou omylem zamkl na celou noc. Je to dvacet let, Anna už nežije, ale lidi ti to připomínají pořád. Rád si z lidí děláš legraci, nejvíc když se sám trochu bojíš. A že se bojíš, poznají všichni, protože se bojíš nahlas."
    ],
-   "sebou": "sešit jako knihu obchůzek, tužku, lampu z papíru, klíč (stačí naznačit)",
+   "sebou": "složený papír jako knihu obchůzek, tužku, lampu (baterka nebo papírová, nikdy ne opravdová), klíč (stačí naznačit)",
    "ticho": "Počkejte. Slyšeli jste něco? Ne? Tak dobře.",
    "kratce": "hlídač",
    "hraje": "Pekari",
@@ -477,7 +477,7 @@ window.HRA = {
     "Jsi Albína. Počítat tě naučil tatínek, který v účtárně seděl před tebou. Víš na korunu přesně, kolik továrna má, kolik dluží a kdo si půjčil tužku a nevrátil ji.",
     "Lidé si myslí, že jsi přísná. Občas jim ale něco odpustíš a do knihy to nenapíšeš. Novinářům nevěříš, ředitele máš ráda. Po tatínkovi se ti stýská a často si říkáš, jestli by s tebou byl spokojený."
    ],
-   "sebou": "sešit jako výplatní knihu. Dovnitř nakresli ke jménu Anna Koutná tři červené čárky, poslední s očkem",
+   "sebou": "černý sešit jako výplatní knihu. Dovnitř nakresli ke jménu Anna Koutná tři červené čárky, poslední s očkem",
    "ticho": "Tak si to ještě jednou spočítáme. Kolik vás tu je?",
    "kratce": "účetní",
    "hraje": "Ilča",
@@ -607,10 +607,10 @@ window.HRA = {
    "jmeno": "Karel Vrána",
    "role": "novinář",
    "text": [
-    "Jsi Karel a píšeš do novin v Praze. V jedné ruce máš sešit, v druhé žlutou tužku a ptáš se i na to, na co se ostatní bojí zeptat. Do Lomnice jsi přijel kvůli továrně, která možná krachuje. Teď slyšíš, že v ní navíc straší.",
+    "Jsi Karel a píšeš do novin v Praze. V jedné ruce máš sešit, v druhé paví pero a ptáš se i na to, na co se ostatní bojí zeptat. Do Lomnice jsi přijel kvůli továrně, která možná krachuje. Teď slyšíš, že v ní navíc straší.",
     "Na duchy nevěříš. Věříš tomu, co ti někdo dosvědčí. Chceš mít zprávu první, a tak píšeš rychle. Až potom ti někdy dojde, že jsi psal o skutečných lidech."
    ],
-   "sebou": "sešit, žlutou tužku, druhou tužku do kapsy a knoflík, který umíš upustit",
+   "sebou": "papíry nebo sešit, paví pero (jen předstírej, že píšeš), obyčejnou tužku do kapsy a knoflík, který umíš upustit",
    "ticho": "A co si o tom myslíte vy? Můžu to napsat?",
    "kratce": "novinář",
    "hraje": "Filip",
@@ -2180,7 +2180,7 @@ window.HRA = {
     ],
     [
      "E",
-     "Ruka. Drží žlutou tužku. A tady z rukávu visí knoflík na niti."
+     "Ruka. Drží paví pero. A tady z rukávu visí knoflík na niti."
     ],
     [
      "A",
@@ -2220,7 +2220,7 @@ window.HRA = {
     ],
     [
      "E",
-     "(dětem) Viděli jste dneska někoho se žlutou tužkou?"
+     "(dětem) Viděli jste dneska někoho s pavím perem?"
     ],
     [
      "*",
@@ -2241,7 +2241,7 @@ window.HRA = {
    ],
    "cas": "Emanuel prohlédne dětem rukávy, jestli jim taky nevisí knoflík.",
    "cestou": {
-    "E": "Hledáme pána se žlutou tužkou. A nic mu neříkejte, ať je to spravedlivé.",
+    "E": "Hledáme pána s pavím perem. A nic mu neříkejte, ať je to spravedlivé.",
     "A": "Ten druhý obrázek jsem tkát nechtěla. Ale ruce tkaly samy."
    }
   },
@@ -2257,7 +2257,7 @@ window.HRA = {
    "radky": [
     [
      "*",
-     "Růžena má koště. Když žádné není, nesou jen pomyslné."
+     "Koště leží připravené na náměstí. Růžena ho vezme."
     ],
     [
      "R",
@@ -2378,7 +2378,7 @@ window.HRA = {
    "radky": [
     [
      "*",
-     "Karel píše žlutou tužkou. V druhé ruce schovává knoflík. Emanuel si sedne naproti a dívá se mu na rukáv."
+     "Karel píše pavím perem. V druhé ruce schovává knoflík. Emanuel si sedne naproti a dívá se mu na rukáv."
     ],
     [
      "K",
@@ -2430,7 +2430,15 @@ window.HRA = {
     ],
     [
      "K",
-     "Ruka. Žlutá tužka. Knoflík. To jste nakreslil teď pod stolem."
+     "Ruka. Paví pero. Knoflík. To může být kdokoli."
+    ],
+    [
+     "E",
+     "Kolik lidí v Lomnici píše pavím perem?"
+    ],
+    [
+     "K",
+     "V Praze je to teď moderní. Stejně jste to nakreslil teď pod stolem."
     ],
     [
      "E",
@@ -2477,7 +2485,7 @@ window.HRA = {
      "Můžete. Jen jí neříkejte, ať projde zdí."
     ]
    ],
-   "cas": "Karel chce, aby Emanuel uhodl, co má v kapse. Emanuel hádá: „Druhou tužku?“ Karel ji neochotně vytáhne.",
+   "cas": "Karel chce, aby Emanuel uhodl, co má v kapse. Emanuel hádá: „Obyčejnou tužku?“ Karel ji neochotně vytáhne. „Tím pávem se totiž vůbec nedá psát.“",
    "cestou": {
     "K": "Je to trik. Musí to být trik. Nevíte, jak to udělal?",
     "E": "Tenhle obrázek se splnil. A pan ředitel má ještě jeden."
@@ -3236,7 +3244,7 @@ window.HRA = {
     ],
     [
      "E",
-     "Já mám dneska taky obrázek. (rozloží ho) Ruka, tužka, knoflík. Ukázala mi ho slečna, která to tkala. A před chvílí ten knoflík panu novináři opravdu upadl."
+     "Já mám dneska taky obrázek. (rozloží ho) Ruka, paví pero, knoflík. Ukázala mi ho slečna, která to tkala. A před chvílí ten knoflík panu novináři opravdu upadl."
     ],
     [
      "V",
@@ -4555,7 +4563,7 @@ window.HRA = {
    "radky": [
     [
      "*",
-     "Václav čistí petrolejovou lampu. Je z papíru."
+     "Václav čistí petrolejovou lampu. Stačí baterka nebo papírová, nikdy ne opravdová."
     ],
     [
      "E",
@@ -6293,7 +6301,7 @@ window.HRA = {
     ],
     [
      "*",
-     "Růžena sebou trhne a papírová lampa spadne na prapor. Chvíli ticho. Obě se otočí k dětem."
+     "Růžena sebou trhne a převrhne lampu na prapor. Chvíli ticho. Obě se otočí k dětem."
     ],
     [
      "R",

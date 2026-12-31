@@ -17,7 +17,7 @@ krátce: tkadlena
 hraje: Evička
 Jsi Růžena a tkáš plátno v místní továrně. V práci jsi rychlá, v řeči ještě rychlejší a nápady máš rychlejší než rozum. Zrovna teď po práci tajně tkáš prapor pro hasiče, na továrním stavu a z tovární nitě. Pomáhá ti Josef, strojník z Liberce.
 Prapor musí být dneska večer u tvojí tety. Teta velí hasičskému plesu a bojí se jí i hasiči. Ty se bojíš jenom jí a pana ředitele. Když se tě někdo na něco zeptá, odpovíš dřív, než domyslíš co. Josef je fajn. Víc o tom nepřemýšlíš. Skoro.
-s sebou: kousek bílé látky se třemi červenými stehy (třetí má na konci očko), bílé prostěradlo jako prapor a koště. Papírovou lampu dostaneš od Václava
+s sebou: kousek bílé látky se třemi červenými stehy (třetí má na konci očko), bílé prostěradlo jako prapor (stačí ubrus nebo osuška). Koště nech před začátkem na náměstí. Lampu dostaneš od Václava
 ticho: Vy mě sledujete kvůli tetě? Tak dobře.
 
 [V] Vilém Mastný, ředitel továrny
@@ -41,7 +41,7 @@ krátce: hlídač
 hraje: Pekari
 Jsi Václav a továrnu zamykáš už tolik let, že bys trefil i poslepu. Vždycky vezmeš za kliku dvakrát. Co se v noci stane, zapíšeš do knihy i s přesným časem.
 Dvakrát bereš za kliku kvůli Anně. To byla tkadlena a ty jsi ji tu jednou omylem zamkl na celou noc. Je to dvacet let, Anna už nežije, ale lidi ti to připomínají pořád. Rád si z lidí děláš legraci, nejvíc když se sám trochu bojíš. A že se bojíš, poznají všichni, protože se bojíš nahlas.
-s sebou: sešit jako knihu obchůzek, tužku, lampu z papíru, klíč (stačí naznačit)
+s sebou: složený papír jako knihu obchůzek, tužku, lampu (baterka nebo papírová, nikdy ne opravdová), klíč (stačí naznačit)
 ticho: Počkejte. Slyšeli jste něco? Ne? Tak dobře.
 
 [A] Anna Koutná, tkadlena
@@ -65,7 +65,7 @@ krátce: účetní
 hraje: Ilča
 Jsi Albína. Počítat tě naučil tatínek, který v účtárně seděl před tebou. Víš na korunu přesně, kolik továrna má, kolik dluží a kdo si půjčil tužku a nevrátil ji.
 Lidé si myslí, že jsi přísná. Občas jim ale něco odpustíš a do knihy to nenapíšeš. Novinářům nevěříš, ředitele máš ráda. Po tatínkovi se ti stýská a často si říkáš, jestli by s tebou byl spokojený.
-s sebou: sešit jako výplatní knihu. Dovnitř nakresli ke jménu Anna Koutná tři červené čárky, poslední s očkem
+s sebou: černý sešit jako výplatní knihu. Dovnitř nakresli ke jménu Anna Koutná tři červené čárky, poslední s očkem
 ticho: Tak si to ještě jednou spočítáme. Kolik vás tu je?
 
 [E] Emanuel Kříž, spiritista
@@ -79,7 +79,7 @@ ticho: Tiše. Zdálo se mi, že něco slyším. …Ne, to byl žaludek.
 [K] Karel Vrána, novinář
 krátce: novinář
 hraje: Filip
-Jsi Karel a píšeš do novin v Praze. V jedné ruce máš sešit, v druhé žlutou tužku a ptáš se i na to, na co se ostatní bojí zeptat. Do Lomnice jsi přijel kvůli továrně, která možná krachuje. Teď slyšíš, že v ní navíc straší.
+Jsi Karel a píšeš do novin v Praze. V jedné ruce máš sešit, v druhé paví pero a ptáš se i na to, na co se ostatní bojí zeptat. Do Lomnice jsi přijel kvůli továrně, která možná krachuje. Teď slyšíš, že v ní navíc straší.
 Na duchy nevěříš. Věříš tomu, co ti někdo dosvědčí. Chceš mít zprávu první, a tak píšeš rychle. Až potom ti někdy dojde, že jsi psal o skutečných lidech.
-s sebou: sešit, žlutou tužku, druhou tužku do kapsy a knoflík, který umíš upustit
+s sebou: papíry nebo sešit, paví pero (jen předstírej, že píšeš), obyčejnou tužku do kapsy a knoflík, který umíš upustit
 ticho: A co si o tom myslíte vy? Můžu to napsat?

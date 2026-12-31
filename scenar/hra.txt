@@ -387,7 +387,7 @@ E: Nebo zmizet.
 A: A kdo by vám pak ukázal ten obrázek?
 E: Jaký obrázek?
 * Anna mu ho podá. Emanuel ho rozloží a ukáže dětem.
-E: Ruka. Drží žlutou tužku. A tady z rukávu visí knoflík na niti.
+E: Ruka. Drží paví pero. A tady z rukávu visí knoflík na niti.
 A: Utkala jsem to včera v noci. Ten knoflík dneska upadne.
 E: Jak to víte?
 A: Nevím. Já něco utkám a ono se to pak stane.
@@ -397,17 +397,17 @@ E: A komu ten knoflík upadne?
 A: Zbytek pána se mi tam nevešel.
 E: Nemohla byste utkat ještě kousek nahoru? Aspoň klobouk?
 A: Já si to nevybírám.
-E: (dětem) Viděli jste dneska někoho se žlutou tužkou?
+E: (dětem) Viděli jste dneska někoho s pavím perem?
 * Počkej, co řeknou.
 A: Utkala jsem dva obrázky. Tohle je ten hezčí.
 E: A ten druhý?
 A: Ten má pan ředitel.
 ? Emanuel prohlédne dětem rukávy, jestli jim taky nevisí knoflík.
-> E: Hledáme pána se žlutou tužkou. A nic mu neříkejte, ať je to spravedlivé.
+> E: Hledáme pána s pavím perem. A nic mu neříkejte, ať je to spravedlivé.
 > A: Ten druhý obrázek jsem tkát nechtěla. Ale ruce tkaly samy.
 
 ## 4A | náměstí | To je žebřík | R,J
-* Růžena má koště. Když žádné není, nesou jen pomyslné.
+* Koště leží připravené na náměstí. Růžena ho vezme.
 R: Drž to. Představ si, že je to ten prapor.
 J: Je to koště.
 R: Prapor má s žerdí dva metry. Musíme vymyslet, jak ho odneseme přes náměstí, aby si nikdo ničeho nevšiml.
@@ -438,7 +438,7 @@ R: Vidíš, jak ti to jde.
 > R: Pět kroků. K tetě je jich asi dvě stě.
 
 ## 4B | hospoda | Ještě ho tam máte | K,E
-* Karel píše žlutou tužkou. V druhé ruce schovává knoflík. Emanuel si sedne naproti a dívá se mu na rukáv.
+* Karel píše pavím perem. V druhé ruce schovává knoflík. Emanuel si sedne naproti a dívá se mu na rukáv.
 K: Hledáte něco?
 E: Ne, ne. Pište.
 * Karel píše. Emanuel se nakloní blíž.
@@ -451,7 +451,9 @@ K: Žena mi ho ráno přišívala. Drží jako…
 E: Já to věděl!
 K: Že mám špatnou nit?
 * Emanuel rozloží obrázek.
-K: Ruka. Žlutá tužka. Knoflík. To jste nakreslil teď pod stolem.
+K: Ruka. Paví pero. Knoflík. To může být kdokoli.
+E: Kolik lidí v Lomnici píše pavím perem?
+K: V Praze je to teď moderní. Stejně jste to nakreslil teď pod stolem.
 E: To není kreslené. To je utkané! Od včerejška! Tady ti lidé to viděli dřív než vy.
 K: (dětem) Je to pravda? Viděl to někdo z vás předtím?
 * Počkejte, co děti řeknou.
@@ -463,7 +465,7 @@ K: A co bude dál? Upadne mi celý rukáv?
 E: To nevím. U knoflíku ten obrázek končí.
 K: Můžu s ní mluvit?
 E: Můžete. Jen jí neříkejte, ať projde zdí.
-? Karel chce, aby Emanuel uhodl, co má v kapse. Emanuel hádá: „Druhou tužku?“ Karel ji neochotně vytáhne.
+? Karel chce, aby Emanuel uhodl, co má v kapse. Emanuel hádá: „Obyčejnou tužku?“ Karel ji neochotně vytáhne. „Tím pávem se totiž vůbec nedá psát.“
 > K: Je to trik. Musí to být trik. Nevíte, jak to udělal?
 > E: Tenhle obrázek se splnil. A pan ředitel má ještě jeden.
 
@@ -657,7 +659,7 @@ V: To je dobře. Já totiž nic nemám.
 * Vilém rozloží obrázek.
 E: To jsou vrata. A za nimi… to je oheň?
 V: A v něm Růžena. Znám ji od malička. Nosila nám mléko.
-E: Já mám dneska taky obrázek. (rozloží ho) Ruka, tužka, knoflík. Ukázala mi ho slečna, která to tkala. A před chvílí ten knoflík panu novináři opravdu upadl.
+E: Já mám dneska taky obrázek. (rozloží ho) Ruka, paví pero, knoflík. Ukázala mi ho slečna, která to tkala. A před chvílí ten knoflík panu novináři opravdu upadl.
 V: Takže se to splní?
 E: Ten můj ano.
 V: Já jsem doufal, že mi řeknete, že je to nesmysl.
@@ -995,7 +997,7 @@ V: To jsem rád. Jdu za hlídačem.
 > Z: Takže pachatel je jiskra. Tu jsem v seznamu vůbec neměla.
 
 ## 7D | strojovna | Petrolejka | H,E
-* Václav čistí petrolejovou lampu. Je z papíru.
+* Václav čistí petrolejovou lampu. Stačí baterka nebo papírová, nikdy ne opravdová.
 E: Pane Hruško, co to máte?
 H: Petrolejku. V pět vypnou proud a bude tu tma jako v pytli.
 E: A vy tu pak chodíte sám?
@@ -1436,7 +1438,7 @@ A: Takhle. Přesně takhle stojíš na tom obrázku.
 R: Na jakém obrázku?
 * Anna strachy začne ťukat. Ťuk, ťuk, šššš.
 R: To je stav! Ale vždyť nejde proud!
-* Růžena sebou trhne a papírová lampa spadne na prapor. Chvíli ticho. Obě se otočí k dětem.
+* Růžena sebou trhne a převrhne lampu na prapor. Chvíli ticho. Obě se otočí k dětem.
 R: Lekla jsem se. Shodila jsem loktem lampu. Rovnou na prapor pro hasiče.
 A: Já ji vzala za ruku. Tentokrát mě cítila.
 
