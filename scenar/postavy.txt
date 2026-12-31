@@ -54,7 +54,7 @@ ticho: Já mám času dost. Povídejte vy.
 
 [Z] Zdenka Šímová, tajemnice
 krátce: tajemnice
-hraje: Lenka Koh.
+hraje: Lenka K.
 Jsi Zdenka a u pana ředitele pracuješ teprve druhý týden. Chceš všechno udělat správně, takže to občas popleteš. Po večerech čteš detektivky a doufáš, že se i v Lomnici jednou něco stane. Dneska se konečně něco děje!
 Vedeš si seznam podezřelých a máš na něm všechny kromě sebe. Mluvíš rychle a nadšeně. Tajemství udržet neumíš: nejdřív ho řekneš a teprve pak se lekneš. Kdo je pachatel, nevíš. Dokonce ani nevíš, co se stalo.
 s sebou: tužku, pár papírů, seznam se sloupci „Má hotovo“ a „Odešla“, malý ústřižek látky se třemi červenými stehy
@@ -62,7 +62,7 @@ ticho: Kde jste byli včera ve čtvrt na osm? Jen se ptám.
 
 [B] Albína Burešová, účetní
 krátce: účetní
-hraje: Lenka K.
+hraje: Ilča
 Jsi Albína. Počítat tě naučil tatínek, který v účtárně seděl před tebou. Víš na korunu přesně, kolik továrna má, kolik dluží a kdo si půjčil tužku a nevrátil ji.
 Lidé si myslí, že jsi přísná. Občas jim ale něco odpustíš a do knihy to nenapíšeš. Novinářům nevěříš, ředitele máš ráda. Po tatínkovi se ti stýská a často si říkáš, jestli by s tebou byl spokojený.
 s sebou: sešit jako výplatní knihu. Dovnitř nakresli ke jménu Anna Koutná tři červené čárky, poslední s očkem

@@ -32,7 +32,21 @@ const minuta = () => start == null ? null : (Date.now() - start)/60000*rychlost/
 const nazivo = () => { const m = minuta(); return m != null && m < 55; };
 const mmss = min => { const s = Math.max(0, Math.ceil(min*60*blokMin/5 - 1e-6)); return Math.floor(s/60)+':'+String(s%60).padStart(2,'0'); };
 const hod = t => new Date(t).toLocaleTimeString('cs', {hour:'numeric', minute:'2-digit'});
+// Když je na webu novější verze, telefon si ji před začátkem hry sám načte
+let overeno = null; // true = máme nejnovější, false = na webu je novější, null = nejde ověřit
+async function novaVerze() {
+  try {
+    const { verze } = await (await fetch('verze.json?t='+Date.now(), {cache:'no-store'})).json(), m = minuta();
+    overeno = verze === HRA.verze; tik();
+    if (overeno || (m != null && m > -1 && m < 55) || $('#nastaveni').open) return;
+    if (Date.now() - (nacti('obnova') || 0) < 45000) return;
+    uloz('obnova', Date.now()); location.reload();
+  } catch { overeno = null; tik(); }
+}
+const doZacatku = min => { const s = Math.max(0, Math.ceil(min*60*blokMin/5 - 1e-6)), d = n => String(n).padStart(2, '0'); return s >= 3600 ? Math.floor(s/3600)+':'+d(Math.floor(s/60)%60)+':'+d(s%60) : Math.floor(s/60)+':'+d(s%60); };
+const odpocet = m => `<div class="odpocet"><p>Začínáme v ${hod(start)}</p><strong>${doZacatku(-m)}</strong><p>${overeno ? '✓ Máš nejnovější verzi ('+HRA.verze.slice(0, -3)+')' : overeno === false ? 'Načítám novější verzi, chvilku vydrž…' : 'Nejde ověřit verze, zkontroluj internet'}</p></div>`;
 async function nactiWeb() {
+  novaVerze();
   if (nacti('start') && !nazivo() && start) { prepocti(); if (start) kresli(); }
   try {
     const j = await (await fetch('start.json?t='+Date.now(), {cache:'no-store'})).json();
@@ -95,9 +109,9 @@ function kresli() {
   document.body.classList.remove('spech'); $('#presun').hidden = true; tik.presun = '';
   if (pohled === 'uvod') {
     app.innerHTML = `<div class="uvod"><div><div><h1>Ještě jednu řadu</h1><p>Lomnice, prosinec 1936</p></div><img src="obrazky/stehy.png" alt="Tři červené stehy"></div></div>
-      <main><div class="stav" id="stav"></div><h2>Kdo jsi?</h2><div class="vyber">${PORADI.map(k => `<button data-kdo="${k}"><b>${krestni(k)}</b><span>${esc(P[k].kratce)}${P[k].hraje ? `<br>hraje ${esc(P[k].hraje)}` : ''}</span></button>`).join('')}</div>
+      <main><div id="odpocet"></div><div class="stav" id="stav"></div><h2>Kdo jsi?</h2><div class="vyber">${PORADI.map(k => `<button data-kdo="${k}"><b>${krestni(k)}</b><span>${esc(P[k].kratce)}${P[k].hraje ? `<br>hraje ${esc(P[k].hraje)}` : ''}</span></button>`).join('')}</div>
       <h2>Pro organizátora</h2><div class="rada"><button data-jdi="hra">Celá hra</button><button data-jdi="rozpis">Kdo je kde</button><button data-jdi="obrazky">Obrázky</button><button data-nast>Začátek hry</button></div>
-      <p style="color:var(--tise)">Pozor, prozrazuje konec.</p></main>`;
+      <p style="color:var(--tise)">Pozor, prozrazuje konec.<br>Verze ${HRA.verze.slice(0, -3)}</p></main>`;
   } else if (pohled === 'hra') {
     app.innerHTML = listaOrg('Celá hra') + `<main>${Object.values(S).map(s => `<section class="scena" id="s${s.id}"><h2>${esc(s.nazev)}</h2><p class="s">${s.id} · ${KDE[s.misto]} · ${s.kdo.map(plne).join('; ')}</p>${text(s)}
       ${s.cas ? `<div class="box"><h3>Zbývá čas?</h3><p>${esc(s.cas)}</p></div>` : ''}${Object.keys(s.cestou).length ? `<div class="box cesta"><h3>Cestou</h3>${Object.entries(s.cestou).map(([k, t]) => `<p><b>${plne(k)}:</b> ${esc(t)}</p>`).join('')}</div>` : ''}</section>`).join('')}</main>`;
@@ -110,7 +124,7 @@ function kresli() {
     if (nazivo() && sleduj) krok = krokTed(kdo);
     const t = P[kdo].trasa, s = S[t[krok][0]];
     app.innerHTML = `<div class="lista"><div><button data-jdi="uvod" aria-label="Zpět na výběr postav">‹</button><div class="kde">${krestni(kdo)}<b>${KDE[s.misto]}</b></div><div class="cas" id="cas"></div><button data-nast aria-label="Nastavení">⋯</button></div><div class="pruh"><i id="pruh"></i></div></div>
-      <main><div class="kroky">${t.map(([id], i) => `<button data-krok="${i}" class="${i === krok ? 'on' : ''}" aria-label="Scéna ${id}">${id}</button>`).join('')}</div>
+      <main><div id="odpocet"></div><div class="kroky">${t.map(([id], i) => `<button data-krok="${i}" class="${i === krok ? 'on' : ''}" aria-label="Scéna ${id}">${id}</button>`).join('')}</div>
       ${krok === 0 ? `<details class="box" ${nazivo() && minuta() > 0 ? '' : 'open'}><summary style="cursor:pointer"><b>Kdo jsi a jak se hraje</b></summary>${kartaPostavy(kdo)}${PRAVIDLA}<p><a href="pdf/${slug(kdo)}.pdf">Stáhni si záložní PDF</a>, kdyby aplikace nefungovala.</p></details>` : ''}
       ${scena(kdo, krok)}</main><button class="hl zpet" id="zpet" data-ted hidden>Zpět na scénu, která běží</button>`;
     const on = $('.kroky .on'); if (on) on.parentNode.scrollLeft = on.offsetLeft - 120;
@@ -121,9 +135,10 @@ const listaOrg = t => `<div class="lista"><div><button data-jdi="uvod" aria-labe
 
 /* ---------- každou chvíli ---------- */
 function tik() {
-  const m = minuta(), st = $('#stav');
+  const m = minuta(), st = $('#stav'), od = $('#odpocet');
+  if (od) od.innerHTML = m != null && m < 0 ? odpocet(m) : '';
   if (st) st.innerHTML = m == null || m >= 55 ? 'Nehraje se naostro. Vyber si postavu a v klidu si projdi svoje scény.'
-    : m < 0 ? `Začínáme v <b>${hod(start)}</b>, za <b>${mmss(-m)}</b>. Vyber si postavu.` : `<b>Hraje se.</b> Běží ${Math.min(10, Math.floor(m/5)+1)}. blok. Vyber si postavu a aplikace tě pustí rovnou do scény.`;
+    : m < 0 ? 'Vyber si postavu a nech aplikaci otevřenou. V čas začátku se rozběhne sama.' : `<b>Hraje se.</b> Běží ${Math.min(10, Math.floor(m/5)+1)}. blok. Vyber si postavu a aplikace tě pustí rovnou do scény.`;
   if (pohled !== 'postava') return;
   const cas = $('#cas'), pr = $('#pruh'), t = P[kdo].trasa, box = $('#presun');
   if (!nazivo()) { cas.innerHTML = ''; pr.style.width = 0; box.hidden = true; $('#zpet').hidden = true; document.body.classList.remove('spech'); return; }
@@ -133,7 +148,7 @@ function tik() {
   $('#zpet').hidden = sleduj;
   document.querySelectorAll('.kroky button').forEach((b, i) => b.classList.toggle('ted', i === ted));
   const [id, a, b] = t[ted], dalsi = t[ted+1], zb = b - m, tady = S[id].misto, konec = m >= 50;
-  if (m < 0) { cas.innerHTML = `<small>začátek za</small>${mmss(-m)}`; pr.style.width = 0; }
+  if (m < 0) { cas.innerHTML = `<small>začátek za</small>${doZacatku(-m)}`; pr.style.width = 0; }
   else if (konec) { cas.innerHTML = '<small>konec</small>0:00'; pr.style.width = '100%'; }
   else { cas.innerHTML = `<small>zbývá</small>${mmss(zb)}`; pr.style.width = Math.min(100, (m-a)/(b-a)*100)+'%'; }
   const kratka = b - a < 3, minHry = (kratka ? .5 : 1)*5/blokMin, spech = m >= 0 && zb <= minHry;

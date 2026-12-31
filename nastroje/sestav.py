@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Z textů ve složce scenar/ vyrobí data.js pro aplikaci a zkontroluje, že sedí."""
-import json, re, sys, pathlib
+import json, re, sys, pathlib, datetime, zoneinfo
 KOREN = pathlib.Path(__file__).resolve().parent.parent
 MISTA = ['radnice','hospoda','náměstí','vrata','chodba','strojovna','ředitelna','tkalcovna']
 KODY = 'VMRJHAZBEK'
@@ -69,9 +69,11 @@ for x in sceny.values():
 
 if chyby:
     print('CHYBY:'); [print(' -', x) for x in chyby]; sys.exit(1)
-data = dict(postavy=postavy, sceny=sceny)
+verze = datetime.datetime.now(zoneinfo.ZoneInfo('Europe/Prague')).strftime('%-d. %-m. %H:%M:%S')
+data = dict(verze=verze, postavy=postavy, sceny=sceny)
+(KOREN/'verze.json').write_text(json.dumps(dict(verze=verze)), 'utf-8')
 (KOREN/'data.js').write_text('// Tenhle soubor se vyrábí sám: python3 nastroje/sestav.py\nwindow.HRA = '
     + json.dumps(data, ensure_ascii=False, indent=1) + ';\n', 'utf-8')
-print('V pořádku.', len(sceny), 'scén')
+print('V pořádku.', len(sceny), 'scén, verze', verze)
 for x in sceny.values() if '--slova' in sys.argv else []:
     print(x['id'], x['misto'], sum(len(re.sub(r'\([^)]*\)', '', t).split()) for a, t, *_ in x['radky'] if a in KODY), 'slov', end=' · ')

@@ -1,5 +1,6 @@
 // Tenhle soubor se vyrábí sám: python3 nastroje/sestav.py
 window.HRA = {
+ "verze": "31. 12. 16:26:12",
  "postavy": {
   "J": {
    "jmeno": "Josef Berger",
@@ -415,7 +416,7 @@ window.HRA = {
    "sebou": "tužku, pár papírů, seznam se sloupci „Má hotovo“ a „Odešla“, malý ústřižek látky se třemi červenými stehy",
    "ticho": "Kde jste byli včera ve čtvrt na osm? Jen se ptám.",
    "kratce": "tajemnice",
-   "hraje": "Lenka Koh.",
+   "hraje": "Lenka K.",
    "trasa": [
     [
      "1A",
@@ -479,7 +480,7 @@ window.HRA = {
    "sebou": "sešit jako výplatní knihu. Dovnitř nakresli ke jménu Anna Koutná tři červené čárky, poslední s očkem",
    "ticho": "Tak si to ještě jednou spočítáme. Kolik vás tu je?",
    "kratce": "účetní",
-   "hraje": "Lenka K.",
+   "hraje": "Ilča",
    "trasa": [
     [
      "1A",
