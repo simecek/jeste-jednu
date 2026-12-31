@@ -4,6 +4,8 @@ const $ = s => document.querySelector(s), app = $('#app');
 const esc = t => t.replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
 const bezHacku = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 const krestni = k => P[k].jmeno.split(' ')[0], slug = k => bezHacku(krestni(k));
+// „Václav, hlídač (Pekari)“
+const plne = k => esc(`${krestni(k)}, ${P[k].kratce}${P[k].hraje ? ` (${P[k].hraje})` : ''}`);
 const uloz = (k, v) => { try { v == null ? localStorage.removeItem('rada.'+k) : localStorage.setItem('rada.'+k, JSON.stringify(v)); } catch {} };
 const nacti = k => { try { return JSON.parse(localStorage.getItem('rada.'+k)); } catch { return null; } };
 
@@ -47,13 +49,13 @@ function radek(t) { return esc(t).replace(/\(([^)]*)\)/g, '<i>($1)</i>'); }
 function text(s, ja) {
   let od = 0, konec = s.radky.length;
   s.radky.forEach(([a, k], i) => { if (k === ja && a === '@in') od = i; if (k === ja && a === '@out') konec = i; });
-  const narazka = i => { const p = s.radky.slice(0, i).reverse().find(([a]) => a.length === 1 && a !== '*'); return p ? `Počkej, až ${krestni(p[0])} řekne: „${esc(p[1].replace(/\([^)]*\)\s*/g, ''))}“` : ''; };
+  const narazka = i => { const p = s.radky.slice(0, i).reverse().find(([a]) => a.length === 1 && a !== '*'); return p ? `Počkej, až ${plne(p[0])} řekne: „${esc(p[1].replace(/\([^)]*\)\s*/g, ''))}“` : ''; };
   const h = (r, i) => {
     const [a, t] = r;
     if (a === '*') return `<p class="pozn">${esc(t)}</p>`;
-    if (a === '@in') return t === ja ? `<div class="vstup">Teď přicházíš ty. ${r[2] ? esc(r[2]) : narazka(i)}</div>` : `<p class="pozn">→ Přichází ${krestni(t)}.</p>`;
-    if (a === '@out') return t === ja ? '' : `<p class="pozn">← ${krestni(t)} odchází.</p>`;
-    return `<p class="r ${a === ja ? 'ja' : ''}"><b>${krestni(a)}</b>${radek(t)}</p>`;
+    if (a === '@in') return t === ja ? `<div class="vstup">Teď přicházíš ty. ${r[2] ? esc(r[2]) : narazka(i)}</div>` : `<p class="pozn">→ Přichází ${plne(t)}</p>`;
+    if (a === '@out') return t === ja ? '' : `<p class="pozn">← Odchází ${plne(t)}</p>`;
+    return `<p class="r ${a === ja ? 'ja' : ''}"><b>${plne(a)}</b>${radek(t)}</p>`;
   };
   const cast = (a, b) => s.radky.slice(a, b).map((r, i) => h(r, a+i)).join('');
   if (!ja) return cast(0, s.radky.length);
@@ -62,7 +64,7 @@ function text(s, ja) {
 }
 function scena(k, i, tisk) {
   const t = P[k].trasa, [id, od, doo] = t[i], s = S[id], d = t[i+1], dal = d && S[d[0]];
-  const spolu = s.kdo.filter(x => x !== k).map(krestni).join(', ');
+  const spolu = s.kdo.filter(x => x !== k).map(plne).join('; ');
   const posl = !d, stejne = dal && dal.misto === s.misto;
   return `<section class="scena"><h2>${esc(s.nazev)}</h2><p class="s">${id} · ${KDE[s.misto]} · ${spolu ? 'spolu: '+spolu : 'jsi tu s dětmi'}</p>
     ${mapa(s.misto)}
@@ -70,12 +72,12 @@ function scena(k, i, tisk) {
     ${s.cas ? `<div class="box"><h3>Zbývá čas?</h3><p>${esc(s.cas)}</p></div>` : ''}
     ${s.cestou[k] ? `<div class="box cesta"><h3>${stejne ? 'Pak řekni dětem' : 'Cestou řekni dětem'}</h3><p>${esc(s.cestou[k])}</p></div>` : ''}
     <div class="dal"><h3>${posl ? 'Konec hry' : stejne ? 'Zůstaň tady' : 'Potom jdi '+NAZVY[dal.misto]}</h3>
-    <p>${posl ? 'Vystup z role a doveď děti na radnici, kde se sejdou týmy.' : (stejne ? '' : pres(s.misto, dal.misto).map(m => KDE[m]).join(' → ')+'<br>')+`Další scéna: „${esc(dal.nazev)}“. ${dal.kdo.length > 1 ? 'Hrají v ní '+dal.kdo.map(krestni).join(', ')+'.' : 'Budeš tu s dětmi.'}`}</p>
+    <p>${posl ? 'Vystup z role a doveď děti na radnici, kde se sejdou týmy.' : (stejne ? '' : pres(s.misto, dal.misto).map(m => KDE[m]).join(' → ')+'<br>')+`Další scéna: „${esc(dal.nazev)}“. ${dal.kdo.length > 1 ? 'Hrají v ní '+dal.kdo.map(plne).join('; ')+'.' : 'Budeš tu s dětmi.'}`}</p>
     ${posl || tisk ? '' : `<button class="hl" data-krok="${i+1}">Další scéna</button>`}</div></section>`;
 }
 function kartaPostavy(k) {
   const p = P[k], obr = k === 'A' ? 'ruka' : k === 'V' ? 'vrata' : '';
-  return `<h2>${esc(p.jmeno)}</h2><p style="color:var(--tise);margin:0 0 8px">${esc(p.role)}</p>${p.text.map(t => `<p>${esc(t)}</p>`).join('')}
+  return `<h2>${esc(p.jmeno)}</h2><p style="color:var(--tise);margin:0 0 8px">${esc(p.role)}${p.hraje ? ', hraje '+esc(p.hraje) : ''}</p>${p.text.map(t => `<p>${esc(t)}</p>`).join('')}
     <div class="box"><h3>Vezmi si s sebou</h3><p>${esc(p.sebou[0].toUpperCase()+p.sebou.slice(1))}.</p></div>
     <div class="box"><h3>Když nevíš, co říct</h3><p>„${esc(p.ticho)}“</p></div>
     ${obr ? `<figure><img src="obrazky/${obr}.png" alt="${obr === 'ruka' ? 'Utkaná ruka se žlutou tužkou, z rukávu visí knoflík' : 'Utkaná dívka v ohni za vraty, venku mladík, který se drží mříže'}"><figcaption>Tvůj obrázek. Můžeš ho ukazovat rovnou z telefonu, nebo si ho obkresli na papír.</figcaption></figure>` : ''}`;
@@ -93,12 +95,12 @@ function kresli() {
   document.body.classList.remove('spech'); $('#presun').hidden = true; tik.presun = '';
   if (pohled === 'uvod') {
     app.innerHTML = `<div class="uvod"><div><div><h1>Ještě jednu řadu</h1><p>Lomnice, prosinec 1936</p></div><img src="obrazky/stehy.png" alt="Tři červené stehy"></div></div>
-      <main><div class="stav" id="stav"></div><h2>Kdo jsi?</h2><div class="vyber">${PORADI.map(k => `<button data-kdo="${k}"><b>${krestni(k)}</b><span>${esc(P[k].role)}</span></button>`).join('')}</div>
+      <main><div class="stav" id="stav"></div><h2>Kdo jsi?</h2><div class="vyber">${PORADI.map(k => `<button data-kdo="${k}"><b>${krestni(k)}</b><span>${esc(P[k].kratce)}${P[k].hraje ? `<br>hraje ${esc(P[k].hraje)}` : ''}</span></button>`).join('')}</div>
       <h2>Pro organizátora</h2><div class="rada"><button data-jdi="hra">Celá hra</button><button data-jdi="rozpis">Kdo je kde</button><button data-jdi="obrazky">Obrázky</button><button data-nast>Začátek hry</button></div>
       <p style="color:var(--tise)">Pozor, prozrazuje konec.</p></main>`;
   } else if (pohled === 'hra') {
-    app.innerHTML = listaOrg('Celá hra') + `<main>${Object.values(S).map(s => `<section class="scena" id="s${s.id}"><h2>${esc(s.nazev)}</h2><p class="s">${s.id} · ${KDE[s.misto]} · ${s.kdo.map(krestni).join(', ')}</p>${text(s)}
-      ${s.cas ? `<div class="box"><h3>Zbývá čas?</h3><p>${esc(s.cas)}</p></div>` : ''}${Object.keys(s.cestou).length ? `<div class="box cesta"><h3>Cestou</h3>${Object.entries(s.cestou).map(([k, t]) => `<p><b>${krestni(k)}:</b> ${esc(t)}</p>`).join('')}</div>` : ''}</section>`).join('')}</main>`;
+    app.innerHTML = listaOrg('Celá hra') + `<main>${Object.values(S).map(s => `<section class="scena" id="s${s.id}"><h2>${esc(s.nazev)}</h2><p class="s">${s.id} · ${KDE[s.misto]} · ${s.kdo.map(plne).join('; ')}</p>${text(s)}
+      ${s.cas ? `<div class="box"><h3>Zbývá čas?</h3><p>${esc(s.cas)}</p></div>` : ''}${Object.keys(s.cestou).length ? `<div class="box cesta"><h3>Cestou</h3>${Object.entries(s.cestou).map(([k, t]) => `<p><b>${plne(k)}:</b> ${esc(t)}</p>`).join('')}</div>` : ''}</section>`).join('')}</main>`;
   } else if (pohled === 'rozpis') {
     const M = ['radnice','hospoda','náměstí','vrata','chodba','strojovna','ředitelna','tkalcovna'];
     app.innerHTML = listaOrg('Kdo je kde') + `<main style="max-width:1100px"><div class="rozpis"><table><tr><th>Blok</th>${M.map(m => `<th>${KDE[m]}</th>`).join('')}</tr>${[...Array(10)].map((_, b) => `<tr><th>${b+1}.</th>${M.map(m => `<td>${Object.values(S).filter(s => s.blok === b+1 && s.misto === m).map(s => `<b>${s.id}</b> ${s.kdo.length > 8 ? 'všichni kromě Anny' : s.kdo.map(krestni).join(', ')}`).join('<br>')}</td>`).join('')}</tr>`).join('')}</table></div></main>`;

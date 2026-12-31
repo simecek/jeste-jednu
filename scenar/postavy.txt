@@ -1,63 +1,84 @@
 # Postavy
 #   [písmeno] Celé jméno, povolání      text „Kdo jsi“ po odstavcích
+#   krátce: jak se píše v textu          hraje: kdo ji hraje (může být prázdné)
 #   s sebou: co si vzít                 ticho: věta, když nevíš, co říct
 # Po úpravě spusť: python3 nastroje/sestav.py
 
 [J] Josef Berger, strojník
+krátce: strojník
+hraje: Šaman
 Jsi Josef, strojník z Liberce. Doma mu říkáte Reichenberg. Česky umíš docela obstojně, jen ti sem tam ujede koncovka. Do tkalcovny v Lomnici tě pozvali, abys dal do pořádku stavy. Stavy už jsou v pořádku, ale ty jsi pořád tady.
 Tkadlena Růžena totiž řekla, že potřebuje strojníka. Tak s ní po práci tajně tkáš prapor pro hasiče. Neumíš lhát a máš přísný obličej, takže si všichni myslí, že se zlobíš. Růžena se ti líbí. Neřekl jsi jí to, ale spravil jsi jí třikrát stav, který byl v pořádku.
 s sebou: cedule NEZAPÍNAT na papíře
 ticho: Já hledám kladivo. Neviděli jste ho?
 
 [R] Růžena Vítová, tkadlena
+krátce: tkadlena
+hraje:
 Jsi Růžena a tkáš plátno v místní továrně. V práci jsi rychlá, v řeči ještě rychlejší a nápady máš rychlejší než rozum. Zrovna teď po práci tajně tkáš prapor pro hasiče, na továrním stavu a z tovární nitě. Pomáhá ti Josef, strojník z Liberce.
 Prapor musí být dneska večer u tvojí tety. Teta velí hasičskému plesu a bojí se jí i hasiči. Ty se bojíš jenom jí a pana ředitele. Když se tě někdo na něco zeptá, odpovíš dřív, než domyslíš co. Josef je fajn. Víc o tom nepřemýšlíš. Skoro.
 s sebou: kousek bílé látky se třemi červenými stehy (třetí má na konci očko), bílé prostěradlo jako prapor a koště. Papírovou lampu dostaneš od Václava
 ticho: Vy mě sledujete kvůli tetě? Tak dobře.
 
 [V] Vilém Mastný, ředitel továrny
+krátce: továrník
+hraje: Petr Š.
 Jsi Vilém a patří ti tkalcovna, ve které pracuje osmdesát lidí. Továrna má dluhy a ve městě se povídá, že ji zavřeš. Ty sám nevíš.
 Nejsi přísný ani nafoukaný. Jen málo spíš a špatně se ti mluví o tom, co tě trápí. Ostatním řekneš, že je všechno zařízené, a pak v noci chodíš po kuchyni. Tvoje žena Marie to na tobě pozná hned. Dnes máš starost, o které jsi jí ještě neřekl.
 s sebou: projev složený na čtvrtky, obrázek vrat (najdeš ho tady v aplikaci, stačí ho obkreslit na papír), kabát s kapsou
 ticho: Dneska je všechno v pořádku. Opravdu všechno.
 
 [M] Marie Mastná, ředitelova žena
+krátce: továrníkova žena
+hraje: Marie
 Jsi Marie, žena ředitele továrny. Tvůj muž má továrnu a ty máš na starosti všechno ostatní: Lomnici, večeři a jeho. Kdo má hlad, dostane polévku. Kdo něco tají, dostane polévku a pár otázek.
 Dnes jsi zjistila, že tvůj muž poslal telegram, ve kterém stojí „Ženě nic neříkejte“. To neměl dělat. Pustíš se do pátrání, vyslechneš každého, koho potkáš, a u toho stihneš uvařit svíčkovou. Lidem skáčeš do řeči, protože už víš, co chtějí říct. Většinou máš pravdu.
 s sebou: nic. Ústřižek se třemi červenými stehy dostaneš od Zdenky
 ticho: A co vy, jedli jste vůbec něco?
 
 [H] Václav Hruška, noční hlídač
+krátce: hlídač
+hraje: Pekari
 Jsi Václav a továrnu zamykáš už tolik let, že bys trefil i poslepu. Vždycky vezmeš za kliku dvakrát. Co se v noci stane, zapíšeš do knihy i s přesným časem.
 Dvakrát bereš za kliku kvůli Anně. To byla tkadlena a ty jsi ji tu jednou omylem zamkl na celou noc. Je to dvacet let, Anna už nežije, ale lidi ti to připomínají pořád. Rád si z lidí děláš legraci, nejvíc když se sám trochu bojíš. A že se bojíš, poznají všichni, protože se bojíš nahlas.
 s sebou: sešit jako knihu obchůzek, tužku, lampu z papíru, klíč (stačí naznačit)
 ticho: Počkejte. Slyšeli jste něco? Ne? Tak dobře.
 
 [A] Anna Koutná, tkadlena
+krátce: duch
+hraje: Anna
 Jsi Anna a už dvacet let jsi mrtvá. V neděli jsi měla pohřeb a v pondělí jsi šla do práce jako obvykle. Od té doby sedíš v dílně u svého stavu a tkáš.
 Nestrašíš a nenaříkáš, na to nemáš povahu. Mluvíš klidně a k věci, i když ostatní omdlévají. Někdo tě vidí a někdo ne. Na hlídače Václava máš spadeno: jednou tě tu zamkl a dodnes ti dluží snídani. Vlastně se těšíš, až ho zase uvidíš.
 s sebou: složený obrázek ruky (najdeš ho tady v aplikaci), starý kapesník. Stav je obyčejný stůl
 ticho: Já mám času dost. Povídejte vy.
 
 [Z] Zdenka Šímová, tajemnice
+krátce: tajemnice
+hraje: Lenka K.
 Jsi Zdenka a u pana ředitele pracuješ teprve druhý týden. Chceš všechno udělat správně, takže to občas popleteš. Po večerech čteš detektivky a doufáš, že se i v Lomnici jednou něco stane. Dneska se konečně něco děje!
 Vedeš si seznam podezřelých a máš na něm všechny kromě sebe. Mluvíš rychle a nadšeně. Tajemství udržet neumíš: nejdřív ho řekneš a teprve pak se lekneš. Kdo je pachatel, nevíš. Dokonce ani nevíš, co se stalo.
 s sebou: tužku, pár papírů, seznam se sloupci „Má hotovo“ a „Odešla“, malý ústřižek látky se třemi červenými stehy
 ticho: Kde jste byli včera ve čtvrt na osm? Jen se ptám.
 
 [B] Albína Burešová, účetní
+krátce: účetní
+hraje:
 Jsi Albína. Počítat tě naučil tatínek, který v účtárně seděl před tebou. Víš na korunu přesně, kolik továrna má, kolik dluží a kdo si půjčil tužku a nevrátil ji.
 Lidé si myslí, že jsi přísná. Občas jim ale něco odpustíš a do knihy to nenapíšeš. Novinářům nevěříš, ředitele máš ráda. Po tatínkovi se ti stýská a často si říkáš, jestli by s tebou byl spokojený.
 s sebou: sešit jako výplatní knihu. Dovnitř nakresli ke jménu Anna Koutná tři červené čárky, poslední s očkem
 ticho: Tak si to ještě jednou spočítáme. Kolik vás tu je?
 
 [E] Emanuel Kříž, spiritista
+krátce: spiritista
+hraje: Jeník
 Jsi Emanuel a voláš duchy. Děláš to čtrnáct let. Máš na to hlubší hlas a slavnostní slova, jen se ti zatím žádný duch neozval. Lidem to neříkáš, ale mrzí tě to.
 Když zapomeneš být slavnostní, je z tebe milý a trochu popletený pán. Do Lomnice tě pozval ředitel tkalcovny, protože se tam prý v noci něco děje. Moc bys chtěl, aby to byla pravda. A taky se toho docela bojíš.
 s sebou: papír a tužku. Obrázek ruky dostaneš od Anny
 ticho: Tiše. Zdálo se mi, že něco slyším. …Ne, to byl žaludek.
 
 [K] Karel Vrána, novinář
+krátce: novinář
+hraje: Jeník
 Jsi Karel a píšeš do novin v Praze. V jedné ruce máš sešit, v druhé žlutou tužku a ptáš se i na to, na co se ostatní bojí zeptat. Do Lomnice jsi přijel kvůli továrně, která možná krachuje. Teď slyšíš, že v ní navíc straší.
 Na duchy nevěříš. Věříš tomu, co ti někdo dosvědčí. Chceš mít zprávu první, a tak píšeš rychle. Až potom ti někdy dojde, že jsi psal o skutečných lidech.
 s sebou: sešit, žlutou tužku, druhou tužku do kapsy a knoflík, který umíš upustit

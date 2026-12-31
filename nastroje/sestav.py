@@ -18,8 +18,10 @@ for r in (KOREN/'scenar/postavy.txt').read_text('utf-8').splitlines():
     if not r.strip() or r.startswith('#'): continue
     m = re.match(r'\[(\w)\] ([^,]+), (.+)', r)
     if m:
-        kod = m[1]; postavy[kod] = dict(jmeno=m[2], role=m[3], text=[], sebou='', ticho='')
+        kod = m[1]; postavy[kod] = dict(jmeno=m[2], role=m[3], text=[], sebou='', ticho='', kratce='', hraje='')
     elif r.startswith('s sebou:'): postavy[kod]['sebou'] = r[8:].strip()
+    elif r.startswith('krátce:'): postavy[kod]['kratce'] = r[7:].strip()
+    elif r.startswith('hraje:'): postavy[kod]['hraje'] = r[6:].strip()
     elif r.startswith('ticho:'): postavy[kod]['ticho'] = r[6:].strip()
     else: postavy[kod]['text'].append(r)
 
