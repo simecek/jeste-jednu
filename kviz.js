@@ -13,9 +13,22 @@ const KVIZ = [
   {q: 'Od čeho v dílně nakonec začalo hořet?', o: ['Od jiskry ze stavu', 'Od petrolejové lampy', 'Od svíčkové', 'Od novinářovy cigarety'], dobre: 1},
   {q: 'A co Růžena? Jak to s ní dopadlo?', o: ['Zůstala v dílně a tká tam s Annou', 'Utekla oknem do Liberce', 'To se nikdo nikdy nedozvěděl', 'Ráno šla s Josefem přes náměstí a nesli, co zbylo z praporu'], dobre: 3},
   // Těžší: je potřeba spojit dvě různé scény.
-  {q: 'Kolik korun stál celý telegram pro spiritistu?', o: ['Dvě', 'Tři', 'Pět', 'Deset'], dobre: 2, tezka: true, proc: 'Jedno slovo stojí korunu. „Přijeďte ihned. Ženě nic neříkejte.“ je pět slov.'},
-  {q: 'Komu Růžena slíbila, že v dílně nebude sama? A kdo tam s ní potom byl, když se převrhla lampa?', o: ['Slíbila to Marii a byla s ní Anna', 'Slíbila to Marii a byl s ní Josef', 'Slíbila to tetě a byla s ní Anna', 'Slíbila to Josefovi a nebyl s ní nikdo'], dobre: 0, tezka: true, proc: 'Marii to slíbila v hospodě. Josef se k ní nestihl vrátit, ale Anna si vedle ní sedla.'},
-  {q: 'Jen jeden z téhle čtveřice věděl ještě před zhasnutím obojí: že v dílně má hořet i že tam Růžena zůstane. Kdo?', o: ['Růžena', 'Václav, hlídač', 'Josef, strojník', 'Karel, novinář'], dobre: 3, tezka: true, proc: 'O ohni mu řekla Anna, o Růženě Josef. A Karel slíbil, že bude mlčet.'},
+  {q: 'Kolik korun stál celý telegram pro spiritistu?', o: ['Dvě', 'Tři', 'Pět', 'Deset'], dobre: 2, tezka: true, proc: 'Jedno slovo stojí korunu. „Přijeďte ihned. Ženě nic neříkejte.“ je pět slov.', spor: [
+    ['Marie přece říkala tři koruny.', 'Ano, ale jen za „Ženě nic neříkejte“. Před tím ještě stálo „Přijeďte ihned“ a to jsou další dvě.'],
+    ['A co adresa a podpis?', 'O těch se ve hře nemluvilo. Počítáme to, co Emanuel přečetl na radnici.'],
+    ['Kde to padlo?', 'Text telegramu na radnici (1A). Cena za slovo na náměstí (2C).']]},
+  {q: 'Komu Růžena slíbila, že v dílně nebude sama? A kdo tam s ní potom byl, když se převrhla lampa?', o: ['Slíbila to Marii a byla s ní Anna', 'Slíbila to Marii a byl s ní Josef', 'Slíbila to tetě a byla s ní Anna', 'Slíbila to Josefovi a nebyl s ní nikdo'], dobre: 0, tezka: true, proc: 'Marii to slíbila v hospodě. Josef se k ní nestihl vrátit, ale Anna si vedle ní sedla.', spor: [
+    ['Josef tam s ní byl!', 'Byl, ale dřív, když skládali prapor (9A). Pak šel vypnout proud a pověsit ceduli. Když spadla lampa, stál venku za vraty (10D).'],
+    ['Byl tam hlídač.', 'Přinesl jí lampu a zase odešel (10A). A mezi odpověďmi není.'],
+    ['Slíbila to Josefovi.', 'Naopak. Josefovi řekla, že to slíbila paní ředitelové (6A). Něco slíbil Josef, a to Marii: že Růženu odvede domů (8B).'],
+    ['Duch se nepočítá.', 'Růžena s Annou mluvila a Anna ji vzala za ruku. A odpověď „Marii a nikdo“ tam není.'],
+    ['Kde to padlo?', 'Slib v hospodě (5A). Anna u Růženy v tkalcovně (10A).']]},
+  {q: 'Jen jeden z téhle čtveřice věděl ještě před zhasnutím obojí: že Anna utkala oheň i že Růžena zůstane v dílně. Kdo?', o: ['Růžena', 'Václav, hlídač', 'Josef, strojník', 'Karel, novinář'], dobre: 3, tezka: true, proc: 'O ohni mu řekla Anna, o Růženě Josef. A Karel slíbil, že bude mlčet.', spor: [
+    ['Hlídač to věděl taky.', 'Věděl jen o Růženě. Emanuel mu řekl, že na obrázku je kolem dívky „všechno červené“. Slovo oheň neřekl a Václav si myslel, že je to západ slunce (7D).'],
+    ['Josef věděl o obrázku.', 'Marie mu řekla jen, že viděla „ošklivý obrázek“ a že ho nebude strašit (8B). O ohni nic.'],
+    ['Růžena věděla, že tam může hořet.', 'Zdenka jí řekla, že se pan ředitel bojí jiskry (8A). Že Anna utkala oheň, jí neřekl nikdo. Ještě u stavu se ptá: „Na jakém obrázku?“ (10A)'],
+    ['Věděli to i jiní!', 'Pravda, třeba Vilém, Marie, Zdenka a Albína. Ti ale nejsou na výběr.'],
+    ['Kde to padlo?', 'O ohni v tkalcovně (6E). O Růženě na chodbě (7B). Že to ví, přizná Karel u vrat (10D).']]},
 ];
 // Rozstřel při shodě bodů, čte ho organizátor. Vyhrává nejbližší tip.
 const TIP = {q: 'Kolik slov má text všech deseti postav dohromady?', dobre: 7196};

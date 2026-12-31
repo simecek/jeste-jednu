@@ -121,7 +121,7 @@ function kresli() {
   } else if (pohled === 'kviz') {
     app.innerHTML = listaOrg('Kvíz pro týmy') + `<main><p>Po hře ukaž týmům tenhle kód. Stačí jeden telefon na tým. Body jim aplikace spočítá sama a ty se jen zeptáš, kolik mají.</p>
       <figure style="text-align:center"><img src="obrazky/kviz-qr.svg" alt="QR kód s odkazem na kvíz" style="max-width:320px;margin:auto"><figcaption>simecek.github.io/jeste-jednu/kviz.html</figcaption></figure>
-      <h2>Otázky a odpovědi</h2><p>Kdo nemá telefon, tomu je přečti.</p>${KVIZ.map((k, i) => `<div class="box"><h3>${i+1}. ${esc(k.q)}</h3>${k.o.map((o, j) => `<p>${j === k.dobre ? `<b>${'abcd'[j]}) ${esc(o)} ✓</b>` : `${'abcd'[j]}) ${esc(o)}`}</p>`).join('')}${k.proc ? `<p style="margin-top:6px">${esc(k.proc)}</p>` : ''}</div>`).join('')}
+      <h2>Otázky a odpovědi</h2><p>Kdo nemá telefon, tomu je přečti.</p>${KVIZ.map((k, i) => `<div class="box"><h3>${i+1}. ${esc(k.q)}</h3>${k.o.map((o, j) => `<p>${j === k.dobre ? `<b>${'abcd'[j]}) ${esc(o)} ✓</b>` : `${'abcd'[j]}) ${esc(o)}`}</p>`).join('')}${k.proc ? `<p style="margin-top:6px">${esc(k.proc)}</p>` : ''}${k.spor ? `<h3 style="margin-top:14px">Když se budou hádat</h3>${k.spor.map(([a, b]) => `<p style="margin-top:8px"><b>${esc(a)}</b><br>${esc(b)}</p>`).join('')}` : ''}</div>`).join('')}
       <div class="box"><h3>Když mají dva týmy stejně</h3><p>Zeptej se: „${esc(TIP.q)}“ Je jich <b>${TIP.dobre.toLocaleString('cs-CZ')}</b> (každá scéna se počítá jednou). Vyhrává nejbližší tip.</p></div>
       <div class="box"><h3>Na závěr: Kdo to mohl zastavit?</h3>${KDO.map(([a, b]) => `<p><b>${a}:</b> ${b}</p>`).join('')}</div></main>`;
   } else if (pohled === 'obrazky') {
