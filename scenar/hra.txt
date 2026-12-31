@@ -148,7 +148,7 @@ Z: To vám nesmím říct. Že ráno našel v dílně ten obrázek.
 M: Jaký obrázek?
 * Zdenka si zakryje pusu.
 M: Zdenko.
-Z: Já ho neviděla! Byl utkaný na látce, na Růženině stavu. Vystřihl ho, dal si ho do kabátu a nikomu ho neukáže.
+Z: Já ho neviděla! Byl utkaný na látce, na Růženině stavu. Vystřihl ho, dal si ho pod košili a nikomu ho neukáže.
 M: Mně ho ukáže.
 Z: Vám hlavně ne. To mi říkal dvakrát.
 M: A jak vypadal? Můj muž, ne obrázek.
@@ -649,7 +649,7 @@ J: Maminka. V sobota. Až jí to přijde.
 > Z: Ten něco tají. A kladivo to nebude.
 
 ## 5C | ředitelna | To zní rozumně | V,E
-* Vilém má v kabátě obrázek vrat. Emanuel má obrázek ruky.
+* Vilém má pod košilí nebo v kapse obrázek vrat. Emanuel má obrázek ruky.
 V: Pane Kříži, vy jste odborník?
 E: Čtrnáct let.
 V: Výborně. A jak to obvykle dopadá?
@@ -770,14 +770,14 @@ R: Hasiči taky ne.
 > R: Pět minut. Potřebuju tam zůstat jen o pět minut déle.
 > J: Vypnout, ceduli ven, zpátky pro Růženu a prapor. To si zapamatuju.
 
-## 6B | ředitelna | Máš jeden kabát | V,M
+## 6B | ředitelna | Máš jednu košili | V,M
 M: Tři koruny, Viléme.
 V: Jaké tři koruny?
 M: „Ženě nic neříkejte.“ Za to jsme mohli mít dort. Ukaž mi ten obrázek.
 V: Jaký obrázek?
-M: Ten, co máš v kabátě.
-V: V kterém kabátě?
-M: Viléme. Máš jeden kabát.
+M: Ten, co máš pod košilí.
+V: Pod kterou košilí?
+M: Viléme. Máš jednu košili.
 * Vilém jí obrázek dá. Marie ho rozloží a přestane se usmívat.
 M: To je Růžena.
 V: Ano.

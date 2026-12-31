@@ -1,6 +1,6 @@
 // Tenhle soubor se vyrábí sám: python3 nastroje/sestav.py
 window.HRA = {
- "verze": "31. 12. 18:37:11",
+ "verze": "31. 12. 19:07:32",
  "postavy": {
   "J": {
    "jmeno": "Josef Berger",
@@ -157,7 +157,7 @@ window.HRA = {
     "Jsi Vilém a patří ti tkalcovna, ve které pracuje osmdesát lidí. Továrna má dluhy a ve městě se povídá, že ji zavřeš. Ty sám nevíš.",
     "Nejsi přísný ani nafoukaný. Jen málo spíš a špatně se ti mluví o tom, co tě trápí. Ostatním řekneš, že je všechno zařízené, a pak v noci chodíš po kuchyni. Tvoje žena Marie to na tobě pozná hned. Dnes máš starost, o které jsi jí ještě neřekl."
    ],
-   "sebou": "projev složený na čtvrtky, obrázek vrat (najdeš ho tady v aplikaci, stačí ho obkreslit na papír), kabát s kapsou",
+   "sebou": "projev složený na čtvrtky, obrázek vrat (najdeš ho tady v aplikaci, stačí ho obkreslit na papír). Obrázek nos složený pod košilí nebo v kapse",
    "ticho": "Dneska je všechno v pořádku. Opravdu všechno.",
    "kratce": "továrník",
    "hraje": "Petr Š.",
@@ -1286,7 +1286,7 @@ window.HRA = {
     ],
     [
      "Z",
-     "Já ho neviděla! Byl utkaný na látce, na Růženině stavu. Vystřihl ho, dal si ho do kabátu a nikomu ho neukáže."
+     "Já ho neviděla! Byl utkaný na látce, na Růženině stavu. Vystřihl ho, dal si ho pod košili a nikomu ho neukáže."
     ],
     [
      "M",
@@ -3245,7 +3245,7 @@ window.HRA = {
    "radky": [
     [
      "*",
-     "Vilém má v kabátě obrázek vrat. Emanuel má obrázek ruky."
+     "Vilém má pod košilí nebo v kapse obrázek vrat. Emanuel má obrázek ruky."
     ],
     [
      "V",
@@ -3713,7 +3713,7 @@ window.HRA = {
    "id": "6B",
    "blok": 6,
    "misto": "ředitelna",
-   "nazev": "Máš jeden kabát",
+   "nazev": "Máš jednu košili",
    "kdo": [
     "V",
     "M"
@@ -3737,15 +3737,15 @@ window.HRA = {
     ],
     [
      "M",
-     "Ten, co máš v kabátě."
+     "Ten, co máš pod košilí."
     ],
     [
      "V",
-     "V kterém kabátě?"
+     "Pod kterou košilí?"
     ],
     [
      "M",
-     "Viléme. Máš jeden kabát."
+     "Viléme. Máš jednu košili."
     ],
     [
      "*",

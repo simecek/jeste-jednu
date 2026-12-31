@@ -25,7 +25,7 @@ krátce: továrník
 hraje: Petr Š.
 Jsi Vilém a patří ti tkalcovna, ve které pracuje osmdesát lidí. Továrna má dluhy a ve městě se povídá, že ji zavřeš. Ty sám nevíš.
 Nejsi přísný ani nafoukaný. Jen málo spíš a špatně se ti mluví o tom, co tě trápí. Ostatním řekneš, že je všechno zařízené, a pak v noci chodíš po kuchyni. Tvoje žena Marie to na tobě pozná hned. Dnes máš starost, o které jsi jí ještě neřekl.
-s sebou: projev složený na čtvrtky, obrázek vrat (najdeš ho tady v aplikaci, stačí ho obkreslit na papír), kabát s kapsou
+s sebou: projev složený na čtvrtky, obrázek vrat (najdeš ho tady v aplikaci, stačí ho obkreslit na papír). Obrázek nos složený pod košilí nebo v kapse
 ticho: Dneska je všechno v pořádku. Opravdu všechno.
 
 [M] Marie Mastná, ředitelova žena

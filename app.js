@@ -134,7 +134,7 @@ function kresli() {
       <div class="box"><h3>Když mají dva týmy stejně</h3><p>Zeptej se: „${esc(TIP.q)}“ Je jich <b>${TIP.dobre.toLocaleString('cs-CZ')}</b> (každá scéna se počítá jednou). Vyhrává nejbližší tip.</p></div>
       <div class="box"><h3>Na závěr: Kdo to mohl zastavit?</h3>${KDO.map(([a, b]) => `<p><b>${a}:</b> ${b}</p>`).join('')}</div></main>`;
   } else if (pohled === 'obrazky') {
-    app.innerHTML = listaOrg('Obrázky') + `<main><p>Klidně je ukazujte z telefonu, nebo si je obkreslete.</p>${[['ruka','Ruka s pavím perem. Má ho Anna, předá ho Emanuelovi.'],['vrata','Vrata a oheň. Má ho Vilém v kabátě.'],['stehy','Tři červené stehy, poslední s očkem. Má je Růžena na látce, Zdenka na ústřižku a Albína v knize.']].map(([o, t]) => `<figure><img src="obrazky/${o}.png" alt=""><figcaption>${t}</figcaption></figure>`).join('')}</main>`;
+    app.innerHTML = listaOrg('Obrázky') + `<main><p>Klidně je ukazujte z telefonu, nebo si je obkreslete.</p>${[['ruka','Ruka s pavím perem. Má ho Anna, předá ho Emanuelovi.'],['vrata','Vrata a oheň. Má ho Vilém pod košilí nebo v kapse.'],['stehy','Tři červené stehy, poslední s očkem. Má je Růžena na látce, Zdenka na ústřižku a Albína v knize.']].map(([o, t]) => `<figure><img src="obrazky/${o}.png" alt=""><figcaption>${t}</figcaption></figure>`).join('')}</main>`;
   } else {
     if (nazivo() && sleduj) krok = krokTed(kdo);
     const t = P[kdo].trasa, s = S[t[krok][0]];
