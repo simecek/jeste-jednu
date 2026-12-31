@@ -12,9 +12,13 @@ const KVIZ = [
   {q: 'Proč hlídač nechtěl pustit Josefa zpátky dovnitř?', o: ['Nepoznal ho', 'Ztratil klíče', 'Ředitel mu to zakázal', 'Josef neměl kladivo'], dobre: 2},
   {q: 'Od čeho v dílně nakonec začalo hořet?', o: ['Od jiskry ze stavu', 'Od petrolejové lampy', 'Od svíčkové', 'Od novinářovy cigarety'], dobre: 1},
   {q: 'A co Růžena? Jak to s ní dopadlo?', o: ['Zůstala v dílně a tká tam s Annou', 'Utekla oknem do Liberce', 'To se nikdo nikdy nedozvěděl', 'Ráno šla s Josefem přes náměstí a nesli, co zbylo z praporu'], dobre: 3},
+  // Těžší: je potřeba spojit dvě různé scény.
+  {q: 'Kolik korun stál celý telegram pro spiritistu?', o: ['Dvě', 'Tři', 'Pět', 'Deset'], dobre: 2, tezka: true, proc: 'Jedno slovo stojí korunu. „Přijeďte ihned. Ženě nic neříkejte.“ je pět slov.'},
+  {q: 'Komu Růžena slíbila, že v dílně nebude sama? A kdo tam s ní potom byl, když se převrhla lampa?', o: ['Slíbila to Marii a byla s ní Anna', 'Slíbila to Marii a byl s ní Josef', 'Slíbila to tetě a byla s ní Anna', 'Slíbila to Josefovi a nebyl s ní nikdo'], dobre: 0, tezka: true, proc: 'Marii to slíbila v hospodě. Josef se k ní nestihl vrátit, ale Anna si vedle ní sedla.'},
+  {q: 'Jen jeden z téhle čtveřice věděl ještě před zhasnutím obojí: že v dílně má hořet i že tam Růžena zůstane. Kdo?', o: ['Růžena', 'Václav, hlídač', 'Josef, strojník', 'Karel, novinář'], dobre: 3, tezka: true, proc: 'O ohni mu řekla Anna, o Růženě Josef. A Karel slíbil, že bude mlčet.'},
 ];
-// Rozstřel: vyhrává nejbližší tip.
-const TIP = {q: 'Kolik slov má celý scénář dnešní hry?', pozn: 'Stačí odhad. Rozhodne, když budou mít dva týmy stejně bodů.', dobre: 7196};
+// Rozstřel při shodě bodů, čte ho organizátor. Vyhrává nejbližší tip.
+const TIP = {q: 'Kolik slov má text všech deseti postav dohromady?', dobre: 7196};
 // Poslední otázka nemá správnou odpověď.
 const KDO = [
   ['Vilém', 'Celý den věděl, že na obrázku je Růžena. Neřekl jí to, aby se nebála.'],
