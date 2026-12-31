@@ -917,6 +917,22 @@ window.HRA = {
      "Já vím. Já ho spravil v pondělí."
     ],
     [
+     "R",
+     "Tak co jsi na něm dělal včera?"
+    ],
+    [
+     "J",
+     "Díval jsem se."
+    ],
+    [
+     "R",
+     "Na stav?"
+    ],
+    [
+     "J",
+     "Taky."
+    ],
+    [
      "*",
      "Otočí se k sobě. Josef si k ní přisedne."
     ],
@@ -935,6 +951,14 @@ window.HRA = {
     [
      "J",
      "Nevrátil. Je zamčený v moje skříňka. A bez řemene stav nejede. To je jako kolo bez řetězu."
+    ],
+    [
+     "R",
+     "A co když ho někdo točil rukou?"
+    ],
+    [
+     "J",
+     "Celou řadu? To by ho ráno bolel ruka."
     ],
     [
      "R",
@@ -1051,7 +1075,23 @@ window.HRA = {
     ],
     [
      "B",
-     "(podívá se na děti) Teď už ano."
+     "(podívá se na děti) Teď už ano. Mám tam aspoň napsat, kdy vám to vrátíme?"
+    ],
+    [
+     "V",
+     "Až budeme mít."
+    ],
+    [
+     "B",
+     "To není datum."
+    ],
+    [
+     "V",
+     "Tak napište „brzy“."
+    ],
+    [
+     "B",
+     "Na „brzy“ nemám kolonku."
     ],
     [
      "V",
@@ -1075,7 +1115,15 @@ window.HRA = {
     ],
     [
      "B",
-     "A kdyby ty peníze z Jičína přišly hned teď? To byste taky zavřel?"
+     "Osmdesát hodin mzdy a dva balíky plátna. Chcete to i s haléři?"
+    ],
+    [
+     "V",
+     "Stačí přibližně."
+    ],
+    [
+     "B",
+     "Přibližně neumím. A kdyby ty peníze z Jičína přišly hned teď? To byste taky zavřel?"
     ],
     [
      "V",
@@ -1140,7 +1188,7 @@ window.HRA = {
     ],
     [
      "Z",
-     "Já ho neviděla! Byl utkaný na látce. Vystřihl ho ze stavu, dal si ho do kabátu a nikomu ho neukáže."
+     "Já ho neviděla! Byl utkaný na látce, na Růženině stavu. Vystřihl ho, dal si ho do kabátu a nikomu ho neukáže."
     ],
     [
      "M",
@@ -1189,6 +1237,26 @@ window.HRA = {
     [
      "Z",
      "Já jsem vám to neměla říkat."
+    ],
+    [
+     "M",
+     "Vy jste mi nic neřekla. Já to uhodla."
+    ],
+    [
+     "Z",
+     "Opravdu?"
+    ],
+    [
+     "M",
+     "Opravdu. A kdyby se můj muž ptal, bavily jsme se o počasí."
+    ],
+    [
+     "Z",
+     "A jaké bude?"
+    ],
+    [
+     "M",
+     "Doma? Dusno."
     ]
    ],
    "cas": "Marie si ověří u dětí: „Všimli jste si, že můj muž něco tají? Já taky. A jak se to na něm pozná?“",
@@ -1266,6 +1334,22 @@ window.HRA = {
     [
      "H",
      "Vidíte. A teď máte klid. No a ve čtvrt na osm slyším stav. Ťuk, ťuk, šššš."
+    ],
+    [
+     "K",
+     "A co jste dělal?"
+    ],
+    [
+     "H",
+     "Stál jsem."
+    ],
+    [
+     "K",
+     "A potom?"
+    ],
+    [
+     "H",
+     "Potom jsem ještě chvíli stál."
     ],
     [
      "K",
@@ -1371,6 +1455,22 @@ window.HRA = {
     [
      "A",
      "Anna. Já tu tkám."
+    ],
+    [
+     "E",
+     "A budete tu ještě dlouho?"
+    ],
+    [
+     "A",
+     "Jak dlouho potřebujete?"
+    ],
+    [
+     "E",
+     "Já tu čekám na ducha."
+    ],
+    [
+     "A",
+     "Tak si sedněte. To může trvat."
     ],
     [
      "E",
@@ -1499,6 +1599,22 @@ window.HRA = {
     ],
     [
      "K",
+     "Jak se vyhýbá?"
+    ],
+    [
+     "R",
+     "Ráno mě uviděl na schodech, otočil se a šel zpátky nahoru."
+    ],
+    [
+     "K",
+     "Třeba něco zapomněl."
+    ],
+    [
+     "R",
+     "Třikrát?"
+    ],
+    [
+     "K",
      "Kdy jste šla včera domů?"
     ],
     [
@@ -1624,6 +1740,22 @@ window.HRA = {
     ],
     [
      "H",
+     "A jak víte, že se opozdí?"
+    ],
+    [
+     "J",
+     "Já ho pořád spravuju."
+    ],
+    [
+     "H",
+     "A on se pořád opozdí?"
+    ],
+    [
+     "J",
+     "Já… já na tom pracuju."
+    ],
+    [
+     "H",
      "Napíšete mi to sem do knihy? Že jste ten řemen opravdu sundal. Ať si nemyslí, že jsem blázen."
     ],
     [
@@ -1746,6 +1878,22 @@ window.HRA = {
     [
      "V",
      "Výborně."
+    ],
+    [
+     "Z",
+     "A kdyby se někdo ptal, kdo mi řekl, že nic nevím?"
+    ],
+    [
+     "V",
+     "Já."
+    ],
+    [
+     "Z",
+     "(píše) „Nic nevím. Podepsán ředitel.“"
+    ],
+    [
+     "V",
+     "To nepište!"
     ]
    ],
    "cas": "Zdenka přečte vyhlášku dětem: „Kdybyste tohle četli na vratech, co byste si mysleli?“",
@@ -1790,7 +1938,15 @@ window.HRA = {
     ],
     [
      "B",
-     "(otevře knihu) Anna Malá. Anna Velká."
+     "Příjmení?"
+    ],
+    [
+     "M",
+     "To si nepamatuju. Voněla mýdlem."
+    ],
+    [
+     "B",
+     "To v knize nemám. (listuje) Anna Malá. Anna Velká."
     ],
     [
      "M",
@@ -1834,11 +1990,11 @@ window.HRA = {
     ],
     [
      "B",
-     "V knihách má všechno svůj řádek. Tohle ne."
+     "V knihách má všechno svůj řádek. Tohle ne. Kdo ještě ty stehy zná?"
     ],
     [
      "M",
-     "Zeptám se hlídače. Ten ji znal."
+     "Já. A hlídač. Ten ji znal."
     ],
     [
      "B",
@@ -1847,6 +2003,14 @@ window.HRA = {
     [
      "M",
      "Měli se brát."
+    ],
+    [
+     "B",
+     "To jsem nevěděla."
+    ],
+    [
+     "M",
+     "On to nikomu neříká. Zajdu za ním."
     ]
    ],
    "cas": "Albína dá dětem knihu a ústřižek: „Podívejte se vy, máte lepší oči. Je to stejné?“",
@@ -1884,6 +2048,22 @@ window.HRA = {
     [
      "A",
      "Proč? Tady jsou dveře."
+    ],
+    [
+     "E",
+     "Duchové přece chodí zdí."
+    ],
+    [
+     "A",
+     "A co je za tou zdí?"
+    ],
+    [
+     "E",
+     "To nevím."
+    ],
+    [
+     "A",
+     "Já taky ne. Ještě bych se tam ztratila."
     ],
     [
      "E",
@@ -1935,6 +2115,14 @@ window.HRA = {
     ],
     [
      "E",
+     "Nemohla byste utkat ještě kousek nahoru? Aspoň klobouk?"
+    ],
+    [
+     "A",
+     "Já si to nevybírám."
+    ],
+    [
+     "E",
      "(dětem) Viděli jste dneska někoho se žlutou tužkou?"
     ],
     [
@@ -1972,15 +2160,23 @@ window.HRA = {
    "radky": [
     [
      "*",
-     "Josef nabídne Růženě rámě. Růžena se rozhlédne."
+     "Josef nabídne Růženě rámě."
+    ],
+    [
+     "R",
+     "Tady? Na náměstí?"
+    ],
+    [
+     "J",
+     "Jen kousek. Támhle k rohu."
+    ],
+    [
+     "*",
+     "Růžena se rozhlédne."
     ],
     [
      "R",
      "Tak jo. Ale jen kousek."
-    ],
-    [
-     "J",
-     "Jen kousek."
     ],
     [
      "*",
@@ -2025,6 +2221,14 @@ window.HRA = {
     [
      "R",
      "Že jsi mi přišel spravit stav."
+    ],
+    [
+     "J",
+     "To jsi jí řekla i v úterý."
+    ],
+    [
+     "R",
+     "Nic lepšího mě nenapadlo."
     ],
     [
      "*",
@@ -2141,11 +2345,27 @@ window.HRA = {
     ],
     [
      "K",
+     "Tak těm jste musel zaplatit."
+    ],
+    [
+     "E",
+     "Čím? Já mám jen chleba."
+    ],
+    [
+     "K",
      "Kdo vám to dal?"
     ],
     [
      "E",
      "Slečna Anna v dílně. Tká věci, které se teprve stanou."
+    ],
+    [
+     "K",
+     "A co bude dál? Upadne mi celý rukáv?"
+    ],
+    [
+     "E",
+     "To nevím. U knoflíku ten obrázek končí."
     ],
     [
      "K",
@@ -2203,6 +2423,22 @@ window.HRA = {
     [
      "Z",
      "To se píše vždycky, když nikdo neví!"
+    ],
+    [
+     "B",
+     "Tak napište, že nikdo neví."
+    ],
+    [
+     "Z",
+     "„Z důvodů, které nikdo neví, dnes končíme v pět.“"
+    ],
+    [
+     "B",
+     "To je zatím nejpřesnější."
+    ],
+    [
+     "Z",
+     "To nemůžu dát na vrata!"
     ],
     [
      "B",
@@ -2319,7 +2555,15 @@ window.HRA = {
     ],
     [
      "H",
-     "Na jaře jsme se měli brát."
+     "Jednou jsem dal i vám."
+    ],
+    [
+     "M",
+     "Já vím. Pak jsem za vámi chodila každý den."
+    ],
+    [
+     "H",
+     "Musel jsem nosit dvě. Na jaře jsme se měli brát."
     ],
     [
      "*",
@@ -2351,6 +2595,14 @@ window.HRA = {
     ],
     [
      "M",
+     "Takže vás poslechla?"
+    ],
+    [
+     "H",
+     "Poprvé v životě."
+    ],
+    [
+     "M",
      "Tak se za ní běžte podívat!"
     ],
     [
@@ -2369,7 +2621,7 @@ window.HRA = {
    "cas": "Naučte děti rytmus. Půlka dělá „ťuk, ťuk“, druhá „šššš“.",
    "cestou": {
     "H": "Půjdete se mnou až dozadu, že jo? Já tam sám nechodím.",
-    "M": "Růžena našla ty stehy na svém stavu. S tou musím mluvit."
+    "M": "Byl to Růženin stav. S tou musím mluvit."
    }
   },
   "4E": {
@@ -2421,6 +2673,22 @@ window.HRA = {
     [
      "A",
      "S tím byla práce."
+    ],
+    [
+     "V",
+     "Přišel jsem sem ráno první. Ještě byla tma."
+    ],
+    [
+     "A",
+     "Já vím. Lekl jste se a řekl jste ošklivé slovo."
+    ],
+    [
+     "V",
+     "Naštěstí mě nikdo neviděl."
+    ],
+    [
+     "A",
+     "Ne."
     ],
     [
      "V",
@@ -2489,7 +2757,7 @@ window.HRA = {
    "radky": [
     [
      "M",
-     "Růženo! Hledám tě. Ukaž mi tu látku. Počkej, ty brečíš?"
+     "Růženo! Hledám tě. To byl tvůj stav, co v noci jel, viď? Počkej, ty brečíš?"
     ],
     [
      "R",
@@ -2541,7 +2809,19 @@ window.HRA = {
     ],
     [
      "M",
-     "(ještě hlouběji) Dobrý den, slečno."
+     "A jak mluví?"
+    ],
+    [
+     "R",
+     "Hezky."
+    ],
+    [
+     "M",
+     "(ještě hlouběji) Hezký den, slečno."
+    ],
+    [
+     "*",
+     "Růžena se směje. Pak se nadechne."
     ],
     [
      "R",
@@ -2557,7 +2837,15 @@ window.HRA = {
     ],
     [
      "M",
-     "Ještě ty stehy. Tohle dělala jedna tkadlena, Anna. Je dvacet let mrtvá."
+     "Ještě něco. (ukáže ústřižek) Tohle bylo ráno na tvém stavu."
+    ],
+    [
+     "R",
+     "Ty stehy! Já je mám taky. (ukáže látku) Kdo to dělal?"
+    ],
+    [
+     "M",
+     "Jedna tkadlena. Anna. Je dvacet let mrtvá."
     ],
     [
      "R",
@@ -2610,7 +2898,27 @@ window.HRA = {
     ],
     [
      "J",
-     "Ne. Tady je páka. Dolů, a je tma. (vytáhne ceduli) A pak pověsím tohle."
+     "Ne. Tady je páka. Dolů, a je tma."
+    ],
+    [
+     "Z",
+     "Můžu si na ni sáhnout?"
+    ],
+    [
+     "J",
+     "Můžete. Ale ne dolů."
+    ],
+    [
+     "*",
+     "Zdenka se jí opatrně dotkne jedním prstem."
+    ],
+    [
+     "Z",
+     "Je studená."
+    ],
+    [
+     "J",
+     "(vytáhne ceduli) A pak pověsím tohle."
     ],
     [
      "Z",
@@ -2702,6 +3010,18 @@ window.HRA = {
      "Obvykle nikdo nepřijde a já jdu domů."
     ],
     [
+     "V",
+     "A co za to berete?"
+    ],
+    [
+     "E",
+     "Nic."
+    ],
+    [
+     "V",
+     "To je dobře. Já totiž nic nemám."
+    ],
+    [
      "*",
      "Vilém rozloží obrázek."
     ],
@@ -2756,6 +3076,14 @@ window.HRA = {
     [
      "V",
      "Že ano?"
+    ],
+    [
+     "E",
+     "Já bych to udělal taky tak."
+    ],
+    [
+     "V",
+     "Děkuju. To jsem potřeboval slyšet."
     ]
    ],
    "cas": "Vilém se dětí zeptá: „Co byste udělali vy? Vypnout, nebo nechat?“ Ať řeknou cokoli, poděkuje a vypne proud stejně.",
@@ -2824,7 +3152,15 @@ window.HRA = {
     ],
     [
      "B",
-     "Slíbíte mi, že do pondělí počkáte?"
+     "Tak to s penězi chodí."
+    ],
+    [
+     "K",
+     "A když nenapíšu nic?"
+    ],
+    [
+     "B",
+     "Tak možná zaplatí a za týden tu nebude o čem psát. Slíbíte mi, že do pondělí počkáte?"
     ],
     [
      "K",
@@ -2833,6 +3169,14 @@ window.HRA = {
     [
      "B",
      "Nevím."
+    ],
+    [
+     "K",
+     "A kdybyste měla hádat?"
+    ],
+    [
+     "B",
+     "Já nehádám. Já počítám."
     ],
     [
      "K",
@@ -2910,6 +3254,22 @@ window.HRA = {
     [
      "A",
      "Ty se bojíš nahlas."
+    ],
+    [
+     "H",
+     "Kde jsi celou dobu byla?"
+    ],
+    [
+     "A",
+     "Tady. Ty chodíš jenom ke dveřím."
+    ],
+    [
+     "H",
+     "Já myslel, že tu nikdo není."
+    ],
+    [
+     "A",
+     "Já vím. Vždycky jsi to řekl nahlas. „Nikdo tu není.“"
     ],
     [
      "*",
@@ -3011,6 +3371,14 @@ window.HRA = {
     [
      "J",
      "Dvacet minut."
+    ],
+    [
+     "R",
+     "To je na tebe hodně."
+    ],
+    [
+     "J",
+     "Já se chtěl zlobit hodinu. Ale nevydržel jsem to."
     ],
     [
      "R",
@@ -3151,7 +3519,15 @@ window.HRA = {
     ],
     [
      "M",
-     "Řekl jsi to Růženě?"
+     "Tak proto sis ráno osolil kávu."
+    ],
+    [
+     "V",
+     "Tys to viděla?"
+    ],
+    [
+     "M",
+     "Vypil jsi ji celou. Řekl jsi to Růženě?"
     ],
     [
      "V",
@@ -3228,7 +3604,15 @@ window.HRA = {
     ],
     [
      "H",
-     "(vysokým hlasem) Na shledanou, slečno! Mám hotovo!"
+     "A jaká je ta paní Jandová?"
+    ],
+    [
+     "Z",
+     "Větší než vy. A víc mluví."
+    ],
+    [
+     "H",
+     "Víc než já? To bude dřina. (vysokým hlasem) Na shledanou, slečno! Mám hotovo!"
     ],
     [
      "Z",
@@ -3333,6 +3717,14 @@ window.HRA = {
     ],
     [
      "B",
+     "To jste musel vyjít hned ráno."
+    ],
+    [
+     "E",
+     "V telegramu stálo „ihned“."
+    ],
+    [
+     "B",
      "Tak vás nemám kam zapsat."
     ],
     [
@@ -3394,6 +3786,18 @@ window.HRA = {
     [
      "E",
      "Neviděl jsem ho. Mrzí mě to."
+    ],
+    [
+     "B",
+     "On by se stejně ukázal jenom v pracovní době."
+    ],
+    [
+     "E",
+     "Teď je pracovní doba."
+    ],
+    [
+     "*",
+     "Albína se rozhlédne po hospodě. Nic."
     ],
     [
      "B",
@@ -3474,7 +3878,15 @@ window.HRA = {
     ],
     [
      "A",
-     "Tady. Ten obrázek má pan ředitel. Je na něm Růžena."
+     "Tady v dílně. Ten obrázek má pan ředitel."
+    ],
+    [
+     "K",
+     "Viděl ho ještě někdo?"
+    ],
+    [
+     "A",
+     "Pár lidí. Každý z nich to ví a nikdo to pořádně neřekl nahlas."
     ],
     [
      "K",
@@ -3591,6 +4003,22 @@ window.HRA = {
     ],
     [
      "R",
+     "A kdyby se ptali dvakrát?"
+    ],
+    [
+     "B",
+     "Tak to řekněte dvakrát."
+    ],
+    [
+     "R",
+     "Mám hotovo, mám hotovo."
+    ],
+    [
+     "B",
+     "Takhle ne. To je podezřelé."
+    ],
+    [
+     "R",
      "Děkuju!"
     ],
     [
@@ -3656,7 +4084,15 @@ window.HRA = {
     ],
     [
      "K",
-     "Co to nesete?"
+     "Šéf mi řekne, že jsem pil."
+    ],
+    [
+     "J",
+     "A pil jste?"
+    ],
+    [
+     "K",
+     "Kafe. Co to nesete?"
     ],
     [
      "J",
@@ -3708,7 +4144,31 @@ window.HRA = {
     ],
     [
      "K",
-     "(zavře sešit) Já jsem novinář. (chvíli přemýšlí) Nikomu to neřeknu. Slibuju."
+     "A co proti vám má?"
+    ],
+    [
+     "J",
+     "Že jsem z Liberec a Němec."
+    ],
+    [
+     "K",
+     "A té slečně to vadí?"
+    ],
+    [
+     "J",
+     "Té vadí jenom to kladivo."
+    ],
+    [
+     "K",
+     "A budete tam dlouho?"
+    ],
+    [
+     "J",
+     "Pět minut."
+    ],
+    [
+     "K",
+     "Tak to se nic stát nemůže. (zavře sešit) Já jsem novinář. (chvíli přemýšlí) Nikomu to neřeknu. Slibuju."
     ],
     [
      "J",
@@ -3813,7 +4273,23 @@ window.HRA = {
     ],
     [
      "V",
-     "Vidíte. Hlavně ohlídejte ten seznam. V pět musí být každý venku."
+     "Vidíte."
+    ],
+    [
+     "Z",
+     "Já se budu ptát, dokud mi to neřeknete."
+    ],
+    [
+     "V",
+     "Viděl jsem to na obrázku. A teď si myslíte, že jsem se zbláznil."
+    ],
+    [
+     "Z",
+     "To si myslím od rána. Ale píšu dál."
+    ],
+    [
+     "V",
+     "Hlavně ohlídejte ten seznam. V pět musí být každý venku."
     ],
     [
      "Z",
@@ -3871,6 +4347,14 @@ window.HRA = {
     [
      "E",
      "Já se taky bojím. Ale zadarmo."
+    ],
+    [
+     "H",
+     "To jste si teda vybral povolání."
+    ],
+    [
+     "E",
+     "To říkala i maminka."
     ],
     [
      "*",
@@ -3979,7 +4463,27 @@ window.HRA = {
     ],
     [
      "*",
-     "Zasmějí se. Pak Marie zvážní."
+     "Zasmějí se."
+    ],
+    [
+     "M",
+     "A co tu celou dobu děláš?"
+    ],
+    [
+     "A",
+     "Tkám."
+    ],
+    [
+     "M",
+     "Dvacet let?"
+    ],
+    [
+     "A",
+     "Uteklo to."
+    ],
+    [
+     "*",
+     "Marie zvážní."
     ],
     [
      "M",
@@ -4072,6 +4576,22 @@ window.HRA = {
     ],
     [
      "R",
+     "A jak to poznáte?"
+    ],
+    [
+     "Z",
+     "Podívám se na vás a udělám čárku."
+    ],
+    [
+     "R",
+     "A když se zrovna dívat nebudete?"
+    ],
+    [
+     "Z",
+     "Já se dívám pořád."
+    ],
+    [
+     "R",
      "A kdybych procházela trochu později?"
     ],
     [
@@ -4105,6 +4625,22 @@ window.HRA = {
     [
      "R",
      "On už není smutný."
+    ],
+    [
+     "Z",
+     "A kde na něj čekáte?"
+    ],
+    [
+     "R",
+     "V dílně."
+    ],
+    [
+     "Z",
+     "Tam? Pan ředitel se bojí, že by tam mohlo chytnout od jiskry. (chvíli přemýšlí) Ale v pět nepůjde proud. Tak to snad nevadí."
+    ],
+    [
+     "R",
+     "Jen pět minut."
     ],
     [
      "*",
@@ -4201,6 +4737,14 @@ window.HRA = {
     ],
     [
      "M",
+     "Jak trochu?"
+    ],
+    [
+     "J",
+     "Vím, kde sedí."
+    ],
+    [
+     "M",
      "Josefe. Já to vím."
     ],
     [
@@ -4250,6 +4794,14 @@ window.HRA = {
     [
      "M",
      "Před polévkou."
+    ],
+    [
+     "J",
+     "A co když potkáme její tetu?"
+    ],
+    [
+     "M",
+     "Tetu nechte na mně. S tetou jsem chodila do školy."
     ]
    ],
    "cas": "Marie nechá děti, ať se taky chytí mříže a tváří se nešťastně. Josef vybere, komu to šlo nejlíp.",
@@ -4314,7 +4866,23 @@ window.HRA = {
     ],
     [
      "H",
-     "A co když tam někdo zůstane?"
+     "A co by se mělo stát?"
+    ],
+    [
+     "V",
+     "Na to se mě dneska ptá každý."
+    ],
+    [
+     "H",
+     "A co jim říkáte?"
+    ],
+    [
+     "V",
+     "Že nic."
+    ],
+    [
+     "H",
+     "Aha. Tak to bude něco velkého. A co když tam někdo zůstane?"
     ],
     [
      "V",
@@ -4455,6 +5023,22 @@ window.HRA = {
     ],
     [
      "B",
+     "Co vám ještě řekla?"
+    ],
+    [
+     "K",
+     "Že chce mít v novinách hezky napsané jméno."
+    ],
+    [
+     "B",
+     "Tak si ho opište odtud. Tatínek psal krásně."
+    ],
+    [
+     "*",
+     "Karel opisuje jméno z knihy."
+    ],
+    [
+     "B",
      "Co budete dělat?"
     ],
     [
@@ -4496,7 +5080,7 @@ window.HRA = {
     ],
     [
      "*",
-     "Emanuel zvedne ruce, jako by držel mříž."
+     "Emanuel zvedne ruce, jako by držel mříž. Pozor: „Utečte“ doopravdy nekřič, ať se nikdo na chodbě nelekne."
     ],
     [
      "E",
@@ -4517,6 +5101,22 @@ window.HRA = {
     [
      "E",
      "Zavolám: „Utečte!“"
+    ],
+    [
+     "A",
+     "To jsem skoro neslyšela."
+    ],
+    [
+     "E",
+     "Utečte!"
+    ],
+    [
+     "A",
+     "Ještě víc."
+    ],
+    [
+     "E",
+     "(co nejhlasitějším šeptem) Utečte!!!"
     ],
     [
      "A",
@@ -4648,6 +5248,14 @@ window.HRA = {
      "Ten stav je opravdu v pořádku."
     ],
     [
+     "R",
+     "Paní Jandová si myslí, že jsi hrozný strojník."
+    ],
+    [
+     "J",
+     "Já vím. V úterý mi radila."
+    ],
+    [
      "*",
      "Zasmějí se."
     ],
@@ -4700,7 +5308,7 @@ window.HRA = {
      "Josef odejde za roh k ředitelně. Růžena si zkouší rukavici a tiše si opakuje „To je Josef. Mám ho ráda.“"
     ]
    ],
-   "cas": "Než Josef přijde, Růžena se dětí ptá: „Co byste řekli vy, kdyby na vás někdo čekal?“",
+   "cas": "Až Josef odejde, Růžena se dětí zeptá: „Jak to mám té tetě říct? Zkuste to za mě.“",
    "cestou": {}
   },
   "9B": {
@@ -4783,12 +5391,12 @@ window.HRA = {
      "Čekejte. Až se za rohem objeví Josef, Vilém pokračuje. Josef čeká, dokud neuslyší svoje jméno."
     ],
     [
-     "@in",
-     "J"
-    ],
-    [
      "V",
      "Josefe!"
+    ],
+    [
+     "@in",
+     "J"
     ],
     [
      "V",
@@ -4911,6 +5519,14 @@ window.HRA = {
      "Jen Růžena něco dodělává. Pošlu ji domů."
     ],
     [
+     "K",
+     "A opravdu ji pošlete domů?"
+    ],
+    [
+     "H",
+     "Opravdu. Hned jak tam dojdu."
+    ],
+    [
      "*",
      "Karel se nadechne, pak zase zavře pusu."
     ],
@@ -4945,7 +5561,7 @@ window.HRA = {
    ],
    "cas": "Václav s Karlem zkoušejí s dětmi: „Projít, cedule, zamknout.“",
    "cestou": {
-    "H": "Teď pomalu. Až se zhasne, bude nás někdo potřebovat.",
+    "H": "Teď pomalu. Kdo pospíchá, ten nic neuvidí.",
     "K": "Měl jsem mu to říct? Já to slíbil."
    }
   },
@@ -5056,6 +5672,18 @@ window.HRA = {
      "Tak za osm minut jsou tady."
     ],
     [
+     "B",
+     "Teď už za sedm a půl."
+    ],
+    [
+     "M",
+     "Slečno Burešová."
+    ],
+    [
+     "B",
+     "Mně to pomáhá."
+    ],
+    [
      "*",
      "Přisunou dvě židle těsně k sobě."
     ]
@@ -5076,6 +5704,26 @@ window.HRA = {
     "E"
    ],
    "radky": [
+    [
+     "A",
+     "Řekl jste to někomu? O těch vratech?"
+    ],
+    [
+     "E",
+     "Ještě ne."
+    ],
+    [
+     "A",
+     "Proč?"
+    ],
+    [
+     "E",
+     "Já panu řediteli řekl, že je to rozumné. A on mi poděkoval. Za čtrnáct let mi ještě nikdo nepoděkoval."
+    ],
+    [
+     "*",
+     "Chvíli nic."
+    ],
     [
      "A",
      "Vyřídil byste mi něco?"
@@ -5300,7 +5948,7 @@ window.HRA = {
     ],
     [
      "A",
-     "Já vím. Viděla jsem, jak k tobě běží."
+     "Já vím. Viděla jsem, jak moc k tobě chce."
     ],
     [
      "*",
@@ -5551,7 +6199,8 @@ window.HRA = {
     ],
     [
      "@in",
-     "J"
+     "J",
+     "Jdi s cedulí rovnou ven na náměstí. Zdenka na tebe zavolá."
     ],
     [
      "*",
@@ -5571,7 +6220,8 @@ window.HRA = {
     ],
     [
      "@in",
-     "H"
+     "H",
+     "Počkej uvnitř u vrat, až Josef začne věšet ceduli. Pak se postav do dveří."
     ],
     [
      "*",
@@ -5599,7 +6249,7 @@ window.HRA = {
     ],
     [
      "H",
-     "Není. Řekla, že má hotovo."
+     "Není. Má hotovo. Musela mě předejít, když jsem zkoušel ty dveře."
     ],
     [
      "Z",
@@ -5689,7 +6339,8 @@ window.HRA = {
     ],
     [
      "@in",
-     "H"
+     "H",
+     "Jdi kolem ředitelny směrem k vratům. Vilém tě zastaví."
     ],
     [
      "*",
@@ -5718,6 +6369,10 @@ window.HRA = {
     [
      "H",
      "Projít, cedule, zamknout. Už jdu."
+    ],
+    [
+     "*",
+     "Václav: cestou k vratům zkoušej u dveří na chodbě kliky, u každé dvakrát. Dětem řekni: „Růžena už nás určitě předešla.“ Když budou tvrdit, že ne: „Ale jo. Jen jste koukali jinam.“"
     ],
     [
      "@out",
@@ -5749,11 +6404,15 @@ window.HRA = {
     ],
     [
      "V",
-     "Vypnul jsem proud, aby nebyla jiskra. A tak tam byla tma."
+     "Pak za rohem začalo hořet."
     ],
     [
      "V",
-     "Byla za rohem a já tam nedošel. Nevěděl jsem, co jí mám říct."
+     "Já nechal vypnout proud, aby nebyla jiskra. A tak tam byla tma."
+    ],
+    [
+     "V",
+     "Bylo to dvacet kroků a já tam nedošel. Nevěděl jsem, co jí mám říct."
     ],
     [
      "V",

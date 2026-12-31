@@ -20,8 +20,10 @@ let webStart = null;
 function prepocti() {
   const rucni = nacti('start');
   rychlost = 1; start = null; zdroj = '';
-  if (rucni && Date.now() - rucni.t < 3*3600e3) { start = rucni.t; rychlost = rucni.x || 1; zdroj = rucni.x > 1 ? 'zkouška' : 'telefon'; }
-  else if (webStart && Date.now() - webStart < 3*3600e3) { start = webStart; zdroj = 'web'; }
+  const bezi = (t, x) => (Date.now() - t)/60000*(x || 1)/blokMin*5 < 55;
+  if (rucni && rucni.stop) { if (rucni.stop === webStart || !webStart) return; }
+  else if (rucni && bezi(rucni.t, rucni.x)) { start = rucni.t; rychlost = rucni.x || 1; zdroj = rucni.x > 1 ? 'zkouška' : 'telefon'; }
+  if (start == null && webStart && bezi(webStart)) { start = webStart; zdroj = 'web'; }
 }
 // minuty hry od začátku, přepočtené na pětiminutové bloky; null = nehraje se
 const minuta = () => start == null ? null : (Date.now() - start)/60000*rychlost/blokMin*5;
@@ -29,6 +31,7 @@ const nazivo = () => { const m = minuta(); return m != null && m < 55; };
 const mmss = min => { const s = Math.max(0, Math.ceil(min*60*blokMin/5 - 1e-6)); return Math.floor(s/60)+':'+String(s%60).padStart(2,'0'); };
 const hod = t => new Date(t).toLocaleTimeString('cs', {hour:'numeric', minute:'2-digit'});
 async function nactiWeb() {
+  if (nacti('start') && !nazivo() && start) { prepocti(); if (start) kresli(); }
   try {
     const j = await (await fetch('start.json?t='+Date.now(), {cache:'no-store'})).json();
     const w = cti(j.start), b = +j.minutBlok || 5;
@@ -44,14 +47,15 @@ function radek(t) { return esc(t).replace(/\(([^)]*)\)/g, '<i>($1)</i>'); }
 function text(s, ja) {
   let od = 0, konec = s.radky.length;
   s.radky.forEach(([a, k], i) => { if (k === ja && a === '@in') od = i; if (k === ja && a === '@out') konec = i; });
+  const narazka = i => { const p = s.radky.slice(0, i).reverse().find(([a]) => a.length === 1 && a !== '*'); return p ? `Počkej, až ${krestni(p[0])} řekne: „${esc(p[1].replace(/\([^)]*\)\s*/g, ''))}“` : ''; };
   const h = (r, i) => {
     const [a, t] = r;
     if (a === '*') return `<p class="pozn">${esc(t)}</p>`;
-    if (a === '@in') return t === ja ? `<div class="vstup">Teď přicházíš ty</div>` : `<p class="pozn">→ Přichází ${krestni(t)}.</p>`;
+    if (a === '@in') return t === ja ? `<div class="vstup">Teď přicházíš ty. ${r[2] ? esc(r[2]) : narazka(i)}</div>` : `<p class="pozn">→ Přichází ${krestni(t)}.</p>`;
     if (a === '@out') return t === ja ? '' : `<p class="pozn">← ${krestni(t)} odchází.</p>`;
     return `<p class="r ${a === ja ? 'ja' : ''}"><b>${krestni(a)}</b>${radek(t)}</p>`;
   };
-  const cast = (a, b) => s.radky.slice(a, b).map(h).join('');
+  const cast = (a, b) => s.radky.slice(a, b).map((r, i) => h(r, a+i)).join('');
   if (!ja) return cast(0, s.radky.length);
   return (od ? `<details class="predtim"><summary>Co se tu dělo, než přijdeš</summary>${cast(0, od)}</details>` : '') + cast(od, konec)
     + (konec < s.radky.length ? `<div class="vstup">Teď odcházíš ty</div>` : '');
@@ -130,7 +134,7 @@ function tik() {
   if (m < 0) { cas.innerHTML = `<small>začátek za</small>${mmss(-m)}`; pr.style.width = 0; }
   else if (konec) { cas.innerHTML = '<small>konec</small>0:00'; pr.style.width = '100%'; }
   else { cas.innerHTML = `<small>zbývá</small>${mmss(zb)}`; pr.style.width = Math.min(100, (m-a)/(b-a)*100)+'%'; }
-  const minHry = 5/blokMin, spech = m >= 0 && zb <= minHry;
+  const kratka = b - a < 3, minHry = (kratka ? .5 : 1)*5/blokMin, spech = m >= 0 && zb <= minHry;
   document.body.classList.toggle('spech', spech);
   let cil = null, nadpis = '', popis = '';
   if (konec) { cil = 'radnice'; nadpis = 'Konec hry'; popis = 'Vystup z role a doveď děti na radnici.'; }
@@ -141,8 +145,8 @@ function tik() {
   } else if (spech) { nadpis = 'Závěrečné věty'; popis = 'Řekni dětem svoje poslední věty.'; }
   const klic = nadpis+ted;
   if (nadpis && tik.presun !== klic) {
-    tik.presun = klic; box.className = !cil ? 'maly' : '';
-    box.innerHTML = `<div><h2><span>${nadpis}</span><button data-mensi>${cil ? 'Zmenšit' : 'Zavřít'}</button></h2><p>${esc(popis)}</p>${cil ? mapa(tady, cil) : ''}</div>`;
+    tik.presun = klic; box.className = !cil || kratka ? 'maly' : '';
+    box.innerHTML = `<div><h2><span>${nadpis}</span><button data-mensi>${!cil ? 'Zavřít' : kratka ? 'Ukázat plánek' : 'Zmenšit'}</button></h2><p>${esc(popis)}</p>${cil ? mapa(tady, cil) : ''}</div>`;
     try { navigator.userActivation?.hasBeenActive && navigator.vibrate?.(120); } catch {}
   }
   if (!nadpis) tik.presun = '';
@@ -181,7 +185,7 @@ document.addEventListener('click', e => {
   else if ('pismo' in D) pismo(+D.pismo);
   else if ('start' in D) { const t = cti($('#zac').value); if (t) nastav({t}); }
   else if ('zkus' in D) nastav({t: Date.now() + 10000, x: +D.zkus});
-  else if ('stop' in D) { uloz('start', null); if (webStart) { uloz('start', {t: Date.now()-2.9*3600e3}); } nastavStop(); }
+  else if ('stop' in D) { uloz('start', webStart ? {stop: webStart} : null); nastavStop(); }
   else if ('odkaz' in D) { const o = odkaz(); $('#odk').textContent = o; navigator.clipboard?.writeText(o).then(() => $('#odk').textContent = 'Zkopírováno: '+o, () => {}); }
   else if ('mensi' in D) { const x = $('#presun'); if (x.classList.contains('maly')) { if (x.querySelector('.mapa')) { x.classList.remove('maly'); b.textContent = 'Zmenšit'; } else { x.dataset.zavreno = tik.presun; x.hidden = true; } } else { x.classList.add('maly'); b.textContent = 'Ukázat plánek'; } }
 });

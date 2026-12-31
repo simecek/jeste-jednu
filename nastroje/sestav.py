@@ -41,7 +41,8 @@ for c, r in enumerate((KOREN/'scenar/hra.txt').read_text('utf-8').splitlines(), 
     elif r.startswith('> '):
         k, t = r[2:].split(': ', 1); s['cestou'][k] = t
     elif r.startswith('@'):
-        a, k = r[1:].split(); s['radky'].append(['@'+a, k])
+        a, _, pokyn = r[1:].partition('|'); a, k = a.split()
+        s['radky'].append(['@'+a, k] + ([pokyn.strip()] if pokyn else []))
     else: chyby.append(f'řádek {c}: nerozumím „{r[:40]}“')
 
 for k, p in postavy.items():
@@ -71,4 +72,4 @@ data = dict(postavy=postavy, sceny=sceny)
     + json.dumps(data, ensure_ascii=False, indent=1) + ';\n', 'utf-8')
 print('V pořádku.', len(sceny), 'scén')
 for x in sceny.values() if '--slova' in sys.argv else []:
-    print(x['id'], x['misto'], sum(len(re.sub(r'\([^)]*\)', '', t).split()) for a, t in x['radky'] if a in KODY), 'slov', end=' · ')
+    print(x['id'], x['misto'], sum(len(re.sub(r'\([^)]*\)', '', t).split()) for a, t, *_ in x['radky'] if a in KODY), 'slov', end=' · ')

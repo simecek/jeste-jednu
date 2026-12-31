@@ -6,7 +6,7 @@
 #   * poznámka, nečte se
 #   ? co dělat, když zbývá čas
 #   > R: věta pro děti cestou na další místo
-#   @in J / @out H    kdo v tuhle chvíli přichází / odchází
+#   @in J / @out H    kdo v tuhle chvíli přichází / odchází (za | může být pokyn, kdy přijít)
 # Po úpravě spusť: python3 nastroje/sestav.py
 
 ## 1A | radnice | Továrna nekrachuje | V,Z,M,K,B,H,E,R,J
@@ -70,11 +70,17 @@ R: Vůbec. On mi jenom chodí spravovat stav. V pondělí, v úterý a včera.
 J: Je to složitá stav.
 R: Josefe, on je v pořádku!
 J: Já vím. Já ho spravil v pondělí.
+R: Tak co jsi na něm dělal včera?
+J: Díval jsem se.
+R: Na stav?
+J: Taky.
 * Otočí se k sobě. Josef si k ní přisedne.
 R: Hele, ale teď vážně. Hlídač říkal, že tam v noci někdo tkal. Víš, na kterém stavu? Na mém.
 J: Na tvém to nejde. Já jsem z něj večer sundal řemen.
 R: Tak ho někdo vrátil.
 J: Nevrátil. Je zamčený v moje skříňka. A bez řemene stav nejede. To je jako kolo bez řetězu.
+R: A co když ho někdo točil rukou?
+J: Celou řadu? To by ho ráno bolel ruka.
 R: Tak kdo mi tam udělal tohle? (ukáže látku) Tři červené stehy. Večer tam nebyly.
 J: To jsi nedělala ty?
 R: Ne. My ani červenou nit nemáme.
@@ -104,13 +110,19 @@ B: Na vás.
 V: Já zase nedostanu nic?
 B: Už druhý měsíc. Říkal jste, ať to dám ostatním a ať to nikdo neví.
 V: No a ví to někdo?
-B: (podívá se na děti) Teď už ano.
+B: (podívá se na děti) Teď už ano. Mám tam aspoň napsat, kdy vám to vrátíme?
+V: Až budeme mít.
+B: To není datum.
+V: Tak napište „brzy“.
+B: Na „brzy“ nemám kolonku.
 V: Ještě něco mi spočítejte. Kolik by nás stálo, kdybych dneska v pět všechno zastavil? Celou továrnu.
 B: V pět? My přece děláme do šesti.
 V: Já vím.
 B: To by nás stálo hodně. Kvůli čemu?
 V: Spočítejte to, prosím.
-B: A kdyby ty peníze z Jičína přišly hned teď? To byste taky zavřel?
+B: Osmdesát hodin mzdy a dva balíky plátna. Chcete to i s haléři?
+V: Stačí přibližně.
+B: Přibližně neumím. A kdyby ty peníze z Jičína přišly hned teď? To byste taky zavřel?
 V: Taky.
 * Vilém vstane a odejde.
 ? Albína zkouší děti: „Dvě výplaty po stu a tři po padesáti. Kolik to je? Správně, tři sta padesát. Můžete u mě začít v pondělí.“
@@ -127,7 +139,7 @@ Z: To vám taky nesmím říct. Že ráno našel v dílně ten obrázek.
 M: Jaký obrázek?
 * Zdenka si zakryje pusu.
 M: Zdenko.
-Z: Já ho neviděla! Byl utkaný na látce. Vystřihl ho ze stavu, dal si ho do kabátu a nikomu ho neukáže.
+Z: Já ho neviděla! Byl utkaný na látce, na Růženině stavu. Vystřihl ho, dal si ho do kabátu a nikomu ho neukáže.
 M: Mně ho ukáže.
 Z: Vám hlavně ne. To mi říkal dvakrát.
 M: A jak vypadal? Můj muž, ne obrázek.
@@ -140,6 +152,11 @@ Z: Tak se jí zeptáme!
 M: To nepůjde. Je dvacet let mrtvá.
 * Chvíli nic.
 Z: Já jsem vám to neměla říkat.
+M: Vy jste mi nic neřekla. Já to uhodla.
+Z: Opravdu?
+M: Opravdu. A kdyby se můj muž ptal, bavily jsme se o počasí.
+Z: A jaké bude?
+M: Doma? Dusno.
 ? Marie si ověří u dětí: „Všimli jste si, že můj muž něco tají? Já taky. A jak se to na něm pozná?“
 > Z: Vy jste nic neslyšeli, ano? Já jsem nic neřekla.
 > M: Podívám se do starých knih. Třeba si tu Annu jen pletu.
@@ -160,6 +177,10 @@ H: Protože jednou nestačí. Zkuste si to.
 H: Ještě jednou.
 * Karel vezme za kliku podruhé.
 H: Vidíte. A teď máte klid. No a ve čtvrt na osm slyším stav. Ťuk, ťuk, šššš.
+K: A co jste dělal?
+H: Stál jsem.
+K: A potom?
+H: Potom jsem ještě chvíli stál.
 K: Šel jste se tam podívat?
 H: Jistý pán tam nešel.
 K: Bál se?
@@ -187,6 +208,10 @@ E: Slečno! Nemohla byste na chvíli přestat?
 A: Můžu. Ale pak neuslyšíte nic.
 E: Kdo jste?
 A: Anna. Já tu tkám.
+E: A budete tu ještě dlouho?
+A: Jak dlouho potřebujete?
+E: Já tu čekám na ducha.
+A: Tak si sedněte. To může trvat.
 E: A neviděla jste tu ducha? Včera v noci tu prý někdo tkal.
 A: To jsem byla já.
 E: Ale bylo zamčeno.
@@ -219,6 +244,10 @@ K: Můžu si to vzít do novin?
 R: Nemůžete. A na tom stavu je ustřižený celý konec. Prý si ho vzal pan ředitel.
 K: Ředitel? K čemu?
 R: Mně nic neřekl. Dneska se mi vyhýbá.
+K: Jak se vyhýbá?
+R: Ráno mě uviděl na schodech, otočil se a šel zpátky nahoru.
+K: Třeba něco zapomněl.
+R: Třikrát?
 K: Kdy jste šla včera domů?
 R: Před šestou. Můžete se zeptat tety.
 K: Dobře. Kde ji najdu?
@@ -251,6 +280,10 @@ H: Ťuk, ťuk, šššš. A to šššš o kousek později.
 J: To je ta stav od Růženy. Od slečny Vítové. Ta se tak vždycky opozdí.
 H: Slečna Vítová?
 J: Ten stav!
+H: A jak víte, že se opozdí?
+J: Já ho pořád spravuju.
+H: A on se pořád opozdí?
+J: Já… já na tom pracuju.
 H: Napíšete mi to sem do knihy? Že jste ten řemen opravdu sundal. Ať si nemyslí, že jsem blázen.
 J: (píše) „Tři čtvrtě na šest, řemen sundán. Berger.“
 H: (píše) „Čtvrt na osm, stav jede. Hruška.“
@@ -283,6 +316,10 @@ Z: A co mám říkat ostatním?
 V: Že nic nevíte.
 Z: To já nic nevím.
 V: Výborně.
+Z: A kdyby se někdo ptal, kdo mi řekl, že nic nevím?
+V: Já.
+Z: (píše) „Nic nevím. Podepsán ředitel.“
+V: To nepište!
 ? Zdenka přečte vyhlášku dětem: „Kdybyste tohle četli na vratech, co byste si mysleli?“
 > Z: Proč by někdo vypínal proud v celé továrně?
 > V: Jdu se tam podívat ještě jednou. Třeba se mi to jen zdálo.
@@ -294,7 +331,9 @@ B: Sto dvacet sedm. Mám. Sto dvacet osm.
 M: Ze šestnáctého roku?
 B: Sto dvacet… Paní ředitelová. Teď musím začít znovu.
 M: Hledám jednu Annu.
-B: (otevře knihu) Anna Malá. Anna Velká.
+B: Příjmení?
+M: To si nepamatuju. Voněla mýdlem.
+B: To v knize nemám. (listuje) Anna Malá. Anna Velká.
 M: Ta moje byla tak prostřední.
 B: Anna Koutná.
 M: To je ona! Co je to u ní namalované?
@@ -305,10 +344,12 @@ M: Můj muž to dneska ráno vystřihl ze stavu.
 B: Dneska? Paní ředitelová, ona umřela v prosinci. Před dvaceti lety. Tady tatínek platil věnec.
 M: Já vím. Dala jsem jí do rakve svůj kapesník. Naučila mě na něm vyšívat.
 * Ticho.
-B: V knihách má všechno svůj řádek. Tohle ne.
-M: Zeptám se hlídače. Ten ji znal.
+B: V knihách má všechno svůj řádek. Tohle ne. Kdo ještě ty stehy zná?
+M: Já. A hlídač. Ten ji znal.
 B: Pan Hruška? Jak dobře?
 M: Měli se brát.
+B: To jsem nevěděla.
+M: On to nikomu neříká. Zajdu za ním.
 ? Albína dá dětem knihu a ústřižek: „Podívejte se vy, máte lepší oči. Je to stejné?“
 > B: Tkadlena, která je dvacet let mrtvá. Kam já to mám zapsat?
 > M: Nikdy na mě nekřičela. Ani když měla.
@@ -319,6 +360,10 @@ E: Slečno Anno, nezlobte se. Já bych potřeboval důkaz.
 A: Čeho?
 E: Že jste duch. Mohla byste projít zdí?
 A: Proč? Tady jsou dveře.
+E: Duchové přece chodí zdí.
+A: A co je za tou zdí?
+E: To nevím.
+A: Já taky ne. Ještě bych se tam ztratila.
 E: Nebo zmizet.
 A: A kdo by vám pak ukázal ten obrázek?
 E: Jaký obrázek?
@@ -331,6 +376,8 @@ E: Pokaždé?
 A: Zatím ano.
 E: A komu ten knoflík upadne?
 A: Zbytek pána se mi tam nevešel.
+E: Nemohla byste utkat ještě kousek nahoru? Aspoň klobouk?
+A: Já si to nevybírám.
 E: (dětem) Viděli jste dneska někoho se žlutou tužkou?
 * Počkej, co řeknou.
 A: Utkala jsem dva obrázky. Tohle je ten hezčí.
@@ -341,9 +388,11 @@ A: Ten má pan ředitel.
 > A: Ten druhý obrázek jsem tkát nechtěla. Ale ruce tkaly samy.
 
 ## 4A | náměstí | Pět kroků | R,J
-* Josef nabídne Růženě rámě. Růžena se rozhlédne.
+* Josef nabídne Růženě rámě.
+R: Tady? Na náměstí?
+J: Jen kousek. Támhle k rohu.
+* Růžena se rozhlédne.
 R: Tak jo. Ale jen kousek.
-J: Jen kousek.
 * Jdou zavěšení a oba nahlas počítají kroky: jedna, dva, tři, čtyři, pět. Růžena se ho pustí a odskočí.
 J: Co je?
 R: Teta! …Ne. To není ona.
@@ -355,6 +404,8 @@ J: A co jsi řekla?
 R: Nic.
 J: Vůbec nic?
 R: Že jsi mi přišel spravit stav.
+J: To jsi jí řekla i v úterý.
+R: Nic lepšího mě nenapadlo.
 * Ticho.
 J: Já o tobě napsal mamince. Chce ti uplést rukavice. Ptá se, jak velkou máš ruku.
 * Natáhne ruku. Růžena mu skoro podá svoji, pak se rozhlédne a schová ji za záda.
@@ -384,8 +435,12 @@ K: Ruka. Žlutá tužka. Knoflík. To jste nakreslil teď pod stolem.
 E: To není kreslené. To je utkané! Od včerejška! Tady ti lidé to viděli dřív než vy.
 K: (dětem) Je to pravda? Viděl to někdo z vás předtím?
 * Počkejte, co děti řeknou.
+K: Tak těm jste musel zaplatit.
+E: Čím? Já mám jen chleba.
 K: Kdo vám to dal?
 E: Slečna Anna v dílně. Tká věci, které se teprve stanou.
+K: A co bude dál? Upadne mi celý rukáv?
+E: To nevím. U knoflíku ten obrázek končí.
 K: Můžu s ní mluvit?
 E: Můžete. Jen jí neříkejte, ať projde zdí.
 ? Karel chce, aby Emanuel uhodl, co má v kapse. Emanuel hádá: „Druhou tužku?“ Karel ji neochotně vytáhne.
@@ -401,6 +456,10 @@ B: Práce máme do Vánoc.
 Z: „Z technických důvodů.“
 B: Z jakých?
 Z: To se píše vždycky, když nikdo neví!
+B: Tak napište, že nikdo neví.
+Z: „Z důvodů, které nikdo neví, dnes končíme v pět.“
+B: To je zatím nejpřesnější.
+Z: To nemůžu dát na vrata!
 B: Kdo to nařídil?
 Z: Pan ředitel.
 B: Tak napište, že pan ředitel.
@@ -430,7 +489,9 @@ H: Trochu.
 M: Nosil jste jí každý večer horkou bramboru.
 H: Trochu jsem ji znal a měla hlad.
 M: V kapse. Aby nevystydla.
-H: Na jaře jsme se měli brát.
+H: Jednou jsem dal i vám.
+M: Já vím. Pak jsem za vámi chodila každý den.
+H: Musel jsem nosit dvě. Na jaře jsme se měli brát.
 * Chvíli nic.
 M: (ukáže ústřižek) Tohle bylo dneska ráno na stavu.
 H: To je její. To jsou její stehy.
@@ -438,13 +499,15 @@ M: Pane Hruško, kdo tam včera v noci tkal?
 H: Já jsem na ni zavolal: „Anno, nech toho.“ Jen tak. Ze zvyku.
 M: A co ona?
 H: Nechala toho.
+M: Takže vás poslechla?
+H: Poprvé v životě.
 M: Tak se za ní běžte podívat!
 H: Když já se bojím.
 M: Že tam bude?
 H: Že tam nebude.
 ? Naučte děti rytmus. Půlka dělá „ťuk, ťuk“, druhá „šššš“.
 > H: Půjdete se mnou až dozadu, že jo? Já tam sám nechodím.
-> M: Růžena našla ty stehy na svém stavu. S tou musím mluvit.
+> M: Byl to Růženin stav. S tou musím mluvit.
 
 ## 4E | tkalcovna | Je tu nějak průvan | V,A
 * Vilém Annu nevidí ani neslyší. Mluví jen s dětmi. Anna sedí vedle něj a odpovídá mu.
@@ -457,6 +520,10 @@ V: Prostě nikdo.
 A: No dobře.
 V: Vidíte? To jsou naše vrata. Poznal jsem je podle toho křivého prutu.
 A: S tím byla práce.
+V: Přišel jsem sem ráno první. Ještě byla tma.
+A: Já vím. Lekl jste se a řekl jste ošklivé slovo.
+V: Naštěstí mě nikdo neviděl.
+A: Ne.
 V: A tady za nimi je Růžena. Naše tkadlena. Všechno kolem ní je červené. Co to podle vás je?
 * Počkejte, co děti řeknou.
 V: Já si to myslím taky. Oheň.
@@ -474,7 +541,7 @@ V: Půjdu se zeptat toho spiritisty. Ten aspoň něco uslyší.
 > A: On není zlý. Jen mě neslyší.
 
 ## 5A | hospoda | Dobrý den, slečno | R,M
-M: Růženo! Hledám tě. Ukaž mi tu látku. Počkej, ty brečíš?
+M: Růženo! Hledám tě. To byl tvůj stav, co v noci jel, viď? Počkej, ty brečíš?
 R: Ne.
 M: Tak proč ti teče nos?
 R: Je tu zima.
@@ -487,11 +554,16 @@ M: A stydíš?
 R: Za sebe.
 M: Tak mu to řekni. Zkus to na mně, já budu on. (hlubokým hlasem) Dobrý den, slečno.
 R: Takhle nemluví!
-M: (ještě hlouběji) Dobrý den, slečno.
+M: A jak mluví?
+R: Hezky.
+M: (ještě hlouběji) Hezký den, slečno.
+* Růžena se směje. Pak se nadechne.
 R: Promiň. Já se nestyděla za tebe. Styděla jsem se za sebe.
 M: Odpouštím ti. No vidíš, a máš to.
 * Růžena vstane.
-M: Ještě ty stehy. Tohle dělala jedna tkadlena, Anna. Je dvacet let mrtvá.
+M: Ještě něco. (ukáže ústřižek) Tohle bylo ráno na tvém stavu.
+R: Ty stehy! Já je mám taky. (ukáže látku) Kdo to dělal?
+M: Jedna tkadlena. Anna. Je dvacet let mrtvá.
 R: Mrtvá? A co dělala na mém stavu?
 M: Nevím. Ale nebuď dneska v dílně sama. Slib mi to.
 R: Dobře. Nebudu tam sama.
@@ -505,7 +577,12 @@ J: Proč?
 Z: Doufala jsem, že to víte vy.
 J: Já ne. Kdo to chce?
 Z: Pan ředitel. Ještě vám to řekne sám. Je to těžké?
-J: Ne. Tady je páka. Dolů, a je tma. (vytáhne ceduli) A pak pověsím tohle.
+J: Ne. Tady je páka. Dolů, a je tma.
+Z: Můžu si na ni sáhnout?
+J: Můžete. Ale ne dolů.
+* Zdenka se jí opatrně dotkne jedním prstem.
+Z: Je studená.
+J: (vytáhne ceduli) A pak pověsím tohle.
 Z: (čte) „Nezapínat.“ Sem?
 J: Ne, ven na vrata. Tam je druhá vypínač. Kdyby ho někdo zapnul, je proud zpátky.
 Z: (píše) Páka. Cedule na vrata. Konec.
@@ -529,6 +606,9 @@ V: Pane Kříži, vy jste odborník?
 E: Čtrnáct let.
 V: Výborně. A jak to obvykle dopadá?
 E: Obvykle nikdo nepřijde a já jdu domů.
+V: A co za to berete?
+E: Nic.
+V: To je dobře. Já totiž nic nemám.
 * Vilém rozloží obrázek.
 E: To jsou vrata. A za nimi… to je oheň?
 V: A v něm Růžena. Znám ji od malička. Nosila nám mléko.
@@ -543,6 +623,8 @@ E: Co uděláte?
 V: V pět vypnu proud a všechny pošlu domů. A pak nechám hned zamknout. Když bude Růžena venku a vrata zamčená, nemůže se dostat dovnitř. A když není uvnitř, nemůže se jí nic stát.
 E: To zní rozumně.
 V: Že ano?
+E: Já bych to udělal taky tak.
+V: Děkuju. To jsem potřeboval slyšet.
 ? Vilém se dětí zeptá: „Co byste udělali vy? Vypnout, nebo nechat?“ Ať řeknou cokoli, poděkuje a vypne proud stejně.
 > E: Kdybych panu novináři o tom knoflíku řekl předem, upadl by mu taky?
 > V: Proud, domů, zamknout. To musí stačit.
@@ -560,9 +642,13 @@ K: Tak to můžu napsat!
 B: Když to napíšete zítra, Jičín si to přečte. Lekne se a nezaplatí. A bude to pravda. Ale kvůli vám.
 * Karel přestane psát.
 K: To je teda zvláštní.
-B: Slíbíte mi, že do pondělí počkáte?
+B: Tak to s penězi chodí.
+K: A když nenapíšu nic?
+B: Tak možná zaplatí a za týden tu nebude o čem psát. Slíbíte mi, že do pondělí počkáte?
 K: Slíbím. (zavře sešit) A teď bez sešitu. Proč se dneska končí v pět?
 B: Nevím.
+K: A kdybyste měla hádat?
+B: Já nehádám. Já počítám.
 K: Kvůli penězům?
 B: Ptala jsem se ho. Prý by zavřel, i kdyby je měl.
 K: Takže se bojí něčeho jiného.
@@ -583,6 +669,10 @@ H: To včera jsi byla ty.
 A: Byla. A ty jsi na mě křičel.
 H: Já nekřičel. Já se bál.
 A: Ty se bojíš nahlas.
+H: Kde jsi celou dobu byla?
+A: Tady. Ty chodíš jenom ke dveřím.
+H: Já myslel, že tu nikdo není.
+A: Já vím. Vždycky jsi to řekl nahlas. „Nikdo tu není.“
 * Usmějí se.
 H: Víš, co jsi mi řekla naposled? Stál jsem ve dveřích a říkal: „Pojď, už zamykám.“
 A: „Ještě jednu řadu.“
@@ -609,6 +699,8 @@ R: Tak to zkusím sama. Promiň. Já se nestyděla za tebe. Styděla jsem se za 
 J: Já jsem se zlobil.
 R: Já vím. Moc?
 J: Dvacet minut.
+R: To je na tebe hodně.
+J: Já se chtěl zlobit hodinu. Ale nevydržel jsem to.
 R: A teď?
 J: Už jen trochu. (podívá se na hodinky) Tak minutu.
 * Oba čekají a dívají se na hodinky.
@@ -644,7 +736,9 @@ M: Proč jsi mi to neřekl?
 V: Abys neměla strach.
 M: A ty nemáš?
 V: Já ho mám od rána za oba.
-M: Řekl jsi to Růženě?
+M: Tak proto sis ráno osolil kávu.
+V: Tys to viděla?
+M: Vypil jsi ji celou. Řekl jsi to Růženě?
 V: Jak? „Dobré ráno, slečno, mám o vás ošklivý obrázek“?
 M: Třeba tak!
 V: Nevím, co jí mám říct. Tak se jí celý den vyhýbám.
@@ -664,7 +758,9 @@ M: Já ji radši půjdu najít.
 Z: Pane Hruško, pomozte mi. V pět mají jít všichni domů a já musím vědět, kdo odešel. Vy budete tkadlena.
 H: Já?
 Z: Paní Jandová. A já jsem vrata.
-H: (vysokým hlasem) Na shledanou, slečno! Mám hotovo!
+H: A jaká je ta paní Jandová?
+Z: Větší než vy. A víc mluví.
+H: Víc než já? To bude dřina. (vysokým hlasem) Na shledanou, slečno! Mám hotovo!
 Z: Na shledanou, paní Jandová. (udělá čárku) Hotovo. Výborně.
 * Václav projde kolem ní, otočí se a po špičkách se jí vrátí za záda.
 Z: To jde dobře. Kdo je další?
@@ -691,6 +787,8 @@ B: Jídlo?
 E: Přinesl jsem si chleba.
 B: Cesta?
 E: Přišel jsem pěšky. Ze Semil.
+B: To jste musel vyjít hned ráno.
+E: V telegramu stálo „ihned“.
 B: Tak vás nemám kam zapsat.
 E: To se mi stává.
 B: A mluvil jste tu s nějakým duchem? Mám tu kolonku „výsledek“.
@@ -707,6 +805,9 @@ B: Pane Kříži, a byl tam ještě někdo?
 E: Koho hledáte?
 B: Tatínka. Dělal účetního přede mnou.
 E: Neviděl jsem ho. Mrzí mě to.
+B: On by se stejně ukázal jenom v pracovní době.
+E: Teď je pracovní doba.
+* Albína se rozhlédne po hospodě. Nic.
 B: To nic. Kdybyste ho potkal, řekněte mu, že mi to vychází.
 ? Albína zapíše do výdajů i děti: „Jméno? A co jste nás stáli?“
 > E: Tři čárky a očko. Teď už to víme jistě.
@@ -727,7 +828,9 @@ K: Vy toho teda moc nevíte.
 A: Vím, co utkám. Včera to byl váš knoflík a oheň.
 * Karel zvedne hlavu od sešitu.
 K: Jaký oheň?
-A: Tady. Ten obrázek má pan ředitel. Je na něm Růžena.
+A: Tady v dílně. Ten obrázek má pan ředitel.
+K: Viděl ho ještě někdo?
+A: Pár lidí. Každý z nich to ví a nikdo to pořádně neřekl nahlas.
 K: Proto dneska zavírá v pět!
 A: Ano.
 K: A to se opravdu stane?
@@ -757,6 +860,10 @@ R: Neřeknete to nikomu?
 B: Poradím vám. Kdyby se vás někdo ptal, řekněte, že máte hotovo. To je pravda a nikdo se nebude ptát dál.
 R: „Mám hotovo.“
 B: Vidíte, jak to jde.
+R: A kdyby se ptali dvakrát?
+B: Tak to řekněte dvakrát.
+R: Mám hotovo, mám hotovo.
+B: Takhle ne. To je podezřelé.
 R: Děkuju!
 B: Růženo, a nebojíte se tam? Kvůli té Anně?
 R: Vy o ní taky víte?
@@ -774,7 +881,9 @@ K: A včera jel.
 J: Jel.
 K: Můžu to takhle napsat?
 J: Jestli vám to někdo vytiskne.
-K: Co to nesete?
+K: Šéf mi řekne, že jsem pil.
+J: A pil jste?
+K: Kafe. Co to nesete?
 J: V pět vypnu proud. A tohle pověsím ven na vrata.
 K: A pak máte padla.
 J: Pak se ještě vrátím dovnitř.
@@ -787,7 +896,13 @@ K: Kvůli kladivu si nikdo nepíská.
 J: Čeká na mě v dílna. Nikdo to nesmí vědět. Kvůli tetě.
 K: Vaší?
 J: Její.
-K: (zavře sešit) Já jsem novinář. (chvíli přemýšlí) Nikomu to neřeknu. Slibuju.
+K: A co proti vám má?
+J: Že jsem z Liberec a Němec.
+K: A té slečně to vadí?
+J: Té vadí jenom to kladivo.
+K: A budete tam dlouho?
+J: Pět minut.
+K: Tak to se nic stát nemůže. (zavře sešit) Já jsem novinář. (chvíli přemýšlí) Nikomu to neřeknu. Slibuju.
 J: Opravdu?
 K: Dneska už druhý slib. Já se tady úplně zkazím.
 ? Karel nechá slíbit i děti: „Zvedněte ruku. Nikomu ani slovo o kladivu.“
@@ -814,7 +929,11 @@ V: V dílně. Stačí jedna jiskra a bavlna chytne. Když vypnu proud, žádná 
 Z: Proč jste to neřekl?
 V: Protože byste se ptala, odkud to vím.
 Z: Odkud to víte?
-V: Vidíte. Hlavně ohlídejte ten seznam. V pět musí být každý venku.
+V: Vidíte.
+Z: Já se budu ptát, dokud mi to neřeknete.
+V: Viděl jsem to na obrázku. A teď si myslíte, že jsem se zbláznil.
+Z: To si myslím od rána. Ale píšu dál.
+V: Hlavně ohlídejte ten seznam. V pět musí být každý venku.
 Z: Mám na to dva sloupce.
 V: To jsem rád. Jdu za hlídačem.
 ? Zdenka přečte dětem celý příkaz: „Je v tom všechno? Nechybí tam něco?“
@@ -830,6 +949,8 @@ H: Každou noc.
 E: A nebojíte se?
 H: Bojím. Ale dostávám za to zaplaceno. A vy?
 E: Já se taky bojím. Ale zadarmo.
+H: To jste si teda vybral povolání.
+E: To říkala i maminka.
 * Václav mu ukáže lampu.
 H: Tady je knot, tady petrolej. Drží se za ouško. A nikdy se nesmí postavit k látce.
 E: Proč?
@@ -857,7 +978,12 @@ A: To jsi říkala vždycky, když jsi ztratila kapesník.
 M: Ten jsem ti dala…
 A: Mám ho pořád. Ty stehy máš křivé.
 M: Bylo mi dvanáct!
-* Zasmějí se. Pak Marie zvážní.
+* Zasmějí se.
+M: A co tu celou dobu děláš?
+A: Tkám.
+M: Dvacet let?
+A: Uteklo to.
+* Marie zvážní.
 M: Anno, ten obrázek. Ten oheň. To jsi utkala ty?
 A: Já. Aby si toho někdo všiml.
 M: Tak to řekni Růženě!
@@ -881,6 +1007,10 @@ R: Ne. Mám čárku na tom seznamu?
 Z: Vítová… Máte. „Má hotovo.“
 R: A ten druhý sloupec?
 Z: „Odešla.“ Ten vyplním, až projdete vraty.
+R: A jak to poznáte?
+Z: Podívám se na vás a udělám čárku.
+R: A když se zrovna dívat nebudete?
+Z: Já se dívám pořád.
 R: A kdybych procházela trochu později?
 Z: O kolik?
 R: O chvilku.
@@ -890,6 +1020,10 @@ Z: Na koho?
 R: Na Josefa.
 Z: Na toho smutného strojníka?
 R: On už není smutný.
+Z: A kde na něj čekáte?
+R: V dílně.
+Z: Tam? Pan ředitel se bojí, že by tam mohlo chytnout od jiskry. (chvíli přemýšlí) Ale v pět nepůjde proud. Tak to snad nevadí.
+R: Jen pět minut.
 * Zdenka se usměje. Pak se podívá do seznamu.
 Z: Dobře. Napíšu si: „Vítová, hotovo, ještě uvnitř.“ A podtrhnu to.
 R: A neřeknete to nikomu?
@@ -914,6 +1048,8 @@ M: No vida. To jste vy!
 J: Kdo jsem?
 M: Znáte Růženu Vítovou?
 J: (opatrně) Z dílny. Trochu.
+M: Jak trochu?
+J: Vím, kde sedí.
 M: Josefe. Já to vím.
 J: Aha.
 M: Máte ji rád?
@@ -927,6 +1063,8 @@ J: To vám slíbím rád. Vypnu proud, pověsím ceduli a jdu pro ni.
 M: A pak přijďte oba do hospody. Čekám vás s večeří.
 J: Oba? Před lidmi?
 M: Před polévkou.
+J: A co když potkáme její tetu?
+M: Tetu nechte na mně. S tetou jsem chodila do školy.
 ? Marie nechá děti, ať se taky chytí mříže a tváří se nešťastně. Josef vybere, komu to šlo nejlíp.
 > J: Tak jsem to slíbil. Teď už ji musím odvést.
 > M: Odvede ji. No vidíte. Tak je to vyřešené.
@@ -943,7 +1081,11 @@ H: A kdybyste něco chtěl?
 V: Tak mi řeknete, že jsem to zakázal.
 H: To se mi nelíbí, pane řediteli.
 V: Mně taky ne. Ale když bude zamčeno, nikdo se tam nedostane. A kdo tam není, tomu se nic nestane.
-H: A co když tam někdo zůstane?
+H: A co by se mělo stát?
+V: Na to se mě dneska ptá každý.
+H: A co jim říkáte?
+V: Že nic.
+H: Aha. Tak to bude něco velkého. A co když tam někdo zůstane?
 V: Od toho jste tu vy. Projdete celou dílnu, až dozadu. Pak cedule. Pak zamknout. Zopakujte to.
 H: Zamknout, cedule, projít.
 V: Obráceně!
@@ -979,6 +1121,10 @@ K: To není možné. Já jsem s ní mluvil.
 B: Pan Kříž taky.
 * Karel se podívá na svůj rukáv.
 K: Tak ten knoflík nebyl trik.
+B: Co vám ještě řekla?
+K: Že chce mít v novinách hezky napsané jméno.
+B: Tak si ho opište odtud. Tatínek psal krásně.
+* Karel opisuje jméno z knihy.
 B: Co budete dělat?
 K: Půjdu k vratům. Chci na vlastní oči vidět, že odejdou všichni.
 B: To je první rozumná věta, kterou jste dneska řekl.
@@ -990,12 +1136,16 @@ B: To je první rozumná věta, kterou jste dneska řekl.
 A: Postavte se tam. A chyťte se mříže.
 E: Tady žádná mříž není.
 A: Tady žádná slečna taky není, a mluvíte se mnou.
-* Emanuel zvedne ruce, jako by držel mříž.
+* Emanuel zvedne ruce, jako by držel mříž. Pozor: „Utečte“ doopravdy nekřič, ať se nikdo na chodbě nelekne.
 E: Takhle?
 A: Ano. Vy jste ten kluk z obrázku a já jsem Růžena. Co vidíte?
 E: Vás. A za vámi hoří.
 A: Co uděláte?
 E: Zavolám: „Utečte!“
+A: To jsem skoro neslyšela.
+E: Utečte!
+A: Ještě víc.
+E: (co nejhlasitějším šeptem) Utečte!!!
 A: Proč?
 E: Protože za vámi hoří!
 A: Já to nevidím. Stojím k tomu zády.
@@ -1029,6 +1179,8 @@ R: A proč jsi mi ji nevrátil?
 J: Vracel. V pondělí. V úterý. Včera. Ale vždycky tam byla paní Jandová.
 R: Tak proto tolik oprav!
 J: Ten stav je opravdu v pořádku.
+R: Paní Jandová si myslí, že jsi hrozný strojník.
+J: Já vím. V úterý mi radila.
 * Zasmějí se.
 R: Josefe, zítra půjdeme přes náměstí. Prostředkem. A až potkáme tetu, tak jí řeknu: „To je Josef. Mám ho ráda.“
 J: Řekni to ještě jednou.
@@ -1042,7 +1194,7 @@ J: Šest!
 R: Tak už běž. Já tu počkám.
 @out J
 * Josef odejde za roh k ředitelně. Růžena si zkouší rukavici a tiše si opakuje „To je Josef. Mám ho ráda.“
-? Než Josef přijde, Růžena se dětí ptá: „Co byste řekli vy, kdyby na vás někdo čekal?“
+? Až Josef odejde, Růžena se dětí zeptá: „Jak to mám té tetě říct? Zkuste to za mě.“
 
 ## 9B | ředitelna | Slyšel to? | V,Z,J
 Z: Pane řediteli, ten příkaz ještě musíte podepsat.
@@ -1062,8 +1214,8 @@ V: Tak jsou spolu. To je dobře. To je dobře, že ano? Půjdou spolu ven.
 Z: Mám pro ně dojít?
 V: Nechte je. On musí jít tudy. Řeknu mu to.
 * Čekejte. Až se za rohem objeví Josef, Vilém pokračuje. Josef čeká, dokud neuslyší svoje jméno.
-@in J
 V: Josefe!
+@in J
 V: Do strojovny! Vypněte proud! A ceduli ven!
 J: Proud a ceduli ven.
 * Josef kývne a rychle jde ke strojovně. Neotáčí se.
@@ -1094,6 +1246,8 @@ K: Že se dneska může něco stát. Máte strach?
 H: Já mám strach pořád. Proto teď vezmu lampu a dojdu až dozadu.
 K: A je tam ještě někdo?
 H: Jen Růžena něco dodělává. Pošlu ji domů.
+K: A opravdu ji pošlete domů?
+H: Opravdu. Hned jak tam dojdu.
 * Karel se nadechne, pak zase zavře pusu.
 H: Copak?
 K: Nic. Slíbil jsem, že to nikomu neřeknu.
@@ -1103,7 +1257,7 @@ H: Stoupněte si ven před vrata. Dosvědčíte mi, že jsem zamkl.
 K: Dvakrát?
 H: No vidíte, jak jste se to naučil.
 ? Václav s Karlem zkoušejí s dětmi: „Projít, cedule, zamknout.“
-> H: Teď pomalu. Až se zhasne, bude nás někdo potřebovat.
+> H: Teď pomalu. Kdo pospíchá, ten nic neuvidí.
 > K: Měl jsem mu to říct? Já to slíbil.
 
 ## 9D | hospoda | Pro pět | M,B
@@ -1131,12 +1285,20 @@ B: My jsme jí to teda poradily.
 M: Josef mi slíbil, že ji odvede. Vypne proud, pověsí ceduli a jde pro ni.
 B: To je tak osm minut.
 M: Tak za osm minut jsou tady.
+B: Teď už za sedm a půl.
+M: Slečno Burešová.
+B: Mně to pomáhá.
 * Přisunou dvě židle těsně k sobě.
 ? Děti pomůžou prostřít a rozhodnou, kdo bude sedět vedle koho.
 > M: Počkáme tady. Odtud uvidíme, až půjdou.
 > B: Osm minut. Já to budu počítat.
 
 ## 9E | strojovna | Málo soli | A,E
+A: Řekl jste to někomu? O těch vratech?
+E: Ještě ne.
+A: Proč?
+E: Já panu řediteli řekl, že je to rozumné. A on mi poděkoval. Za čtrnáct let mi ještě nikdo nepoděkoval.
+* Chvíli nic.
 A: Vyřídil byste mi něco?
 E: Vzkaz ze záhrobí? Slečno Anno, na tohle čekám čtrnáct let! (hledá tužku) Prosím. Diktujte.
 A: Je to pro pana Hrušku.
@@ -1193,7 +1355,7 @@ A: Taky jsem jednou na někoho čekala. A říkala jsem si: ještě jednu řadu.
 R: A přišel?
 A: Šel napřed. Nevěděl, že čekám.
 R: Josef přijde.
-A: Já vím. Viděla jsem, jak k tobě běží.
+A: Já vím. Viděla jsem, jak moc k tobě chce.
 * Hrajte pomalu, máte čas. Když ho zbývá moc, ukazuje Anna Růženě steh s očkem.
 * Minutu před koncem si Růžena přitáhne látku pod bradu. Anna se lekne.
 A: Takhle. Přesně takhle stojíš na tom obrázku.
@@ -1251,19 +1413,19 @@ K: Tak to víme oba.
 Z: A ví to pan Hruška?
 K: Ten? Ten to neví.
 * Čekejte na Josefa. Ptejte se dětí, koho dneska viděly odcházet.
-@in J
+@in J | Jdi s cedulí rovnou ven na náměstí. Zdenka na tebe zavolá.
 * Josef projde zevnitř ven s cedulí.
 Z: Pane Bergere! Máte vzít Růženu s sebou! Pan ředitel to na vás ještě volal!
 J: To jsem neslyšel. Já pro ni stejně jdu. Jen pověsím tu cedule.
 * Josef věší ceduli na vrata, zvenku. Dělá to pomalu, dokud neuvidí Václava. Může si říct dětem o provázek.
-@in H
+@in H | Počkej uvnitř u vrat, až Josef začne věšet ceduli. Pak se postav do dveří.
 * Václav přijde zevnitř a postaví se do dveří.
 J: Tak. Visí.
 H: Projít. Cedule. Zamknout. (otočí pomyslným klíčem a dvakrát vezme za kliku)
 J: Pane Hruško, pusťte mě zpátky. Jdu pro Růženu.
 H: Nemůžu. Nikoho dovnitř. Pan ředitel to zakázal.
 J: Ale ona tam je!
-H: Není. Řekla, že má hotovo.
+H: Není. Má hotovo. Musela mě předejít, když jsem zkoušel ty dveře.
 Z: Pane Hruško! Hotovo není pryč!
 * Ticho.
 H: Ježíšmarjá. A já jí tam nechal lampu.
@@ -1284,7 +1446,7 @@ V: Já vám ukážu, čeho se celý den bojím. (rozloží obrázek) Poznáváte
 * Nech děti mluvit.
 V: Tohle je Růžena. A tohle je Josef. To vím teprve chvíli.
 V: Znám ji od malička. Nosila nám mléko. Jednou mi ho nalila do klobouku. Já se smál a ona brečela.
-@in H
+@in H | Jdi kolem ředitelny směrem k vratům. Vilém tě zastaví.
 * Jde kolem Václav, z dílny k vratům. Vilém ho zastaví. Když Václav nejde, tuhle část vynech.
 V: Pane Hruško! Je tam ještě někdo?
 H: Jen Růžena. Ale má hotovo, už se balí.
@@ -1292,6 +1454,7 @@ V: A Josef?
 H: Ten šel pověsit ceduli.
 V: Zaplaťpánbůh.
 H: Projít, cedule, zamknout. Už jdu.
+* Václav: cestou k vratům zkoušej u dveří na chodbě kliky, u každé dvakrát. Dětem řekni: „Růžena už nás určitě předešla.“ Když budou tvrdit, že ne: „Ale jo. Jen jste koukali jinam.“
 @out H
 * Václav odejde k vratům.
 V: Slyšeli jste. Už se balí. Tak co jí řeknu, až půjde kolem? Poraďte mi.
@@ -1299,8 +1462,9 @@ V: Slyšeli jste. Už se balí. Tak co jí řeknu, až půjde kolem? Poraďte mi
 V: Nikdo nejde. Je to za rohem. Dvacet kroků. Mohl bych tam dojít.
 * Vstaň. Udělej krok k rohu a zastav se.
 * Minutu před koncem se otoč k dětem:
-V: Vypnul jsem proud, aby nebyla jiskra. A tak tam byla tma.
-V: Byla za rohem a já tam nedošel. Nevěděl jsem, co jí mám říct.
+V: Pak za rohem začalo hořet.
+V: Já nechal vypnout proud, aby nebyla jiskra. A tak tam byla tma.
+V: Bylo to dvacet kroků a já tam nedošel. Nevěděl jsem, co jí mám říct.
 V: Pan Hruška pak porušil můj příkaz. V pátek jsem mu přidal.
 
 ## 10F | hospoda | Dva a tři | M,B

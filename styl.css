@@ -1,8 +1,7 @@
 @font-face{font-family:Josefin;src:url(pisma/josefin-latin-ext.woff2) format("woff2");font-weight:100 700;unicode-range:U+0100-02BA,U+1E00-1E9F}
 @font-face{font-family:Josefin;src:url(pisma/josefin-latin.woff2) format("woff2");font-weight:100 700;unicode-range:U+0000-00FF,U+2013-2026}
-:root{color-scheme:light dark;--bg:light-dark(#fff,#14171d);--ink:light-dark(#171b24,#f1f1ee);--tise:light-dark(#5a6272,#a5adbb);
- --cer:light-dark(#a81c28,#a81c28);--moje:light-dark(#fbe3e3,#4b1a20);--mojeink:light-dark(#7d0f1a,#ffdcdc);--plocha:light-dark(#eceff4,#222731);--cara:light-dark(#cfd5df,#3a4150);
- --zed:light-dark(#2c3750,#b9c3d6);--tady:light-dark(#f3b9bb,#7c1f2a);--sipka:light-dark(#a81c28,#ff8c8c);--v:1}
+:root{color-scheme:light;--bg:#fff;--ink:#171b24;--tise:#5a6272;--cer:#a81c28;--moje:#fbe3e3;--mojeink:#7d0f1a;--plocha:#eceff4;--cara:#cfd5df;--zed:#2c3750;--tady:#f3b9bb;--sipka:#a81c28;--v:1}
+@media screen and (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#14171d;--ink:#f1f1ee;--tise:#a5adbb;--cer:#a81c28;--moje:#4b1a20;--mojeink:#ffdcdc;--plocha:#222731;--cara:#3a4150;--zed:#b9c3d6;--tady:#7c1f2a;--sipka:#ff8c8c}}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
 html{-webkit-text-size-adjust:100%}
