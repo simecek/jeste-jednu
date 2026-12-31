@@ -40,10 +40,10 @@ s sebou: složený obrázek ruky (najdeš ho tady v aplikaci), starý kapesník.
 ticho: Já mám času dost. Povídejte vy.
 
 [Z] Zdenka Šímová, tajemnice
-Jsi Zdenka a pracuješ v kanceláři pana ředitele. Máš ráda pořádek, ořezané tužky a seznamy. Co ti ředitel nadiktuje, to napíšeš. Když to nedává smysl, zeptáš se ještě jednou.
-Dnes nedává smysl skoro nic. Lidé se tě ptají, co se děje, a ty nerada říkáš, že nevíš. Všimneš si věcí, které ostatní přehlédnou. Jen si nejsi vždycky jistá, jestli je máš říct nahlas.
+Jsi Zdenka a u pana ředitele pracuješ teprve druhý týden. Chceš všechno udělat správně, takže to občas popleteš. Po večerech čteš detektivky a doufáš, že se i v Lomnici jednou něco stane. Dneska se konečně něco děje!
+Vedeš si seznam podezřelých a máš na něm všechny kromě sebe. Mluvíš rychle a nadšeně. Tajemství udržet neumíš: nejdřív ho řekneš a teprve pak se lekneš. Kdo je pachatel, nevíš. Dokonce ani nevíš, co se stalo.
 s sebou: tužku, pár papírů, seznam se sloupci „Má hotovo“ a „Odešla“, malý ústřižek látky se třemi červenými stehy
-ticho: Vaše jméno, prosím? Jen ať to mám v seznamu.
+ticho: Kde jste byli včera ve čtvrt na osm? Jen se ptám.
 
 [B] Albína Burešová, účetní
 Jsi Albína. Počítat tě naučil tatínek, který v účtárně seděl před tebou. Víš na korunu přesně, kolik továrna má, kolik dluží a kdo si půjčil tužku a nevrátil ji.

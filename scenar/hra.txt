@@ -141,9 +141,9 @@ Z: Korunu.
 M: „Ženě nic neříkejte.“ To jsou tři koruny.
 Z: Ano.
 M: Takže můj muž zaplatil tři koruny, abych nic nevěděla. A teď to ví celá radnice.
-Z: To vám nesmím potvrdit.
-M: A proč zve spiritistu?
-Z: To vám taky nesmím říct. Že ráno našel v dílně ten obrázek.
+Z: Vy vyšetřujete? (vytáhne seznam) Já taky! Jsem tu teprve druhý týden a už mám případ!
+M: Výborně. Tak proč zve spiritistu?
+Z: To vám nesmím říct. Že ráno našel v dílně ten obrázek.
 M: Jaký obrázek?
 * Zdenka si zakryje pusu.
 M: Zdenko.
@@ -151,14 +151,17 @@ Z: Já ho neviděla! Byl utkaný na látce, na Růženině stavu. Vystřihl ho, 
 M: Mně ho ukáže.
 Z: Vám hlavně ne. To mi říkal dvakrát.
 M: A jak vypadal? Můj muž, ne obrázek.
-Z: Celý bílý. Třásly se mu ruce. Tak jsem mu radši vzala ty nůžky. A tohle mu upadlo na zem.
+Z: Celý bílý. Ruce se mu třásly. A držel nůžky! V detektivce by to byl vrah.
+M: V detektivce by uměl lhát.
+Z: Nůžky jsem mu radši vzala. A tohle mu upadlo na zem. Důkaz číslo jedna!
 * Dá Marii malý ústřižek. Jsou na něm tři červené stehy.
 M: Tři stehy a u posledního očko… To dělala Anna.
-Z: Která Anna? Žádná Anna u nás nepracuje.
-M: Pracovala. Když jsem byla malá, učila mě vyšívat.
-Z: Tak se jí zeptáme!
+Z: Která Anna? Žádnou Annu v seznamu podezřelých nemám.
+M: Tkadlena. Když jsem byla malá, učila mě vyšívat.
+Z: Tak ji vyslechneme!
 M: To nepůjde. Je dvacet let mrtvá.
-* Chvíli nic.
+Z: (nadšeně píše) Mrtvá! (zarazí se) Promiňte. Upřímnou soustrast.
+* Zdence teprve teď dojde, co všechno prozradila.
 Z: Já jsem vám to neměla říkat.
 M: Vy jste mi nic neřekla. Já to uhodla.
 Z: Opravdu?
@@ -166,7 +169,7 @@ M: Opravdu. A kdyby se můj muž ptal, bavily jsme se o počasí.
 Z: A jaké bude?
 M: Doma? Dusno.
 ? Marie si ověří u dětí: „Všimli jste si, že můj muž něco tají? Já taky. A jak se to na něm pozná?“
-> Z: Vy jste nic neslyšeli, ano? Já jsem nic neřekla.
+> Z: Vy jste teď moji tajní pomocníci. Kdyby někdo vypadal podezřele, mrkněte na mě.
 > M: Tři koruny! Tak já se teď schválně dozvím úplně všechno. Začneme ve starých knihách.
 
 ## 2D | vrata | Jistý pán | K,H
@@ -318,8 +321,10 @@ Z: Tak to tam napíšu! Budou mít radost.
 V: Nebudou. Když ředitel platí za nic, tak se lidi leknou.
 Z: A mají se leknout?
 * Vilém neodpoví.
-Z: Pane řediteli?
-V: Potřebuju toho strojníka. Josefa Bergera. V pět vypne proud v celé továrně.
+Z: (šeptem) Pane řediteli, jestli vás někdo vydírá, mrkněte.
+* Vilém mrkne.
+Z: Já to věděla!
+V: Něco mi spadlo do oka. A potřebuju toho strojníka. Josefa Bergera. V pět vypne proud v celé továrně.
 Z: V celé? To tu bude tma.
 V: V pět už tu nikdo nebude. Nic mu nevysvětlujte. Já mu to pak řeknu sám.
 Z: A co mám říkat ostatním?
@@ -331,7 +336,7 @@ V: Já.
 Z: (píše) „Nic nevím. Podepsán ředitel.“
 V: To nepište!
 ? Zdenka přečte vyhlášku dětem: „Kdybyste tohle četli na vratech, co byste si mysleli?“
-> Z: Proč by někdo vypínal proud v celé továrně?
+> Z: Vypnout proud v celé továrně! V detektivce se po tmě vždycky něco stane.
 > V: Jdu se tam podívat ještě jednou. Třeba se mi to jen zdálo.
 
 ## 3D | hospoda | Ta prostřední Anna | B,M
@@ -462,13 +467,26 @@ E: Můžete. Jen jí neříkejte, ať projde zdí.
 > K: Je to trik. Musí to být trik. Nevíte, jak to udělal?
 > E: Tenhle obrázek se splnil. A pan ředitel má ještě jeden.
 
-## 4C | radnice | Z technických důvodů | Z,B
-* Zdenka zkouší vyhlášku. Albína ani nezvedne oči od knihy.
-Z: „Kvůli nedostatku uhlí dnes končíme v pět.“
-B: Uhlí máme do března.
-Z: „Kvůli nedostatku práce.“
-B: Práce máme do Vánoc.
-Z: „Z technických důvodů.“
+## 4C | radnice | Devět podezřelých | Z,B
+* Albína počítá. Zdenka přiběhne s vyhláškou a se seznamem.
+Z: Slečno Burešová, já myslím, že tady jde o zločin!
+B: O jaký?
+Z: To ještě nevím. Ale podezřelých už mám devět.
+B: Je nás tu deset.
+Z: Sebe jsem vyloučila.
+B: A mě?
+Z: Vás mám na prvním místě. Jste moc klidná.
+B: Já jsem účetní.
+Z: Právě.
+* Albína odloží tužku.
+B: Tak co máte za stopy?
+Z: Pan ředitel ráno přiběhl z dílny celý bílý a řekl: „V pět musí být všichni venku.“
+B: Nebyl to dopis z banky?
+Z: Poštu ani neotevřel. Jen se díval na kus látky. A strojník má v pět vypnout proud. V celé továrně!
+B: Mně řekl, že by zavřel, i kdyby ty peníze měl.
+Z: (píše) „Nejde o peníze.“ Tak to bude vážné.
+B: A co napíšete na vrata?
+Z: „Z technických důvodů dnes končíme v pět.“
 B: Z jakých?
 Z: To se píše vždycky, když nikdo neví!
 B: Tak napište, že nikdo neví.
@@ -478,19 +496,15 @@ Z: To nemůžu dát na vrata!
 B: Kdo to nařídil?
 Z: Pan ředitel.
 B: Tak napište, že pan ředitel.
-Z: (píše) „Pan ředitel nařídil, že dnes končíme v pět.“ To vypadá, že neví proč.
+Z: To pak vypadá, že neví proč.
 B: A ví?
-Z: Já myslím, že jo. Ráno se vrátil z dílny celý bílý a řekl: „V pět musí být všichni venku.“
-B: Nebyl to dopis z banky?
-Z: Poštu ani neotevřel. Jen se díval na kus látky. A strojník má v pět vypnout proud. V celé továrně.
-B: Mně řekl, že by zavřel, i kdyby ty peníze měl.
 * Podívají se na sebe.
 Z: Já se trochu bojím.
-B: Já taky. Kolik je v té vyhlášce chyb?
-Z: Žádná.
-B: Tak aspoň něco je v pořádku.
-? Zdenka se dětí zeptá, jaký důvod by tam napsaly ony. Albína každý návrh zkontroluje.
-> Z: Zeptám se strojníka. Ten mi snad řekne, proč se vypíná proud.
+B: Já taky.
+Z: Vy? Jak se to na vás pozná?
+B: Před chvílí jsem se přepočítala.
+? Zdenka vyslýchá děti: „Kde jste byli včera ve čtvrt na osm?“ Albína kontroluje, jestli jim vycházejí časy.
+> Z: Teď vyslechneme strojníka. Podezřelý číslo čtyři.
 > B: Není to kvůli penězům. Čeho se tak bojí?
 
 ## 4D | chodba | Dlužíš mi snídani | H,M
@@ -623,9 +637,13 @@ Z: Vy jste dneska nějaký nervózní.
 J: Já takhle vypadám.
 Z: Ne. Včera jste si celý den pískal.
 J: Včera se mnou pan ředitel nechtěl mluvit.
+Z: A kde jste byl včera ve čtvrt na osm?
+J: Doma. Psal jsem mamince.
+Z: Může to někdo potvrdit?
+J: Maminka. V sobota. Až jí to přijde.
 ? Josef ukáže dětem, kde je páka, a nechá je naznačit, jak se vypíná. „Ještě ne doopravdy. Až v pět.“
 > J: Páka, cedule a zpátky pro kladivo.
-> Z: Kvůli proudu nervózní není. To poznám.
+> Z: Ten něco tají. A kladivo to nebude.
 
 ## 5C | ředitelna | To zní rozumně | V,E
 * Vilém má v kabátě obrázek vrat. Emanuel má obrázek ruky.
@@ -785,7 +803,9 @@ M: Já ji radši půjdu najít.
 
 ## 6C | chodba | Hotovo není pryč | Z,H
 * Zdenka má seznam a tužku.
-Z: Pane Hruško, pomozte mi. V pět mají jít všichni domů a já musím vědět, kdo odešel. Vy budete tkadlena.
+Z: Pane Hruško, potřebuju udělat rekonstrukci!
+H: Já na nic nesahal.
+Z: V pět mají jít všichni domů a já musím vědět, kdo odešel. Vy budete tkadlena.
 H: Já?
 Z: Paní Jandová. A já jsem vrata.
 H: A jaká je ta paní Jandová?
@@ -804,7 +824,7 @@ H: Chudák ženská.
 Z: Řekla, že má hotovo!
 H: Hotovo není pryč.
 * Zdenka se zarazí a zapíše si to.
-Z: „Hotovo není pryč.“ Udělám dva sloupce. „Má hotovo“ a „Odešla“. Pamatujte si to taky.
+Z: „Hotovo není pryč.“ To je jako z detektivky! Udělám dva sloupce. „Má hotovo“ a „Odešla“. Pamatujte si to taky.
 H: Slečno, já to vymyslel.
 ? Zkuste to s dětmi. Jsou tkadleny, říkají „mám hotovo“ a zkoušejí se vrátit tak, aby si jich Zdenka nevšimla.
 > Z: Dva sloupce. Že to nikoho nenapadlo dřív.
@@ -953,10 +973,12 @@ Z: To se ptám já.
 V: „Ceduli Nezapínat pověsit na vrata. Potom hned zamknout a nikoho nepouštět dovnitř.“
 Z: Nikoho? Pan Berger se vždycky vrací pro kladivo.
 V: Kladivo počká do zítřka.
-Z: Pane řediteli, já se celý den dívám, jak se bojíte. A celý den všem říkám, že nic nevím. Už mě to nebaví.
+Z: Pane řediteli, přiznejte se. Já vás celý den sleduju. Jste bílý, třesou se vám ruce a ráno jste měl nůžky.
 * Vilém se na ni podívá a sedne si.
 V: Bojím se, že tu bude hořet.
-Z: Tady?
+Z: (zklamaně) Takže to není vražda?
+V: Cože?
+Z: Nic. Kde bude hořet?
 V: V dílně. Stačí jedna jiskra a bavlna chytne. Když vypnu proud, žádná jiskra nebude.
 Z: Proč jste to neřekl?
 V: Protože byste se ptala, odkud to vím.
@@ -970,7 +992,7 @@ Z: Mám na to dva sloupce.
 V: To jsem rád. Jdu za hlídačem.
 ? Zdenka přečte dětem celý příkaz: „Je v tom všechno? Nechybí tam něco?“
 > V: Bez jiskry nebude oheň. Je to tak, ne?
-> Z: Oheň. Proto byl celý den tak bílý.
+> Z: Takže pachatel je jiskra. Tu jsem v seznamu vůbec neměla.
 
 ## 7D | strojovna | Petrolejka | H,E
 * Václav čistí petrolejovou lampu. Je z papíru.
@@ -1053,9 +1075,13 @@ R: Žebřík.
 Z: Jaký žebřík?
 R: V prostěradle.
 * Zdenka odloží tužku.
-Z: Růženo. Mně dneska celý den nikdo nic neřekne. Aspoň vy mi nelžete.
+Z: Růženo, já čtu detektivky. Tohle je ta nejhorší výmluva, jakou jsem kdy slyšela.
 R: (šeptem) Je to prapor pro hasiče. Pan ředitel o tom nesmí vědět. Počkám na Josefa a odneseme ho spolu.
-Z: A kde na něj počkáte?
+Z: (zklamaně) Takže zase žádný zločin.
+R: No, je z tovární nitě.
+Z: (s nadějí) Takže trochu ano!
+R: Slečno Zdenko!
+Z: Dobře, dobře. A kde na něj počkáte?
 R: V dílně.
 Z: Tam? Pan ředitel se bojí, že by tam mohlo chytnout od jiskry. (chvíli přemýšlí) Ale v pět nepůjde proud. A je to pro hasiče. Tak to snad nevadí.
 R: Jen pět minut.
@@ -1065,7 +1091,7 @@ Z: Jenom kdyby se někdo ptal.
 R: Děkuju!
 ? Zdenka ukáže dětem seznam: „Najdete mi někoho, kdo má hotovo, ale ještě neodešel?“
 > R: Ví to účetní a ví to Zdenka. Do večera to ví i teta.
-> Z: Žebřík v prostěradle. A já měla strach, že něco důležitého přehlédnu.
+> Z: Do spisu to nedám, je to pro hasiče. Hledáme přece něco důležitého.
 
 ## 8B | strojovna | Ukažte mi ruce | J,M
 M: Vy jste Josef?
@@ -1482,7 +1508,7 @@ J: Růženo!
 * Karel ukáže směrem do továrny.
 K: Tam je světlo. Červené.
 * Všichni znehybní. Minutu před koncem se otočte k dětem a řekněte každý svoji větu.
-Z: Měla jsem to v seznamu. A neřekla jsem to včas.
+Z: Celý den jsem hledala pachatele. A to jediné důležité jsem měla od začátku v seznamu.
 K: Já to věděl taky. A držel jsem slib.
 J: Pověsil jsem ceduli. A měl jsem jít nejdřív pro ni.
 H: Měl jsem zakázáno otevřít. Tak jsem otevřel.

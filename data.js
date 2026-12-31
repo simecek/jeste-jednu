@@ -397,11 +397,11 @@ window.HRA = {
    "jmeno": "Zdenka Šímová",
    "role": "tajemnice",
    "text": [
-    "Jsi Zdenka a pracuješ v kanceláři pana ředitele. Máš ráda pořádek, ořezané tužky a seznamy. Co ti ředitel nadiktuje, to napíšeš. Když to nedává smysl, zeptáš se ještě jednou.",
-    "Dnes nedává smysl skoro nic. Lidé se tě ptají, co se děje, a ty nerada říkáš, že nevíš. Všimneš si věcí, které ostatní přehlédnou. Jen si nejsi vždycky jistá, jestli je máš říct nahlas."
+    "Jsi Zdenka a u pana ředitele pracuješ teprve druhý týden. Chceš všechno udělat správně, takže to občas popleteš. Po večerech čteš detektivky a doufáš, že se i v Lomnici jednou něco stane. Dneska se konečně něco děje!",
+    "Vedeš si seznam podezřelých a máš na něm všechny kromě sebe. Mluvíš rychle a nadšeně. Tajemství udržet neumíš: nejdřív ho řekneš a teprve pak se lekneš. Kdo je pachatel, nevíš. Dokonce ani nevíš, co se stalo."
    ],
    "sebou": "tužku, pár papírů, seznam se sloupci „Má hotovo“ a „Odešla“, malý ústřižek látky se třemi červenými stehy",
-   "ticho": "Vaše jméno, prosím? Jen ať to mám v seznamu.",
+   "ticho": "Kde jste byli včera ve čtvrt na osm? Jen se ptám.",
    "trasa": [
     [
      "1A",
@@ -1196,15 +1196,15 @@ window.HRA = {
     ],
     [
      "Z",
-     "To vám nesmím potvrdit."
+     "Vy vyšetřujete? (vytáhne seznam) Já taky! Jsem tu teprve druhý týden a už mám případ!"
     ],
     [
      "M",
-     "A proč zve spiritistu?"
+     "Výborně. Tak proč zve spiritistu?"
     ],
     [
      "Z",
-     "To vám taky nesmím říct. Že ráno našel v dílně ten obrázek."
+     "To vám nesmím říct. Že ráno našel v dílně ten obrázek."
     ],
     [
      "M",
@@ -1236,7 +1236,15 @@ window.HRA = {
     ],
     [
      "Z",
-     "Celý bílý. Třásly se mu ruce. Tak jsem mu radši vzala ty nůžky. A tohle mu upadlo na zem."
+     "Celý bílý. Ruce se mu třásly. A držel nůžky! V detektivce by to byl vrah."
+    ],
+    [
+     "M",
+     "V detektivce by uměl lhát."
+    ],
+    [
+     "Z",
+     "Nůžky jsem mu radši vzala. A tohle mu upadlo na zem. Důkaz číslo jedna!"
     ],
     [
      "*",
@@ -1248,23 +1256,27 @@ window.HRA = {
     ],
     [
      "Z",
-     "Která Anna? Žádná Anna u nás nepracuje."
+     "Která Anna? Žádnou Annu v seznamu podezřelých nemám."
     ],
     [
      "M",
-     "Pracovala. Když jsem byla malá, učila mě vyšívat."
+     "Tkadlena. Když jsem byla malá, učila mě vyšívat."
     ],
     [
      "Z",
-     "Tak se jí zeptáme!"
+     "Tak ji vyslechneme!"
     ],
     [
      "M",
      "To nepůjde. Je dvacet let mrtvá."
     ],
     [
+     "Z",
+     "(nadšeně píše) Mrtvá! (zarazí se) Promiňte. Upřímnou soustrast."
+    ],
+    [
      "*",
-     "Chvíli nic."
+     "Zdence teprve teď dojde, co všechno prozradila."
     ],
     [
      "Z",
@@ -1293,7 +1305,7 @@ window.HRA = {
    ],
    "cas": "Marie si ověří u dětí: „Všimli jste si, že můj muž něco tají? Já taky. A jak se to na něm pozná?“",
    "cestou": {
-    "Z": "Vy jste nic neslyšeli, ano? Já jsem nic neřekla.",
+    "Z": "Vy jste teď moji tajní pomocníci. Kdyby někdo vypadal podezřele, mrkněte na mě.",
     "M": "Tři koruny! Tak já se teď schválně dozvím úplně všechno. Začneme ve starých knihách."
    }
   },
@@ -1889,11 +1901,19 @@ window.HRA = {
     ],
     [
      "Z",
-     "Pane řediteli?"
+     "(šeptem) Pane řediteli, jestli vás někdo vydírá, mrkněte."
+    ],
+    [
+     "*",
+     "Vilém mrkne."
+    ],
+    [
+     "Z",
+     "Já to věděla!"
     ],
     [
      "V",
-     "Potřebuju toho strojníka. Josefa Bergera. V pět vypne proud v celé továrně."
+     "Něco mi spadlo do oka. A potřebuju toho strojníka. Josefa Bergera. V pět vypne proud v celé továrně."
     ],
     [
      "Z",
@@ -1938,7 +1958,7 @@ window.HRA = {
    ],
    "cas": "Zdenka přečte vyhlášku dětem: „Kdybyste tohle četli na vratech, co byste si mysleli?“",
    "cestou": {
-    "Z": "Proč by někdo vypínal proud v celé továrně?",
+    "Z": "Vypnout proud v celé továrně! V detektivce se po tmě vždycky něco stane.",
     "V": "Jdu se tam podívat ještě jednou. Třeba se mi to jen zdálo."
    }
   },
@@ -2446,7 +2466,7 @@ window.HRA = {
    "id": "4C",
    "blok": 4,
    "misto": "radnice",
-   "nazev": "Z technických důvodů",
+   "nazev": "Devět podezřelých",
    "kdo": [
     "Z",
     "B"
@@ -2454,27 +2474,79 @@ window.HRA = {
    "radky": [
     [
      "*",
-     "Zdenka zkouší vyhlášku. Albína ani nezvedne oči od knihy."
+     "Albína počítá. Zdenka přiběhne s vyhláškou a se seznamem."
     ],
     [
      "Z",
-     "„Kvůli nedostatku uhlí dnes končíme v pět.“"
+     "Slečno Burešová, já myslím, že tady jde o zločin!"
     ],
     [
      "B",
-     "Uhlí máme do března."
+     "O jaký?"
     ],
     [
      "Z",
-     "„Kvůli nedostatku práce.“"
+     "To ještě nevím. Ale podezřelých už mám devět."
     ],
     [
      "B",
-     "Práce máme do Vánoc."
+     "Je nás tu deset."
     ],
     [
      "Z",
-     "„Z technických důvodů.“"
+     "Sebe jsem vyloučila."
+    ],
+    [
+     "B",
+     "A mě?"
+    ],
+    [
+     "Z",
+     "Vás mám na prvním místě. Jste moc klidná."
+    ],
+    [
+     "B",
+     "Já jsem účetní."
+    ],
+    [
+     "Z",
+     "Právě."
+    ],
+    [
+     "*",
+     "Albína odloží tužku."
+    ],
+    [
+     "B",
+     "Tak co máte za stopy?"
+    ],
+    [
+     "Z",
+     "Pan ředitel ráno přiběhl z dílny celý bílý a řekl: „V pět musí být všichni venku.“"
+    ],
+    [
+     "B",
+     "Nebyl to dopis z banky?"
+    ],
+    [
+     "Z",
+     "Poštu ani neotevřel. Jen se díval na kus látky. A strojník má v pět vypnout proud. V celé továrně!"
+    ],
+    [
+     "B",
+     "Mně řekl, že by zavřel, i kdyby ty peníze měl."
+    ],
+    [
+     "Z",
+     "(píše) „Nejde o peníze.“ Tak to bude vážné."
+    ],
+    [
+     "B",
+     "A co napíšete na vrata?"
+    ],
+    [
+     "Z",
+     "„Z technických důvodů dnes končíme v pět.“"
     ],
     [
      "B",
@@ -2514,27 +2586,11 @@ window.HRA = {
     ],
     [
      "Z",
-     "(píše) „Pan ředitel nařídil, že dnes končíme v pět.“ To vypadá, že neví proč."
+     "To pak vypadá, že neví proč."
     ],
     [
      "B",
      "A ví?"
-    ],
-    [
-     "Z",
-     "Já myslím, že jo. Ráno se vrátil z dílny celý bílý a řekl: „V pět musí být všichni venku.“"
-    ],
-    [
-     "B",
-     "Nebyl to dopis z banky?"
-    ],
-    [
-     "Z",
-     "Poštu ani neotevřel. Jen se díval na kus látky. A strojník má v pět vypnout proud. V celé továrně."
-    ],
-    [
-     "B",
-     "Mně řekl, že by zavřel, i kdyby ty peníze měl."
     ],
     [
      "*",
@@ -2546,20 +2602,20 @@ window.HRA = {
     ],
     [
      "B",
-     "Já taky. Kolik je v té vyhlášce chyb?"
+     "Já taky."
     ],
     [
      "Z",
-     "Žádná."
+     "Vy? Jak se to na vás pozná?"
     ],
     [
      "B",
-     "Tak aspoň něco je v pořádku."
+     "Před chvílí jsem se přepočítala."
     ]
    ],
-   "cas": "Zdenka se dětí zeptá, jaký důvod by tam napsaly ony. Albína každý návrh zkontroluje.",
+   "cas": "Zdenka vyslýchá děti: „Kde jste byli včera ve čtvrt na osm?“ Albína kontroluje, jestli jim vycházejí časy.",
    "cestou": {
-    "Z": "Zeptám se strojníka. Ten mi snad řekne, proč se vypíná proud.",
+    "Z": "Teď vyslechneme strojníka. Podezřelý číslo čtyři.",
     "B": "Není to kvůli penězům. Čeho se tak bojí?"
    }
   },
@@ -3079,12 +3135,28 @@ window.HRA = {
     [
      "J",
      "Včera se mnou pan ředitel nechtěl mluvit."
+    ],
+    [
+     "Z",
+     "A kde jste byl včera ve čtvrt na osm?"
+    ],
+    [
+     "J",
+     "Doma. Psal jsem mamince."
+    ],
+    [
+     "Z",
+     "Může to někdo potvrdit?"
+    ],
+    [
+     "J",
+     "Maminka. V sobota. Až jí to přijde."
     ]
    ],
    "cas": "Josef ukáže dětem, kde je páka, a nechá je naznačit, jak se vypíná. „Ještě ne doopravdy. Až v pět.“",
    "cestou": {
     "J": "Páka, cedule a zpátky pro kladivo.",
-    "Z": "Kvůli proudu nervózní není. To poznám."
+    "Z": "Ten něco tají. A kladivo to nebude."
    }
   },
   "5C": {
@@ -3712,7 +3784,15 @@ window.HRA = {
     ],
     [
      "Z",
-     "Pane Hruško, pomozte mi. V pět mají jít všichni domů a já musím vědět, kdo odešel. Vy budete tkadlena."
+     "Pane Hruško, potřebuju udělat rekonstrukci!"
+    ],
+    [
+     "H",
+     "Já na nic nesahal."
+    ],
+    [
+     "Z",
+     "V pět mají jít všichni domů a já musím vědět, kdo odešel. Vy budete tkadlena."
     ],
     [
      "H",
@@ -3788,7 +3868,7 @@ window.HRA = {
     ],
     [
      "Z",
-     "„Hotovo není pryč.“ Udělám dva sloupce. „Má hotovo“ a „Odešla“. Pamatujte si to taky."
+     "„Hotovo není pryč.“ To je jako z detektivky! Udělám dva sloupce. „Má hotovo“ a „Odešla“. Pamatujte si to taky."
     ],
     [
      "H",
@@ -4369,7 +4449,7 @@ window.HRA = {
     ],
     [
      "Z",
-     "Pane řediteli, já se celý den dívám, jak se bojíte. A celý den všem říkám, že nic nevím. Už mě to nebaví."
+     "Pane řediteli, přiznejte se. Já vás celý den sleduju. Jste bílý, třesou se vám ruce a ráno jste měl nůžky."
     ],
     [
      "*",
@@ -4381,7 +4461,15 @@ window.HRA = {
     ],
     [
      "Z",
-     "Tady?"
+     "(zklamaně) Takže to není vražda?"
+    ],
+    [
+     "V",
+     "Cože?"
+    ],
+    [
+     "Z",
+     "Nic. Kde bude hořet?"
     ],
     [
      "V",
@@ -4431,7 +4519,7 @@ window.HRA = {
    "cas": "Zdenka přečte dětem celý příkaz: „Je v tom všechno? Nechybí tam něco?“",
    "cestou": {
     "V": "Bez jiskry nebude oheň. Je to tak, ne?",
-    "Z": "Oheň. Proto byl celý den tak bílý."
+    "Z": "Takže pachatel je jiskra. Tu jsem v seznamu vůbec neměla."
    }
   },
   "7D": {
@@ -4760,7 +4848,7 @@ window.HRA = {
     ],
     [
      "Z",
-     "Růženo. Mně dneska celý den nikdo nic neřekne. Aspoň vy mi nelžete."
+     "Růženo, já čtu detektivky. Tohle je ta nejhorší výmluva, jakou jsem kdy slyšela."
     ],
     [
      "R",
@@ -4768,7 +4856,23 @@ window.HRA = {
     ],
     [
      "Z",
-     "A kde na něj počkáte?"
+     "(zklamaně) Takže zase žádný zločin."
+    ],
+    [
+     "R",
+     "No, je z tovární nitě."
+    ],
+    [
+     "Z",
+     "(s nadějí) Takže trochu ano!"
+    ],
+    [
+     "R",
+     "Slečno Zdenko!"
+    ],
+    [
+     "Z",
+     "Dobře, dobře. A kde na něj počkáte?"
     ],
     [
      "R",
@@ -4802,7 +4906,7 @@ window.HRA = {
    "cas": "Zdenka ukáže dětem seznam: „Najdete mi někoho, kdo má hotovo, ale ještě neodešel?“",
    "cestou": {
     "R": "Ví to účetní a ví to Zdenka. Do večera to ví i teta.",
-    "Z": "Žebřík v prostěradle. A já měla strach, že něco důležitého přehlédnu."
+    "Z": "Do spisu to nedám, je to pro hasiče. Hledáme přece něco důležitého."
    }
   },
   "8B": {
@@ -6477,7 +6581,7 @@ window.HRA = {
     ],
     [
      "Z",
-     "Měla jsem to v seznamu. A neřekla jsem to včas."
+     "Celý den jsem hledala pachatele. A to jediné důležité jsem měla od začátku v seznamu."
     ],
     [
      "K",
