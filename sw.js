@@ -1,6 +1,6 @@
 // Uloží aplikaci do telefonu, aby běžela i bez signálu. Když signál je, bere se vždy čerstvá verze.
-const SKLAD = 'rada-2';
-const VSE = ['./','index.html','styl.css','data.js','mapa.js','app.js','start.json','verze.json','obrazky/ruka.png','obrazky/vrata.png','obrazky/stehy.png','pisma/josefin-latin.woff2','pisma/josefin-latin-ext.woff2',
+const SKLAD = 'rada-3';
+const VSE = ['./','index.html','styl.css','data.js','kviz.js','kviz.html','obrazky/kviz-qr.svg','mapa.js','app.js','start.json','verze.json','obrazky/ruka.png','obrazky/vrata.png','obrazky/stehy.png','pisma/josefin-latin.woff2','pisma/josefin-latin-ext.woff2',
   ...['ruzena','josef','vilem','marie','vaclav','anna','zdenka','albina','emanuel','karel'].map(x => `pdf/${x}.pdf`)];
 self.addEventListener('install', e => e.waitUntil(caches.open(SKLAD).then(c => c.addAll(VSE)).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x !== SKLAD).map(x => caches.delete(x)))).then(() => clients.claim())));

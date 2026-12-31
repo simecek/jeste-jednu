@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#a81c28">
+<meta name="robots" content="noindex">
+<title>Ještě jednu řadu: kvíz</title>
+<link rel="icon" href="obrazky/stehy.png">
+<link rel="stylesheet" href="styl.css">
+<style>
+main{padding-bottom:48px}
+.otazka{font-size:27px;line-height:1.2;margin:18px 0 16px}
+.volby{display:grid;gap:10px}
+.volby button{display:grid;grid-template-columns:36px 1fr;gap:12px;align-items:center;text-align:left;padding:14px;font-size:19px;line-height:1.3;min-height:64px}
+.volby button b{font:600 24px/1 Josefin,sans-serif;text-align:center;padding-top:5px}
+.volby .on{background:var(--cer);color:#fff}
+.nav{display:flex;gap:10px;margin:22px 0 0}.nav button{min-height:54px;font-size:18px}.nav .hl{flex:1}
+.nav button:disabled{opacity:.45;cursor:default}
+input{width:100%;font-size:22px;min-height:56px}
+.skore{background:var(--cer);color:#fff;border-radius:14px;text-align:center;padding:20px 16px;margin:4px 0 22px;overflow-wrap:anywhere}
+.skore h2{font-size:27px}.skore strong{display:block;font:600 74px/1 Josefin,sans-serif;padding:16px 0 2px}.skore p{margin:0}
+.kdo{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:8px;margin:12px 0}
+.kdo .on{background:var(--cer);color:#fff}
+.odp{border-top:1px solid var(--cara);padding:12px 0}.odp p{margin:0}.odp .ok{font-weight:650}.odp .ne{color:var(--tise)}
+figure img{max-height:38vh;width:auto;max-width:100%;margin:auto}
+</style>
+</head>
+<body>
+<div class="lista"><div style="grid-template-columns:1fr auto;padding:0 8px"><div class="kde">Ještě jednu řadu<b>Kvíz</b></div><div class="cas" id="kolik"></div></div><div class="pruh"><i id="pruh"></i></div></div>
+<main id="app"></main>
+<script src="kviz.js"></script>
+<script>
+const $ = s => document.querySelector(s), esc = t => String(t).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const N = KVIZ.length, PRAZDNY = () => ({tym: '', krok: 0, odp: [], tip: '', hotovo: false, vidi: false, kdo: null});
+// krok 0 = jméno týmu, 1 až N = otázky, N+1 = rozstřel
+let s = PRAZDNY(), znovu = false;
+try { s = {...s, ...JSON.parse(localStorage.getItem('rada.kviz') || '{}')}; } catch {}
+const uloz = () => { try { localStorage.setItem('rada.kviz', JSON.stringify(s)); } catch {} };
+const body = () => KVIZ.filter((k, i) => s.odp[i] === k.dobre).length;
+const cislo = n => Number(n).toLocaleString('cs-CZ');
+
+function kresli(nahoru) {
+  $('#kolik').textContent = !s.hotovo && s.krok > 0 && s.krok <= N ? `${s.krok}/${N}` : '';
+  $('#pruh').style.width = (s.hotovo ? 100 : s.krok / (N + 1) * 100) + '%';
+  $('#app').innerHTML = s.hotovo ? vysledek() : s.krok === 0 ? uvod() : s.krok <= N ? otazka(s.krok - 1) : rozstrel();
+  if (nahoru) scrollTo(0, 0);
+}
+const uvod = () => `<h1 class="otazka">Co se vlastně stalo?</h1><p>Každý z vás viděl něco jiného. Dejte hlavy dohromady, stačí jeden telefon na tým.</p>
+  <form id="f"><p><label for="tym"><b>Jak se jmenuje váš tým?</b></label></p><input id="tym" maxlength="30" autocomplete="off" value="${esc(s.tym)}"><div class="nav"><button class="hl">Začít</button></div></form>`;
+const otazka = i => { const k = KVIZ[i]; return `<h1 class="otazka">${esc(k.q)}</h1>${k.obr ? `<figure><img src="obrazky/${k.obr}.png" alt="Utkaný obrázek: dívka v ohni za vraty, venku se kluk drží mříže"></figure>` : ''}
+  <div class="volby">${k.o.map((o, j) => `<button data-o="${j}" class="${s.odp[i] === j ? 'on' : ''}" aria-pressed="${s.odp[i] === j}"><b>${'abcd'[j]}</b><span>${esc(o)}</span></button>`).join('')}</div>
+  <div class="nav"><button data-zpet>Zpět</button><button class="hl" data-dal ${s.odp[i] == null ? 'disabled' : ''}>Další</button></div>`; };
+const rozstrel = () => `<h1 class="otazka">${esc(TIP.q)}</h1><p>${esc(TIP.pozn)}</p><form id="f"><input id="tip" inputmode="numeric" maxlength="7" autocomplete="off" aria-label="Váš tip" value="${esc(s.tip)}"><div class="nav"><button type="button" data-zpet>Zpět</button><button class="hl">Odevzdat</button></div></form>`;
+const vysledek = () => `<div class="skore"><h2>${esc(s.tym)}</h2><strong>${body()} / ${N}</strong><p>Tip na rozstřel: ${cislo(s.tip)}</p></div>
+  <h2>Kdo to mohl zastavit?</h2><p>Stačila by jedna věta ve správnou chvíli. Od koho? Domluvte se a klepněte.</p>
+  <div class="kdo">${KDO.map(([j], i) => `<button data-kdo="${i}" class="${s.kdo === i ? 'on' : ''}" aria-pressed="${s.kdo === i}">${j}</button>`).join('')}</div>
+  <div class="box" id="proc" aria-live="polite">${s.kdo == null ? 'Tahle otázka nemá správnou odpověď.' : `<h3>${KDO[s.kdo][0]}</h3><p>${KDO[s.kdo][1]}</p>`}</div>
+  <h2 style="margin-top:28px">Správné odpovědi</h2>${s.vidi ? KVIZ.map((k, i) => `<div class="odp"><p>${i + 1}. ${esc(k.q)}</p><p class="ok">${esc(k.o[k.dobre])}</p>${s.odp[i] === k.dobre ? '' : `<p class="ne">Vy: ${esc(k.o[s.odp[i]])}</p>`}</div>`).join('') + `<div class="odp"><p>${esc(TIP.q)}</p><p class="ok">${cislo(TIP.dobre)}</p></div>` : '<p>Počkejte, až dohrají všechny týmy.</p><button data-vidi>Ukázat odpovědi</button>'}
+  <p style="margin-top:32px"><button data-znovu>${znovu ? 'Opravdu smazat a začít znovu?' : 'Začít znovu'}</button></p>`;
+
+document.addEventListener('submit', e => {
+  e.preventDefault();
+  if (s.krok === 0) { s.tym = $('#tym').value.trim() || 'Tým beze jména'; s.krok = 1; }
+  else { const t = $('#tip').value.replace(/\D/g, ''); if (!t) { $('#tip').focus(); return; } s.tip = t; s.hotovo = true; }
+  document.activeElement?.blur(); uloz(); kresli(true);
+});
+document.addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b || b.disabled) return;
+  const d = b.dataset;
+  if ('o' in d) { s.odp[s.krok - 1] = +d.o; uloz(); kresli(); }
+  else if ('dal' in d) { s.krok++; uloz(); kresli(true); }
+  else if ('zpet' in d) { s.krok--; uloz(); kresli(true); }
+  else if ('kdo' in d) { s.kdo = +d.kdo; uloz(); kresli(); }
+  else if ('vidi' in d) { s.vidi = true; uloz(); kresli(); }
+  else if ('znovu' in d) { if (znovu) { s = PRAZDNY(); znovu = false; uloz(); kresli(true); } else { znovu = true; kresli(); } }
+});
+kresli();
+</script>
+</body>
+</html>

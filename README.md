@@ -23,6 +23,7 @@ Scénář je v `scenar/hra.txt`, postavy v `scenar/postavy.txt`. Po úpravě:
 ## Co je kde
 
 - `index.html`, `app.js`, `mapa.js`, `styl.css`: aplikace
+- `kviz.html`, `kviz.js`: kvíz pro týmy po hře (otázky se upravují v `kviz.js`)
 - `pdf/`: záložní PDF pro každou postavu, ve velikosti na telefon
 - `obrazky/`: utkané obrázky do hry
 - `pisma/`: Josefin Sans, licence OFL

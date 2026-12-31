@@ -110,7 +110,7 @@ function kresli() {
   if (pohled === 'uvod') {
     app.innerHTML = `<div class="uvod"><div><div><h1>Ještě jednu řadu</h1><p>Lomnice, prosinec 1936</p></div><img src="obrazky/stehy.png" alt="Tři červené stehy"></div></div>
       <main><div id="odpocet"></div><div class="stav" id="stav"></div><h2>Kdo jsi?</h2><div class="vyber">${PORADI.map(k => `<button data-kdo="${k}"><b>${krestni(k)}</b><span>${esc(P[k].kratce)}${P[k].hraje ? `<br>hraje ${esc(P[k].hraje)}` : ''}</span></button>`).join('')}</div>
-      <h2>Pro organizátora</h2><div class="rada"><button data-jdi="hra">Celá hra</button><button data-jdi="rozpis">Kdo je kde</button><button data-jdi="obrazky">Obrázky</button><button data-nast>Začátek hry</button></div>
+      <h2>Pro organizátora</h2><div class="rada"><button data-jdi="hra">Celá hra</button><button data-jdi="rozpis">Kdo je kde</button><button data-jdi="obrazky">Obrázky</button><button data-jdi="kviz">Kvíz pro týmy</button><button data-nast>Začátek hry</button></div>
       <p style="color:var(--tise)">Pozor, prozrazuje konec.<br>Verze ${HRA.verze.slice(0, -3)}</p></main>`;
   } else if (pohled === 'hra') {
     app.innerHTML = listaOrg('Celá hra') + `<main>${Object.values(S).map(s => `<section class="scena" id="s${s.id}"><h2>${esc(s.nazev)}</h2><p class="s">${s.id} · ${KDE[s.misto]} · ${s.kdo.map(plne).join('; ')}</p>${text(s)}
@@ -118,6 +118,12 @@ function kresli() {
   } else if (pohled === 'rozpis') {
     const M = ['radnice','hospoda','náměstí','vrata','chodba','strojovna','ředitelna','tkalcovna'];
     app.innerHTML = listaOrg('Kdo je kde') + `<main style="max-width:1100px"><div class="rozpis"><table><tr><th>Blok</th>${M.map(m => `<th>${KDE[m]}</th>`).join('')}</tr>${[...Array(10)].map((_, b) => `<tr><th>${b+1}.</th>${M.map(m => `<td>${Object.values(S).filter(s => s.blok === b+1 && s.misto === m).map(s => `<b>${s.id}</b> ${s.kdo.length > 8 ? 'všichni kromě Anny' : s.kdo.map(krestni).join(', ')}`).join('<br>')}</td>`).join('')}</tr>`).join('')}</table></div></main>`;
+  } else if (pohled === 'kviz') {
+    app.innerHTML = listaOrg('Kvíz pro týmy') + `<main><p>Po hře ukaž týmům tenhle kód. Stačí jeden telefon na tým. Body jim aplikace spočítá sama a ty se jen zeptáš, kolik mají.</p>
+      <figure style="text-align:center"><img src="obrazky/kviz-qr.svg" alt="QR kód s odkazem na kvíz" style="max-width:320px;margin:auto"><figcaption>simecek.github.io/jeste-jednu/kviz.html</figcaption></figure>
+      <h2>Otázky a odpovědi</h2><p>Kdo nemá telefon, tomu je přečti.</p>${KVIZ.map((k, i) => `<div class="box"><h3>${i+1}. ${esc(k.q)}</h3>${k.o.map((o, j) => `<p>${j === k.dobre ? `<b>${'abcd'[j]}) ${esc(o)} ✓</b>` : `${'abcd'[j]}) ${esc(o)}`}</p>`).join('')}</div>`).join('')}
+      <div class="box"><h3>Rozstřel: ${esc(TIP.q)}</h3><p><b>${TIP.dobre.toLocaleString('cs-CZ')}</b>. Vyhrává nejbližší tip.</p></div>
+      <div class="box"><h3>Na závěr: Kdo to mohl zastavit?</h3>${KDO.map(([a, b]) => `<p><b>${a}:</b> ${b}</p>`).join('')}</div></main>`;
   } else if (pohled === 'obrazky') {
     app.innerHTML = listaOrg('Obrázky') + `<main><p>Klidně je ukazujte z telefonu, nebo si je obkreslete.</p>${[['ruka','Ruka s pavím perem. Má ho Anna, předá ho Emanuelovi.'],['vrata','Vrata a oheň. Má ho Vilém v kabátě.'],['stehy','Tři červené stehy, poslední s očkem. Má je Růžena na látce, Zdenka na ústřižku a Albína v knize.']].map(([o, t]) => `<figure><img src="obrazky/${o}.png" alt=""><figcaption>${t}</figcaption></figure>`).join('')}</main>`;
   } else {
@@ -209,7 +215,7 @@ document.addEventListener('click', e => {
 function nastavStop() { prepocti(); $('#nastaveni').close(); kresli(); }
 function podleAdresy() {
   const h = decodeURIComponent(location.hash.slice(1)), k = PORADI.find(k => slug(k) === h);
-  if (k) { if (kdo !== k) { krok = 0; sleduj = true; } kdo = k; pohled = 'postava'; } else pohled = ['hra','rozpis','obrazky'].includes(h) ? h : 'uvod';
+  if (k) { if (kdo !== k) { krok = 0; sleduj = true; } kdo = k; pohled = 'postava'; } else pohled = ['hra','rozpis','obrazky','kviz'].includes(h) ? h : 'uvod';
   kresli(); scrollTo(0, 0);
 }
 addEventListener('hashchange', podleAdresy);
